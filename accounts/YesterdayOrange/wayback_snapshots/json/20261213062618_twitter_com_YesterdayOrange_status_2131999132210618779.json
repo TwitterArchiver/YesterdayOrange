@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2131637063422460189",
+    "created_at": "2026-12-13T06:26:18.000Z",
+    "display_text_range": [
+      9,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T07:26:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131999132210618779"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2122912082580647936",
+          "start": 0,
+          "username": "Kxuaxua"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131999132210618779",
+    "in_reply_to_user_id": "2122912082580647936",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131937774337212427",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Kxuaxua 互关喵w"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2131637063422460189",
+        "created_at": "2026-12-13T06:26:18.000Z",
+        "display_text_range": [
+          9,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T07:26:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131999132210618779"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2122912082580647936",
+              "start": 0,
+              "username": "Kxuaxua"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131999132210618779",
+        "in_reply_to_user_id": "2122912082580647936",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131937774337212427",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kxuaxua 互关喵w"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2122912082580647936",
+        "conversation_id": "2131637063422460189",
+        "created_at": "2026-12-13T02:22:29.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T03:22:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131937774337212427"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131937774337212427",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 128,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131637063422460189",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 是的。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131999132210618779",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2131639364530933902",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13340,
+          "following_count": 5798,
+          "like_count": 115860,
+          "listed_count": 28,
+          "media_count": 3055,
+          "tweet_count": 24543
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-18T04:38:03.000Z",
+        "description": "研究故事写作，游戏创作，ai。\n大二，正实习中。",
+        "id": "2122912082580647936",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131988762498646319",
+        "name": "Kxuan",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122914122484596738/6CxguFLo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26,
+          "following_count": 84,
+          "like_count": 2,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 128
+        },
+        "url": "",
+        "username": "Kxuaxua",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

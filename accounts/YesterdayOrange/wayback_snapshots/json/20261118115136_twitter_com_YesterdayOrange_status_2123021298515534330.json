@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2122711119605514481",
+    "created_at": "2026-11-18T11:51:36.000Z",
+    "display_text_range": [
+      12,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T12:51:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123021298515534330"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2067716475079757824",
+          "start": 0,
+          "username": "WishWithWe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123021298515534330",
+    "in_reply_to_user_id": "2067716475079757824",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123020557235187742",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@WishWithWe 互关喵"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2122711119605514481",
+        "created_at": "2026-11-18T11:51:36.000Z",
+        "display_text_range": [
+          12,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T12:51:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123021298515534330"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2067716475079757824",
+              "start": 0,
+              "username": "WishWithWe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123021298515534330",
+        "in_reply_to_user_id": "2067716475079757824",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123020557235187742",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@WishWithWe 互关喵"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2067716475079757824",
+        "conversation_id": "2122711119605514481",
+        "created_at": "2026-11-18T11:48:39.000Z",
+        "display_text_range": [
+          17,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T12:48:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123020557235187742"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123020557235187742",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122711119605514481",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 妈的我就是清楚自己的斤两根本没去走秋招。。。老老实实继续完善项目。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123021298515534330",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2122934312589041923",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13140,
+          "following_count": 5750,
+          "like_count": 112191,
+          "listed_count": 27,
+          "media_count": 2872,
+          "tweet_count": 23883
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-18T21:11:14.000Z",
+        "description": "NAI-Atelier：https://t.co/agpqNOrq5f",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "github.com/HelloQun54321/…",
+                "end": 35,
+                "expanded_url": "https://github.com/HelloQun54321/nai-atelier",
+                "start": 12,
+                "url": "https://t.co/agpqNOrq5f"
+              }
+            ]
+          }
+        },
+        "id": "2067716475079757824",
+        "is_identity_verified": false,
+        "location": "华夏",
+        "most_recent_tweet_id": "2123021288516284531",
+        "name": "WishWithWe",
+        "pinned_tweet_id": "2107205529328296325",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2067716475079757824/1786661828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122849439677386752/U8hIsXiG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14,
+          "following_count": 232,
+          "like_count": 1250,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 1237
+        },
+        "url": "",
+        "username": "WishWithWe",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

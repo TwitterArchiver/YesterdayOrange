@@ -1,0 +1,157 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "poll_ids": [
+        "2127978371334426624"
+      ]
+    },
+    "author_id": "1788485889225834496",
+    "conversation_id": "2127978372819194094",
+    "created_at": "2026-12-02T04:09:14.000Z",
+    "display_text_range": [
+      0,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T05:09:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127978372819194094"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2127978372819194094",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "让我看看我的列表\n你是MTF吗？"
+  },
+  "includes": {
+    "polls": [
+      {
+        "duration_minutes": 1440,
+        "end_datetime": "2026-12-03T04:09:14.000Z",
+        "id": "2127978371334426624",
+        "options": [
+          {
+            "label": "MTF",
+            "position": 1,
+            "votes": 0
+          },
+          {
+            "label": "MTX",
+            "position": 2,
+            "votes": 0
+          },
+          {
+            "label": "其他类型跨性别",
+            "position": 3,
+            "votes": 0
+          },
+          {
+            "label": "不是跨性别",
+            "position": 4,
+            "votes": 0
+          }
+        ],
+        "voting_status": "open"
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "poll_ids": [
+            "2127978371334426624"
+          ]
+        },
+        "author_id": "1788485889225834496",
+        "conversation_id": "2127978372819194094",
+        "created_at": "2026-12-02T04:09:14.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T05:09:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127978372819194094"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127978372819194094",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "让我看看我的列表\n你是MTF吗？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127978372819194094",
+        "name": "昨天有欧润吉吗🍊",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13194,
+          "following_count": 5770,
+          "like_count": 114126,
+          "listed_count": 27,
+          "media_count": 2991,
+          "tweet_count": 24283
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

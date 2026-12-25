@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122725223715971072"
+      ]
+    },
+    "author_id": "1788485889225834496",
+    "conversation_id": "2122719013545664967",
+    "created_at": "2026-11-17T16:15:09.000Z",
+    "display_text_range": [
+      15,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T17:15:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122725236529643648"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2090993417744719872",
+          "start": 0,
+          "username": "moeKafuuChino"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/rNVoAlOaYy",
+          "end": 95,
+          "expanded_url": "https://x.com/YesterdayOrange/status/2122725236529643648/photo/1",
+          "media_key": "3_2122725223715971072",
+          "start": 72,
+          "url": "https://t.co/rNVoAlOaYy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122725236529643648",
+    "in_reply_to_user_id": "2090993417744719872",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2122725223715971072"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122724476668551455",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@moeKafuuChino 我感觉我说那个可能是真的，已经被吓坏了，我三段实习都全聚德……\n我被存在了一个所有人都说“未来只会更烂”的时代了 https://t.co/rNVoAlOaYy"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 550,
+        "media_key": "3_2122725223715971072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVvWCNaIAABKmd.jpg",
+        "width": 550
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122725223715971072"
+          ]
+        },
+        "author_id": "1788485889225834496",
+        "conversation_id": "2122719013545664967",
+        "created_at": "2026-11-17T16:15:09.000Z",
+        "display_text_range": [
+          15,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T17:15:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122725236529643648"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2090993417744719872",
+              "start": 0,
+              "username": "moeKafuuChino"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rNVoAlOaYy",
+              "end": 95,
+              "expanded_url": "https://x.com/YesterdayOrange/status/2122725236529643648/photo/1",
+              "media_key": "3_2122725223715971072",
+              "start": 72,
+              "url": "https://t.co/rNVoAlOaYy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122725236529643648",
+        "in_reply_to_user_id": "2090993417744719872",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122725223715971072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122724476668551455",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@moeKafuuChino 我感觉我说那个可能是真的，已经被吓坏了，我三段实习都全聚德……\n我被存在了一个所有人都说“未来只会更烂”的时代了 https://t.co/rNVoAlOaYy"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090993417744719872",
+        "conversation_id": "2122719013545664967",
+        "created_at": "2026-11-17T16:12:08.000Z",
+        "display_text_range": [
+          17,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T17:12:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122724476668551455"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122724476668551455",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122723329618677950",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 就……有点点生气吧，不过算了。\n毕竟实话讲真去学后端Agent，事情可能真不会按照我预期的那样发展。\n而且比起我能不能把后端+Agent那一套学会，更重要的是随着ai的发展我看别说前端了，后端（哪怕是Agent）也可以被ai接管了……\n所以在犹豫……"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122725236529643648",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2122245347233964079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13111,
+          "following_count": 5737,
+          "like_count": 112001,
+          "listed_count": 27,
+          "media_count": 2867,
+          "tweet_count": 23845
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-22T02:51:15.000Z",
+        "description": "Life swings like a pendulum backward and forward between pain and boredom | 男的 | tg: https://t.co/IuukNVwvJq",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+5z_gCbEFiWxkN…",
+                "end": 108,
+                "expanded_url": "https://t.me/+5z_gCbEFiWxkNjc9",
+                "start": 85,
+                "url": "https://t.co/IuukNVwvJq"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "deeplemon.win",
+                "end": 23,
+                "expanded_url": "https://www.deeplemon.win/",
+                "start": 0,
+                "url": "https://t.co/nejlUCxYOA"
+              }
+            ]
+          }
+        },
+        "id": "2090993417744719872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122724476668551455",
+        "name": "智乃",
+        "pinned_tweet_id": "2100234238310387902",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090993417744719872/1787367216",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090995335971950592/9TidCFGQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 611,
+          "following_count": 342,
+          "like_count": 2666,
+          "listed_count": 1,
+          "media_count": 120,
+          "tweet_count": 727
+        },
+        "url": "https://t.co/nejlUCxYOA",
+        "username": "moeKafuuChino",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

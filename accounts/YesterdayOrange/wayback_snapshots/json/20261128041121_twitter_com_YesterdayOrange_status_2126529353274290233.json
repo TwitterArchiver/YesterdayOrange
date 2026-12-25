@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2126529353274290233",
+    "created_at": "2026-11-28T04:11:21.000Z",
+    "display_text_range": [
+      0,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T05:11:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126529353274290233"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/wongdefa/statu…",
+          "end": 40,
+          "expanded_url": "https://twitter.com/wongdefa/status/2126527710084452725",
+          "start": 17,
+          "url": "https://t.co/hqBpjd9PPI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126529353274290233",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126527710084452725",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "🤔原来只是为了获得那个人的认可吗 https://t.co/hqBpjd9PPI"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2126529353274290233",
+        "created_at": "2026-11-28T04:11:21.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T05:11:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126529353274290233"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/wongdefa/statu…",
+              "end": 40,
+              "expanded_url": "https://twitter.com/wongdefa/status/2126527710084452725",
+              "start": 17,
+              "url": "https://t.co/hqBpjd9PPI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126529353274290233",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126527710084452725",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "🤔原来只是为了获得那个人的认可吗 https://t.co/hqBpjd9PPI"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1238333201786875904",
+        "conversation_id": "2126378719313101204",
+        "created_at": "2026-11-28T04:04:49.000Z",
+        "display_text_range": [
+          17,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T05:04:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126527710084452725"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126527710084452725",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126378719313101204",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 🤔原来只是为了获得那个人的认可吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126529353274290233",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2126378719313101204",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13178,
+          "following_count": 5761,
+          "like_count": 113698,
+          "listed_count": 27,
+          "media_count": 2966,
+          "tweet_count": 24155
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-13T05:17:19.000Z",
+        "description": "Just sayin shit rn",
+        "id": "1238333201786875904",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126527710084452725",
+        "name": "defa",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1238333201786875904/1778343524",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072577451918807040/PVHBPX0P_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21,
+          "following_count": 14,
+          "like_count": 690,
+          "listed_count": 0,
+          "media_count": 174,
+          "tweet_count": 3007
+        },
+        "url": "",
+        "username": "wongdefa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2127726991483044230",
+    "created_at": "2026-12-01T11:30:20.000Z",
+    "display_text_range": [
+      0,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T12:30:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127726991483044230"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ayuki_02/statu…",
+          "end": 56,
+          "expanded_url": "https://twitter.com/ayuki_02/status/2127654909399240738",
+          "start": 33,
+          "url": "https://t.co/VAisg4Q282"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127726991483044230",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127654909399240738",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "想找个能关心我\n理解我，跟我聊天的人\n每天对着X自说自话好孤独😭 https://t.co/VAisg4Q282"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2127726991483044230",
+        "created_at": "2026-12-01T11:30:20.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T12:30:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127726991483044230"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ayuki_02/statu…",
+              "end": 56,
+              "expanded_url": "https://twitter.com/ayuki_02/status/2127654909399240738",
+              "start": 33,
+              "url": "https://t.co/VAisg4Q282"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127726991483044230",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127654909399240738",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "想找个能关心我\n理解我，跟我聊天的人\n每天对着X自说自话好孤独😭 https://t.co/VAisg4Q282"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1840643597038661632",
+        "conversation_id": "2127654909399240738",
+        "created_at": "2026-12-01T06:43:54.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T07:43:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127654909399240738"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127654909399240738",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 587,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "想找个能关心我\n理解我，跟我聊天的人\n每天对着X自说自话好孤独😭"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127726991483044230",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2127343614770700446",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13185,
+          "following_count": 5765,
+          "like_count": 114069,
+          "listed_count": 27,
+          "media_count": 2984,
+          "tweet_count": 24253
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-30T06:43:37.000Z",
+        "description": "INFP｜167 58kg🌸\nLike 羽毛球🏸游泳🏊\nAI | 金融 | 自动化交易 | 算法工程师\n读书📖｜电吉他🎸\n开朗活泼✨｜喜欢好看的衣服👗\nDon’t love me 💕",
+        "id": "1840643597038661632",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127683807641993671",
+        "name": "Ayuki",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1840643597038661632/1776842543",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126289288077959169/0BcpD2Ox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27,
+          "following_count": 57,
+          "like_count": 91,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 95
+        },
+        "url": "",
+        "username": "Ayuki_02",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

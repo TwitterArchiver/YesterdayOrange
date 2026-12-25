@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2133227857111560532",
+    "created_at": "2026-12-16T17:57:57.000Z",
+    "display_text_range": [
+      27,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T18:57:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133260356835561799"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1613915188364730370",
+          "start": 0,
+          "username": "_EtoileNocturne"
+        },
+        {
+          "end": 26,
+          "id": "1483292123474841602",
+          "start": 17,
+          "username": "yihinako"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133260356835561799",
+    "in_reply_to_user_id": "1613915188364730370",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133259741552054693",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_EtoileNocturne @yihinako 和我社交喵（"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2133227857111560532",
+        "created_at": "2026-12-16T17:57:57.000Z",
+        "display_text_range": [
+          27,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T18:57:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133260356835561799"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1613915188364730370",
+              "start": 0,
+              "username": "_EtoileNocturne"
+            },
+            {
+              "end": 26,
+              "id": "1483292123474841602",
+              "start": 17,
+              "username": "yihinako"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133260356835561799",
+        "in_reply_to_user_id": "1613915188364730370",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133259741552054693",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_EtoileNocturne @yihinako 和我社交喵（"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1613915188364730370",
+        "conversation_id": "2133227857111560532",
+        "created_at": "2026-12-16T17:55:31.000Z",
+        "display_text_range": [
+          10,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T18:55:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133259741552054693"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1483292123474841602",
+              "start": 0,
+              "username": "yihinako"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133259741552054693",
+        "in_reply_to_user_id": "1483292123474841602",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133227857111560532",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yihinako 是啊，过的好荒芜，每天宿舍图书馆教学楼三点一线😂和高中晚自习间隙畅想的大学生活相去甚远"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133260356835561799",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2133098559088336928",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13356,
+          "following_count": 5795,
+          "like_count": 116313,
+          "listed_count": 28,
+          "media_count": 3083,
+          "tweet_count": 24648
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-13T15:05:50.000Z",
+        "description": "",
+        "id": "1613915188364730370",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133259741552054693",
+        "name": "EtoileNocturne",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1925226782804078592/2WubJxFX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 79,
+          "like_count": 1695,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 139
+        },
+        "url": "",
+        "username": "_EtoileNocturne",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-18T04:16:28.000Z",
+        "description": "死人微活",
+        "id": "1483292123474841602",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133227857111560532",
+        "name": "凑",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1483292123474841602/1749833984",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1933578547769323521/agpnzsX2_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1308,
+          "following_count": 1086,
+          "like_count": 736,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 28
+        },
+        "url": "",
+        "username": "yihinako",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

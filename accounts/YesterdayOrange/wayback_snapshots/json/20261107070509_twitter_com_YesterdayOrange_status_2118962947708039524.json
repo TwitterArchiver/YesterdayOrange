@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2118631083910771005",
+    "created_at": "2026-11-07T07:05:09.000Z",
+    "display_text_range": [
+      27,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T08:05:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118962947708039524"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1898591455633133568",
+          "start": 0,
+          "username": "zzkasusa111"
+        },
+        {
+          "end": 26,
+          "id": "1684503895609856000",
+          "start": 13,
+          "username": "Oumigawa_Aki"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118962947708039524",
+    "in_reply_to_user_id": "1898591455633133568",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118949191028502889",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zzkasusa111 @Oumigawa_Aki 互关喵"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2118631083910771005",
+        "created_at": "2026-11-07T07:05:09.000Z",
+        "display_text_range": [
+          27,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T08:05:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118962947708039524"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1898591455633133568",
+              "start": 0,
+              "username": "zzkasusa111"
+            },
+            {
+              "end": 26,
+              "id": "1684503895609856000",
+              "start": 13,
+              "username": "Oumigawa_Aki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118962947708039524",
+        "in_reply_to_user_id": "1898591455633133568",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118949191028502889",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zzkasusa111 @Oumigawa_Aki 互关喵"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898591455633133568",
+        "conversation_id": "2118631083910771005",
+        "created_at": "2026-11-07T06:10:29.000Z",
+        "display_text_range": [
+          31,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T07:10:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118949191028502889"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1684503895609856000",
+              "start": 0,
+              "username": "Oumigawa_Aki"
+            },
+            {
+              "end": 30,
+              "id": "1788485889225834496",
+              "start": 14,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118949191028502889",
+        "in_reply_to_user_id": "1684503895609856000",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 28,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118738611244023957",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Oumigawa_Aki @YesterdayOrange xhs话语权在知识精英那里😂而且捂嘴严重，稍微有点不同意见就是删帖捂嘴加封一个月"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118962947708039524",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2117872593776914551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12888,
+          "following_count": 5703,
+          "like_count": 110189,
+          "listed_count": 27,
+          "media_count": 2787,
+          "tweet_count": 23416
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-09T04:27:42.000Z",
+        "description": "天体...天体即为空洞 | BUPT | DataScience",
+        "id": "1898591455633133568",
+        "is_identity_verified": false,
+        "location": "北京 海淀",
+        "most_recent_tweet_id": "2118952945127735611",
+        "name": "kzkzkz",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898591455633133568/1768531978",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117784769983635456/C0ILuB9J_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 360,
+          "like_count": 3998,
+          "listed_count": 1,
+          "media_count": 21,
+          "tweet_count": 643
+        },
+        "url": "",
+        "username": "zzkasusa111",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-27T10:00:33.000Z",
+        "description": "❤️💙",
+        "id": "1684503895609856000",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118745805905609174",
+        "name": "Dinghy",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684503895609856000/1769943881",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2031892622344916992/GGzUPrQs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 64,
+          "like_count": 187,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 24
+        },
+        "url": "",
+        "username": "Oumigawa_Aki",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

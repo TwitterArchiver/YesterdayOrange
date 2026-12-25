@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107370496287498240"
+      ],
+      "media_source_tweet_id": [
+        "2107370508056719741"
+      ]
+    },
+    "author_id": "1788485889225834496",
+    "conversation_id": "2107391454155010474",
+    "created_at": "2026-10-06T08:44:10.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T09:44:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107391454155010474"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2076607397431496704",
+          "start": 3,
+          "username": "Rurikave"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/lDrSA5TzGc",
+          "end": 48,
+          "expanded_url": "https://x.com/Rurikave/status/2107370508056719741/photo/1",
+          "media_key": "3_2107370496287498240",
+          "start": 25,
+          "url": "https://t.co/lDrSA5TzGc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107391454155010474",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2107370496287498240"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107370508056719741",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Rurikave: 为什么不给窝捐点钱😋 https://t.co/lDrSA5TzGc"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2107370496287498240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT7iTRFa4AAI_Nm.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107370496287498240"
+          ],
+          "media_source_tweet_id": [
+            "2107370508056719741"
+          ]
+        },
+        "author_id": "1788485889225834496",
+        "conversation_id": "2107391454155010474",
+        "created_at": "2026-10-06T08:44:10.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T09:44:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107391454155010474"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2076607397431496704",
+              "start": 3,
+              "username": "Rurikave"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/lDrSA5TzGc",
+              "end": 48,
+              "expanded_url": "https://x.com/Rurikave/status/2107370508056719741/photo/1",
+              "media_key": "3_2107370496287498240",
+              "start": 25,
+              "url": "https://t.co/lDrSA5TzGc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107391454155010474",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107370496287498240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107370508056719741",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Rurikave: 为什么不给窝捐点钱😋 https://t.co/lDrSA5TzGc"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107370496287498240"
+          ]
+        },
+        "author_id": "2076607397431496704",
+        "conversation_id": "2107370508056719741",
+        "created_at": "2026-10-06T07:20:56.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T08:20:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107370508056719741"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lDrSA5TzGc",
+              "end": 34,
+              "expanded_url": "https://x.com/Rurikave/status/2107370508056719741/photo/1",
+              "media_key": "3_2107370496287498240",
+              "start": 11,
+              "url": "https://t.co/lDrSA5TzGc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107370508056719741",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107370496287498240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 206,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "为什么不给窝捐点钱😋 https://t.co/lDrSA5TzGc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "悼良会之永绝兮，哀一逝而异乡。\n逃生舱 @haishishenlou25\n沙糖桔 @kiraspirit13883",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 36,
+                "start": 20,
+                "username": "haishishenlou25"
+              },
+              {
+                "end": 57,
+                "start": 41,
+                "username": "kiraspirit13883"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107391454155010474",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2107165759608950863",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12748,
+          "following_count": 5621,
+          "like_count": 107515,
+          "listed_count": 24,
+          "media_count": 2731,
+          "tweet_count": 22793
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-13T10:00:21.000Z",
+        "description": "簡/繁(en半吊子|不见证(？|友跨科技爱好者|欢迎找我聊天|喜欢二次元，ACG文化，galgame及BA，魔裁|朋友@kusuriawa和....\n私は誰ですか？         「生灵何本，命属负熵」\n可以關注我嗎🥺",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 69,
+                "start": 59,
+                "username": "kusuriawa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Rurikave",
+                "end": 23,
+                "expanded_url": "https://t.me/Rurikave",
+                "start": 0,
+                "url": "https://t.co/C0OQdxfzJb"
+              }
+            ]
+          }
+        },
+        "id": "2076607397431496704",
+        "is_identity_verified": false,
+        "location": "HN",
+        "most_recent_tweet_id": "2107390944056356924",
+        "name": "𝑁𝑎𝑡𝑠𝑢",
+        "pinned_tweet_id": "2107294812370350297",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2076607397431496704/1791188767",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106935908817899520/1KAghCSd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 654,
+          "following_count": 336,
+          "like_count": 1506,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 1072
+        },
+        "url": "https://t.co/C0OQdxfzJb",
+        "username": "Rurikave",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

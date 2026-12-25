@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2130193264414441901",
+    "created_at": "2026-12-08T17:25:53.000Z",
+    "display_text_range": [
+      13,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T18:25:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130353182153007507"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1358791821585911811",
+          "start": 0,
+          "username": "misaka19614"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130353182153007507",
+    "in_reply_to_user_id": "1358791821585911811",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130350345746522290",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@misaka19614 这是什么"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2130350345746522290].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2130350345746522290",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2130350345746522290"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2130193264414441901",
+        "created_at": "2026-12-08T17:25:53.000Z",
+        "display_text_range": [
+          13,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T18:25:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130353182153007507"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1358791821585911811",
+              "start": 0,
+              "username": "misaka19614"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130353182153007507",
+        "in_reply_to_user_id": "1358791821585911811",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130350345746522290",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@misaka19614 这是什么"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130353182153007507",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2129483789466538252",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13297,
+          "following_count": 5795,
+          "like_count": 115093,
+          "listed_count": 28,
+          "media_count": 3028,
+          "tweet_count": 24423
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-08T14:56:47.000Z",
+        "description": "INFP-A/INFJ-A｜ 御坂御坂一名，即将变为一名社畜。喜欢交各种有趣的朋友，感兴趣的人会回fo ，净化TL，太多nsfw不会回fo抱歉@misaka19614@m.cmx.im instagram：misaka19614",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.misaka19614.com",
+                "end": 23,
+                "expanded_url": "http://blog.misaka19614.com",
+                "start": 0,
+                "url": "https://t.co/xSleydGQYt"
+              }
+            ]
+          }
+        },
+        "id": "1358791821585911811",
+        "is_identity_verified": false,
+        "location": "HK",
+        "most_recent_tweet_id": "2121632504247669017",
+        "name": "御坂 19614 号",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1358791821585911811/1702380985",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1595335644242640896/PB068QPm_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 70,
+          "following_count": 316,
+          "like_count": 5396,
+          "listed_count": 1,
+          "media_count": 263,
+          "tweet_count": 1883
+        },
+        "url": "https://t.co/xSleydGQYt",
+        "username": "misaka19614",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2129516820432556382",
+    "created_at": "2026-12-06T10:02:29.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T11:02:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129516820432556382"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/iseki_zero/sta…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/iseki_zero/status/2129512834619126059",
+          "start": 10,
+          "url": "https://t.co/zo6pD5lLr2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129516820432556382",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129512834619126059",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "后宫只能男生开吗😨 https://t.co/zo6pD5lLr2"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2129516820432556382",
+        "created_at": "2026-12-06T10:02:29.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T11:02:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129516820432556382"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/iseki_zero/sta…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/iseki_zero/status/2129512834619126059",
+              "start": 10,
+              "url": "https://t.co/zo6pD5lLr2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129516820432556382",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129512834619126059",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "后宫只能男生开吗😨 https://t.co/zo6pD5lLr2"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1105278946168397824",
+        "conversation_id": "2129486331722223699",
+        "created_at": "2026-12-06T09:46:38.000Z",
+        "display_text_range": [
+          17,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T10:46:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129512834619126059"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129512834619126059",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 24,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129486331722223699",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 人均后宫？那这性别比是不是有点离谱了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129516820432556382",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2129483789466538252",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13242,
+          "following_count": 5788,
+          "like_count": 114769,
+          "listed_count": 28,
+          "media_count": 3018,
+          "tweet_count": 24372
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-03-12T01:26:50.000Z",
+        "description": "26🚹中国人 | 愿能得到Miku的怀抱。 @iseki_stderr\n社交恐怖分子，请多关照\n新参MM24東25東阪26浜東阪ブルミ名東札ローソンデコMWY2526Expo25港韓雪25-27",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 22,
+                "username": "iseki_stderr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "iseki.space",
+                "end": 23,
+                "expanded_url": "https://iseki.space",
+                "start": 0,
+                "url": "https://t.co/Rszp41vPnp"
+              }
+            ]
+          }
+        },
+        "id": "1105278946168397824",
+        "is_identity_verified": true,
+        "location": "Next⇒MikuWithYou",
+        "most_recent_tweet_id": "2129512834619126059",
+        "name": "iseki➡️MikuWithYou",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1105278946168397824/1785701613",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1223461934428614657/HelElVGT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1138,
+          "following_count": 1615,
+          "like_count": 40387,
+          "listed_count": 5,
+          "media_count": 400,
+          "tweet_count": 12520
+        },
+        "url": "https://t.co/Rszp41vPnp",
+        "username": "iseki_zero",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

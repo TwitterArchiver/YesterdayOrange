@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2134244926733086847",
+    "created_at": "2026-12-19T11:10:17.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-19T12:10:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2134244926733086847"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/hateyoufku/sta…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/hateyoufku/status/2134244139592290307",
+          "start": 10,
+          "url": "https://t.co/lNJdMOxbdf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134244926733086847",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 4,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134244139592290307",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "想知道的可以私信我 https://t.co/lNJdMOxbdf"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2134244926733086847",
+        "created_at": "2026-12-19T11:10:17.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T12:10:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134244926733086847"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/hateyoufku/sta…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/hateyoufku/status/2134244139592290307",
+              "start": 10,
+              "url": "https://t.co/lNJdMOxbdf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134244926733086847",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134244139592290307",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "想知道的可以私信我 https://t.co/lNJdMOxbdf"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1601374830342782976",
+        "conversation_id": "2134243327486910659",
+        "created_at": "2026-12-19T11:07:09.000Z",
+        "display_text_range": [
+          17,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T12:07:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134244139592290307"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134244139592290307",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134243327486910659",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 做爱"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2134244926733086847",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2134215108259991957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13386,
+          "following_count": 5797,
+          "like_count": 116707,
+          "listed_count": 29,
+          "media_count": 3116,
+          "tweet_count": 24751
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-10T00:34:46.000Z",
+        "description": "原号主已逝（r.i.p.🕯️）",
+        "id": "1601374830342782976",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2134244139592290307",
+        "name": "我最大的秘密就是我死了",
+        "pinned_tweet_id": "2132104638325522464",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1601374830342782976/1795082636",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123138290312417280/ha2Sq6ma_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25,
+          "following_count": 53,
+          "like_count": 939,
+          "listed_count": 0,
+          "media_count": 59,
+          "tweet_count": 906
+        },
+        "url": "",
+        "username": "hateyoufku",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

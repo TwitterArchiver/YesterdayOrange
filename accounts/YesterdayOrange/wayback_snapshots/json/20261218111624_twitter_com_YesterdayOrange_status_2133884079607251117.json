@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2133860039173820752",
+    "created_at": "2026-12-18T11:16:24.000Z",
+    "display_text_range": [
+      16,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T12:16:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133884079607251117"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2121204053770436608",
+          "start": 0,
+          "username": "Anlingrong2521"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133884079607251117",
+    "in_reply_to_user_id": "2121204053770436608",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133860039173820752",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Anlingrong2521 我要和你交朋友🥰"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2133860039173820752",
+        "created_at": "2026-12-18T11:16:24.000Z",
+        "display_text_range": [
+          16,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T12:16:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133884079607251117"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2121204053770436608",
+              "start": 0,
+              "username": "Anlingrong2521"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133884079607251117",
+        "in_reply_to_user_id": "2121204053770436608",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133860039173820752",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Anlingrong2521 我要和你交朋友🥰"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2121204053770436608",
+        "conversation_id": "2133860039173820752",
+        "created_at": "2026-12-18T09:40:53.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T10:40:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133860039173820752"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yesterdayorang…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/yesterdayorange/status/2133609793780879470",
+              "start": 6,
+              "url": "https://t.co/zI6S6jtu6p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133860039173820752",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 71,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133609793780879470",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "作者是我🫥 https://t.co/zI6S6jtu6p"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133884079607251117",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2133847704514310194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13372,
+          "following_count": 5798,
+          "like_count": 116489,
+          "listed_count": 29,
+          "media_count": 3102,
+          "tweet_count": 24700
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-13T11:31:37.000Z",
+        "description": "我可以在你的世界中留下脚印吗🐾",
+        "id": "2121204053770436608",
+        "is_identity_verified": false,
+        "location": "Nanjing",
+        "most_recent_tweet_id": "2133862195520004425",
+        "name": "樱田",
+        "pinned_tweet_id": "2121908224425328669",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2121204053770436608/1794634067",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121204420046475264/aHPabH1M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 127,
+          "following_count": 122,
+          "like_count": 3992,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 243
+        },
+        "url": "",
+        "username": "Anlingrong2521",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

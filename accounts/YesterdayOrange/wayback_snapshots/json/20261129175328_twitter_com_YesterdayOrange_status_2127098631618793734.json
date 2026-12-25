@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2127098631618793734",
+    "created_at": "2026-11-29T17:53:28.000Z",
+    "display_text_range": [
+      0,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T18:53:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127098631618793734"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/shigureyukio/s…",
+          "end": 57,
+          "expanded_url": "https://twitter.com/shigureyukio/status/2126752391953588504",
+          "start": 34,
+          "url": "https://t.co/LK8HDGH3mz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127098631618793734",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126752391953588504",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我现在好难受，好痛苦，为什么我对所有人都这么好，可是每个人都孤立我 https://t.co/LK8HDGH3mz"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2127098631618793734",
+        "created_at": "2026-11-29T17:53:28.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T18:53:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127098631618793734"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/shigureyukio/s…",
+              "end": 57,
+              "expanded_url": "https://twitter.com/shigureyukio/status/2126752391953588504",
+              "start": 34,
+              "url": "https://t.co/LK8HDGH3mz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127098631618793734",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126752391953588504",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我现在好难受，好痛苦，为什么我对所有人都这么好，可是每个人都孤立我 https://t.co/LK8HDGH3mz"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2068300538815578112",
+        "conversation_id": "2126752391953588504",
+        "created_at": "2026-11-28T18:57:38.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T19:57:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126752391953588504"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126752391953588504",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2128,
+          "like_count": 41,
+          "quote_count": 1,
+          "reply_count": 16,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我现在好难受，好痛苦，为什么我对所有人都这么好，可是每个人都孤立我"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127098631618793734",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2126724047719604547",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13185,
+          "following_count": 5762,
+          "like_count": 113899,
+          "listed_count": 27,
+          "media_count": 2976,
+          "tweet_count": 24209
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-20T11:56:04.000Z",
+        "description": "一个傲娇的雌小鬼..脾气不好很任性\n可以随意对我发涩涩的评论或者私信\n但是我精力很低不怎么回\n人身攻击的直接拉黑，不会把我的一丝注意力给你\n还是处女嘻嘻\n属性是brat不懂自己去搜噢",
+        "id": "2068300538815578112",
+        "is_identity_verified": false,
+        "location": "泡泡52喵，接瑟瑟陪聊和半绿爸爸活",
+        "most_recent_tweet_id": "2126752391953588504",
+        "name": "時雨",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2068300538815578112/1786016503",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068302157183660032/c72eimOL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 199,
+          "following_count": 66,
+          "like_count": 74,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 48
+        },
+        "url": "",
+        "username": "ShigureYukio",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

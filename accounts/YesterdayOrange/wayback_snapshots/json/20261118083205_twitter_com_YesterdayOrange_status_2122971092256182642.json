@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2122971092256182642",
+    "created_at": "2026-11-18T08:32:05.000Z",
+    "display_text_range": [
+      0,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T09:32:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122971092256182642"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ethiburfellina…",
+          "end": 41,
+          "expanded_url": "https://twitter.com/ethiburfellina/status/2122970347683344720",
+          "start": 18,
+          "url": "https://t.co/06uN5b2Li3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122971092256182642",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122970347683344720",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我还以为北京不会有这么低的月薪（） https://t.co/06uN5b2Li3"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2122971092256182642",
+        "created_at": "2026-11-18T08:32:05.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T09:32:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122971092256182642"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ethiburfellina…",
+              "end": 41,
+              "expanded_url": "https://twitter.com/ethiburfellina/status/2122970347683344720",
+              "start": 18,
+              "url": "https://t.co/06uN5b2Li3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122971092256182642",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122970347683344720",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我还以为北京不会有这么低的月薪（） https://t.co/06uN5b2Li3"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2104652147891593216",
+        "conversation_id": "2122957299337879840",
+        "created_at": "2026-11-18T08:29:08.000Z",
+        "display_text_range": [
+          17,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T09:29:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122970347683344720"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122970347683344720",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122957299337879840",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 我还以为北京不会有这么低的月薪（）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122971092256182642",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2122934312589041923",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13137,
+          "following_count": 5748,
+          "like_count": 112148,
+          "listed_count": 28,
+          "media_count": 2872,
+          "tweet_count": 23880
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-28T19:20:29.000Z",
+        "description": "07,amab,mtf\n原号@Fangjianhu0000",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 14,
+                "username": "Fangjianhu0000"
+              }
+            ]
+          }
+        },
+        "id": "2104652147891593216",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122970347683344720",
+        "name": "Ethiburfellina🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2121267095778591148",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2104652147891593216/1790625361",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104652733294772224/bU7p65q8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 315,
+          "following_count": 344,
+          "like_count": 2907,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 403
+        },
+        "url": "",
+        "username": "Ethiburfellina",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

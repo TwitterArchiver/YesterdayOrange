@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2127475487379443773",
+    "created_at": "2026-11-30T19:18:33.000Z",
+    "display_text_range": [
+      17,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T20:18:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127482432098382082"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1902531287665233920",
+          "start": 0,
+          "username": "hanhanshui49070"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127482432098382082",
+    "in_reply_to_user_id": "1902531287665233920",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127480400129982956",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hanhanshui49070 你们怎么了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2127475487379443773",
+        "created_at": "2026-11-30T19:18:33.000Z",
+        "display_text_range": [
+          17,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T20:18:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127482432098382082"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1902531287665233920",
+              "start": 0,
+              "username": "hanhanshui49070"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127482432098382082",
+        "in_reply_to_user_id": "1902531287665233920",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127480400129982956",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hanhanshui49070 你们怎么了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1902531287665233920",
+        "conversation_id": "2127475487379443773",
+        "created_at": "2026-11-30T19:10:28.000Z",
+        "display_text_range": [
+          17,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T20:10:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127480400129982956"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127480400129982956",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127475487379443773",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 半年前的恋人向我道歉表白可以吗？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127482432098382082",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2127343614770700446",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13188,
+          "following_count": 5767,
+          "like_count": 114020,
+          "listed_count": 27,
+          "media_count": 2980,
+          "tweet_count": 24242
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-20T01:23:16.000Z",
+        "description": "生理男    偶尔发些碎碎念.",
+        "id": "1902531287665233920",
+        "is_identity_verified": false,
+        "location": "United States",
+        "most_recent_tweet_id": "2127482366310625418",
+        "name": "𝙋𝙧𝙤𝙯𝙖𝙘.",
+        "pinned_tweet_id": "2110150542106489282",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1902531287665233920/1794191714",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125176401116667904/6pPXPWAP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 85,
+          "following_count": 426,
+          "like_count": 1728,
+          "listed_count": 0,
+          "media_count": 27,
+          "tweet_count": 729
+        },
+        "url": "",
+        "username": "hanhanshui49070",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

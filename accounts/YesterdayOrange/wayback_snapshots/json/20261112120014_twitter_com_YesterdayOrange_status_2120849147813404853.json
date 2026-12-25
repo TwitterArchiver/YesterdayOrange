@@ -1,0 +1,343 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2120800719536263575",
+    "created_at": "2026-11-12T12:00:14.000Z",
+    "display_text_range": [
+      23,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T13:00:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120849147813404853"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1842067121024729089",
+          "start": 0,
+          "username": "bugyaluwang"
+        },
+        {
+          "end": 22,
+          "id": "1144057372769341440",
+          "start": 13,
+          "username": "AkinoNya"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120849147813404853",
+    "in_reply_to_user_id": "1842067121024729089",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120848520253235574",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bugyaluwang @AkinoNya 互关喵w"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2120800719536263575",
+        "created_at": "2026-11-12T12:00:14.000Z",
+        "display_text_range": [
+          23,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T13:00:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120849147813404853"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1842067121024729089",
+              "start": 0,
+              "username": "bugyaluwang"
+            },
+            {
+              "end": 22,
+              "id": "1144057372769341440",
+              "start": 13,
+              "username": "AkinoNya"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120849147813404853",
+        "in_reply_to_user_id": "1842067121024729089",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120848520253235574",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bugyaluwang @AkinoNya 互关喵w"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1842067121024729089",
+        "conversation_id": "2120800719536263575",
+        "created_at": "2026-11-12T11:57:45.000Z",
+        "display_text_range": [
+          27,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T12:57:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120848520253235574"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1144057372769341440",
+              "start": 0,
+              "username": "AkinoNya"
+            },
+            {
+              "end": 26,
+              "id": "1788485889225834496",
+              "start": 10,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120848520253235574",
+        "in_reply_to_user_id": "1144057372769341440",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120805891503223142",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AkinoNya @YesterdayOrange 985 211 吗😭太酷辣"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120849147813404853",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2120780714643984649",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12947,
+          "following_count": 5717,
+          "like_count": 110960,
+          "listed_count": 27,
+          "media_count": 2813,
+          "tweet_count": 23653
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-04T05:00:13.000Z",
+        "description": "Full Stack Engineer | Pre @Tencent @miHoYo\nUp to this point, one still looks forward to a beautiful future.\nhttps://t.co/TTWCqXHHnT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 26,
+                "username": "Tencent"
+              },
+              {
+                "end": 42,
+                "start": 35,
+                "username": "miHoYo"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "github.com/GrinZero",
+                "end": 131,
+                "expanded_url": "https://github.com/GrinZero",
+                "start": 108,
+                "url": "https://t.co/TTWCqXHHnT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bugyaluwang.vercel.app",
+                "end": 23,
+                "expanded_url": "https://bugyaluwang.vercel.app/",
+                "start": 0,
+                "url": "https://t.co/bBiPDkkNWz"
+              }
+            ]
+          }
+        },
+        "id": "1842067121024729089",
+        "is_identity_verified": false,
+        "location": "Online World",
+        "most_recent_tweet_id": "2120848520253235574",
+        "name": "bugyaluwang",
+        "pinned_tweet_id": "2101212208684544481",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1842067121024729089/1728453527",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1843893648301404164/-QhOrQkq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 382,
+          "following_count": 245,
+          "like_count": 1580,
+          "listed_count": 1,
+          "media_count": 63,
+          "tweet_count": 1016
+        },
+        "url": "https://t.co/bBiPDkkNWz",
+        "username": "bugyaluwang",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-06-27T01:38:28.000Z",
+        "description": "😖 CS is Trash | 👩‍💻 ex-FOSS Developer (@realV2Fly) | 📈 Losing Money in Stock Market | 💬 en, zh-CN, zh-TW\nAI 源头代充: https://t.co/PRsQEOuj1B (Plus 低于 107)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 39,
+                "username": "realV2Fly"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "store.akinokaede.com",
+                "end": 137,
+                "expanded_url": "http://store.akinokaede.com",
+                "start": 114,
+                "url": "https://t.co/PRsQEOuj1B"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "akinokae.de",
+                "end": 23,
+                "expanded_url": "https://akinokae.de",
+                "start": 0,
+                "url": "https://t.co/uNiGTwQcTQ"
+              }
+            ]
+          }
+        },
+        "id": "1144057372769341440",
+        "is_identity_verified": false,
+        "location": "_fw_start + 0x200000",
+        "most_recent_tweet_id": "2120839239697105169",
+        "name": "秋野かえで",
+        "pinned_tweet_id": "2116105438777520387",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1144057372769341440/1785952114",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085060269676670976/wuTmo_dd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 490,
+          "following_count": 159,
+          "like_count": 180,
+          "listed_count": 1,
+          "media_count": 64,
+          "tweet_count": 1508
+        },
+        "url": "https://t.co/uNiGTwQcTQ",
+        "username": "AkinoNya",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

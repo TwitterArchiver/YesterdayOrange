@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2108862883153276953",
+    "created_at": "2026-11-04T06:05:58.000Z",
+    "display_text_range": [
+      9,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T07:05:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117860890079047749"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "887088393594601472",
+          "start": 0,
+          "username": "zcjrony"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117860890079047749",
+    "in_reply_to_user_id": "887088393594601472",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117853622512083388",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zcjrony 抱抱你哦，你辛苦了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2108862883153276953",
+        "created_at": "2026-11-04T06:05:58.000Z",
+        "display_text_range": [
+          9,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T07:05:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117860890079047749"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "887088393594601472",
+              "start": 0,
+              "username": "zcjrony"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117860890079047749",
+        "in_reply_to_user_id": "887088393594601472",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117853622512083388",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zcjrony 抱抱你哦，你辛苦了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "887088393594601472",
+        "conversation_id": "2108862883153276953",
+        "created_at": "2026-11-04T05:37:06.000Z",
+        "display_text_range": [
+          17,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T06:37:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117853622512083388"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117853622512083388",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117660449324044440",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 我不知道"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117860890079047749",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2117577086760255836",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12858,
+          "following_count": 5690,
+          "like_count": 109784,
+          "listed_count": 27,
+          "media_count": 2776,
+          "tweet_count": 23341
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-07-17T23:15:29.000Z",
+        "description": "I love all kinds of transport and stories~\n\nMLP/Nichijou/Aviation Geek/Railfan/use 🇨🇳 & 🇬🇧/studying 🇯🇵 & 🇫🇷",
+        "id": "887088393594601472",
+        "is_identity_verified": false,
+        "location": "Beijing",
+        "most_recent_tweet_id": "2117853622512083388",
+        "name": "zcjrony",
+        "pinned_tweet_id": "1880650733785415760",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/887088393594601472/1756502553",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1114149419983736832/j_8AIluv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 758,
+          "following_count": 1142,
+          "like_count": 65305,
+          "listed_count": 2,
+          "media_count": 1122,
+          "tweet_count": 4717
+        },
+        "url": "",
+        "username": "zcjrony",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

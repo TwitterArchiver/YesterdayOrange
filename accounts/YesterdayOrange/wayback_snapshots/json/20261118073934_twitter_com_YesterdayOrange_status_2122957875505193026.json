@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2122953594626601320",
+    "created_at": "2026-11-18T07:39:34.000Z",
+    "display_text_range": [
+      14,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T08:39:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122957875505193026"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1747440036621242368",
+          "start": 0,
+          "username": "DanaStingray"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122957875505193026",
+    "in_reply_to_user_id": "1747440036621242368",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122957670059512309",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@DanaStingray 真的"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 100,
+        "media_key": "16_2122957657715650561",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HXZCveVWMAEKxhW.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HXZCveVWMAEKxhW.mp4"
+          }
+        ],
+        "width": 150
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2122953594626601320",
+        "created_at": "2026-11-18T07:39:34.000Z",
+        "display_text_range": [
+          14,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T08:39:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122957875505193026"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1747440036621242368",
+              "start": 0,
+              "username": "DanaStingray"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122957875505193026",
+        "in_reply_to_user_id": "1747440036621242368",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122957670059512309",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DanaStingray 真的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2122957657715650561"
+          ]
+        },
+        "author_id": "1747440036621242368",
+        "conversation_id": "2122953594626601320",
+        "created_at": "2026-11-18T07:38:45.000Z",
+        "display_text_range": [
+          17,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T08:38:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122957670059512309"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/a6XgV3c6cN",
+              "end": 45,
+              "expanded_url": "https://x.com/DanaStingray/status/2122957670059512309/photo/1",
+              "media_key": "16_2122957657715650561",
+              "start": 22,
+              "url": "https://t.co/a6XgV3c6cN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122957670059512309",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "16_2122957657715650561"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122953594626601320",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 真的假的 https://t.co/a6XgV3c6cN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122957875505193026",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2122934312589041923",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13135,
+          "following_count": 5749,
+          "like_count": 112133,
+          "listed_count": 27,
+          "media_count": 2872,
+          "tweet_count": 23877
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-17T02:06:15.000Z",
+        "description": "一切都会好起来的",
+        "id": "1747440036621242368",
+        "is_identity_verified": false,
+        "location": "Прекрасное далёко , В будущем",
+        "most_recent_tweet_id": "2122957670059512309",
+        "name": "Tabakoshka",
+        "pinned_tweet_id": "2120071109974397271",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1747440036621242368/1793991300",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121704939797856256/SVrD0V8C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 34,
+          "following_count": 303,
+          "like_count": 2276,
+          "listed_count": 0,
+          "media_count": 156,
+          "tweet_count": 681
+        },
+        "url": "",
+        "username": "DanaStingray",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

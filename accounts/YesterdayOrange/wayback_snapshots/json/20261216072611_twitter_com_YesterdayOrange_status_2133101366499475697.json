@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "ディスクリプション",
+          "id": "2115733262026883073",
+          "name": "クエリテスト7（キーワードのみ）"
+        }
+      }
+    ],
+    "conversation_id": "2133101366499475697",
+    "created_at": "2026-12-16T07:26:11.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T08:26:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2133101366499475697"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/rezubmarine/st…",
+          "end": 100,
+          "expanded_url": "https://twitter.com/rezubmarine/status/2132784294007636186",
+          "start": 77,
+          "url": "https://t.co/fXzyc2Ze3d"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133101366499475697",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132784294007636186",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你是直男吧，我身边的男同都是有钱的，没事就旅行看演唱会，都有性生活，多的是时间和crush见面，天天不是寿司郎就是一绪海底捞，怎么你天天上班上学呢... https://t.co/fXzyc2Ze3d"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "ディスクリプション",
+              "id": "2115733262026883073",
+              "name": "クエリテスト7（キーワードのみ）"
+            }
+          }
+        ],
+        "conversation_id": "2133101366499475697",
+        "created_at": "2026-12-16T07:26:11.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T08:26:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133101366499475697"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/rezubmarine/st…",
+              "end": 100,
+              "expanded_url": "https://twitter.com/rezubmarine/status/2132784294007636186",
+              "start": 77,
+              "url": "https://t.co/fXzyc2Ze3d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133101366499475697",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132784294007636186",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你是直男吧，我身边的男同都是有钱的，没事就旅行看演唱会，都有性生活，多的是时间和crush见面，天天不是寿司郎就是一绪海底捞，怎么你天天上班上学呢... https://t.co/fXzyc2Ze3d"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029581409959178240",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "ディスクリプション",
+              "id": "2115733262026883073",
+              "name": "クエリテスト7（キーワードのみ）"
+            }
+          }
+        ],
+        "conversation_id": "2132784294007636186",
+        "created_at": "2026-12-15T10:26:15.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T11:26:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132784294007636186"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2132784294007636186",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 39,
+          "impression_count": 58336,
+          "like_count": 783,
+          "quote_count": 32,
+          "reply_count": 59,
+          "retweet_count": 48
+        },
+        "reply_settings": "everyone",
+        "text": "你是直男吧，我身边的男同都是有钱的，没事就旅行看演唱会，都有性生活，多的是时间和crush见面，天天不是寿司郎就是一绪海底捞，怎么你天天上班上学呢..."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133101366499475697",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2133098559088336928",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13346,
+          "following_count": 5795,
+          "like_count": 116210,
+          "listed_count": 28,
+          "media_count": 3081,
+          "tweet_count": 24630
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-05T15:35:01.000Z",
+        "description": "Me fragments :: 🏳️‍🌈 in a relationship :: Backup @VoidZubmarine",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 49,
+                "username": "VoidZubmarine"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "zubmarine.net",
+                "end": 23,
+                "expanded_url": "http://zubmarine.net",
+                "start": 0,
+                "url": "https://t.co/HTYaFoTfBQ"
+              }
+            ]
+          }
+        },
+        "id": "2029581409959178240",
+        "is_identity_verified": false,
+        "location": "Limbus Company",
+        "most_recent_tweet_id": "2133088183944364477",
+        "name": "广南东路提点刑狱公事希尔大人",
+        "pinned_tweet_id": "2067044255261221282",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029581409959178240/1772726287",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115799148985450496/BdDswgLg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3734,
+          "following_count": 573,
+          "like_count": 15339,
+          "listed_count": 4,
+          "media_count": 312,
+          "tweet_count": 3113
+        },
+        "url": "https://t.co/HTYaFoTfBQ",
+        "username": "reZubmarine",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

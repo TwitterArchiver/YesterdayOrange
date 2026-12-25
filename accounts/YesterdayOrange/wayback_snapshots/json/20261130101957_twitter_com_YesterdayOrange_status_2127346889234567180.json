@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2127346889234567180",
+    "created_at": "2026-11-30T10:19:57.000Z",
+    "display_text_range": [
+      0,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T11:19:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127346889234567180"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ttyzyw/status/…",
+          "end": 54,
+          "expanded_url": "https://twitter.com/ttyzyw/status/2127345140700426440",
+          "start": 31,
+          "url": "https://t.co/WdhaaiSzFj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127346889234567180",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127345140700426440",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这两年计算机毕业的人，填志愿是高位接盘，现在是狠狠吃时代黑利 https://t.co/WdhaaiSzFj"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2127346889234567180",
+        "created_at": "2026-11-30T10:19:57.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T11:19:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127346889234567180"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ttyzyw/status/…",
+              "end": 54,
+              "expanded_url": "https://twitter.com/ttyzyw/status/2127345140700426440",
+              "start": 31,
+              "url": "https://t.co/WdhaaiSzFj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127346889234567180",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127345140700426440",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这两年计算机毕业的人，填志愿是高位接盘，现在是狠狠吃时代黑利 https://t.co/WdhaaiSzFj"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1426395867741777921",
+        "conversation_id": "2127343614770700446",
+        "created_at": "2026-11-30T10:13:00.000Z",
+        "display_text_range": [
+          17,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T11:13:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127345140700426440"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127345140700426440",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127344401735352483",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 可能是贴主早毕业了几年吧😔时代红利没办法"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127346889234567180",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2127343614770700446",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13186,
+          "following_count": 5766,
+          "like_count": 113965,
+          "listed_count": 27,
+          "media_count": 2977,
+          "tweet_count": 24226
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-14T04:10:56.000Z",
+        "description": "此人很懒，没有简介。",
+        "id": "1426395867741777921",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127345140700426440",
+        "name": "yuese",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1426395867741777921/1788704393",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115775696224296960/Lw0xXvk0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 39,
+          "following_count": 67,
+          "like_count": 5016,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 602
+        },
+        "url": "",
+        "username": "ttyzyw",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

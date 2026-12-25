@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2119115866860401095",
+    "created_at": "2026-11-07T17:15:07.000Z",
+    "display_text_range": [
+      17,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T18:15:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119116449012920657"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1238340406980591616",
+          "start": 0,
+          "username": "Taylor599ts0208"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119116449012920657",
+    "in_reply_to_user_id": "1238340406980591616",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119115866860401095",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Taylor599ts0208 太哈人了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2119115866860401095",
+        "created_at": "2026-11-07T17:15:07.000Z",
+        "display_text_range": [
+          17,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T18:15:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119116449012920657"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1238340406980591616",
+              "start": 0,
+              "username": "Taylor599ts0208"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119116449012920657",
+        "in_reply_to_user_id": "1238340406980591616",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119115866860401095",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Taylor599ts0208 太哈人了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1238340406980591616",
+        "conversation_id": "2119115866860401095",
+        "created_at": "2026-11-07T17:12:48.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T18:12:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119115866860401095"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119115866860401095",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "现在的小孩子挺可怕的，，之前快下班的时候一个小学生跟我聊天说有别的学生把另一个助教老师的抖音扒出来了，，然后知道她是附近几公里之外的师大读大三😇我对人类的窥私欲感到震惊（我跟其他的助教完全不认识）😇这时候只能庆幸我根本不玩任何短视频软件也根本不暴露信息😇"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119116449012920657",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2117872593776914551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12896,
+          "following_count": 5712,
+          "like_count": 110253,
+          "listed_count": 27,
+          "media_count": 2787,
+          "tweet_count": 23430
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-13T05:46:02.000Z",
+        "description": "♀ISFP-T点赞狂魔and转发狂魔\n爱磕gl的医学生罢了，，誓死守护家产\n把推特当成QQ空间来刷，发的内容跟我的QQ空间一样都是各种garbage",
+        "id": "1238340406980591616",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119116118078235116",
+        "name": "莫西沙星",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1238340406980591616/1783691054",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116622130586771456/Ug1rjjZC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20,
+          "following_count": 56,
+          "like_count": 2025,
+          "listed_count": 0,
+          "media_count": 43,
+          "tweet_count": 1973
+        },
+        "url": "",
+        "username": "Taylor599ts0208",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

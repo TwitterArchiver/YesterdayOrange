@@ -1,0 +1,374 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to education such as colleges, school material, schools",
+          "id": "1552291412820893697",
+          "name": "Education Business"
+        }
+      }
+    ],
+    "conversation_id": "2131793295433216225",
+    "created_at": "2026-12-12T16:48:23.000Z",
+    "display_text_range": [
+      0,
+      79
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T17:46:09.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2131792736475107810",
+      "2131793295433216225"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/richardiomee/s…",
+          "end": 103,
+          "expanded_url": "https://twitter.com/richardiomee/status/2131790073603764225",
+          "start": 80,
+          "url": "https://t.co/8x4io8Xm60"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131793295433216225",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131790073603764225",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "老师应该教导学生向上向善，而不是鼓励学生异化自己，尽管老师的行为是合法的，但是道德上缺少基本的底线意识。\n教育帮助一个人成为他自己，而不是帮助一个人成为工具。 https://t.co/8x4io8Xm60"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3525,
+        "media_key": "3_2131790061238943744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZWjxBfbAAAWc-k.jpg",
+        "width": 1264
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2131792736475107810",
+        "created_at": "2026-12-12T16:46:09.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T17:46:09.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131792736475107810",
+          "2131793295433216225"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/richardiomee/s…",
+              "end": 76,
+              "expanded_url": "https://twitter.com/richardiomee/status/2131790073603764225",
+              "start": 53,
+              "url": "https://t.co/8x4io8Xm60"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131792736475107810",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 30,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131790073603764225",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "老师应该教导学生向上向善，而不是鼓励学生异化自己，尽管老师的行为是合法的，但是道德上缺少基本的底线意识。 https://t.co/8x4io8Xm60"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to education such as colleges, school material, schools",
+              "id": "1552291412820893697",
+              "name": "Education Business"
+            }
+          }
+        ],
+        "conversation_id": "2131793295433216225",
+        "created_at": "2026-12-12T16:48:23.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T17:46:09.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131792736475107810",
+          "2131793295433216225"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/richardiomee/s…",
+              "end": 103,
+              "expanded_url": "https://twitter.com/richardiomee/status/2131790073603764225",
+              "start": 80,
+              "url": "https://t.co/8x4io8Xm60"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131793295433216225",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131790073603764225",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "老师应该教导学生向上向善，而不是鼓励学生异化自己，尽管老师的行为是合法的，但是道德上缺少基本的底线意识。\n教育帮助一个人成为他自己，而不是帮助一个人成为工具。 https://t.co/8x4io8Xm60"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131790061238943744"
+          ]
+        },
+        "author_id": "2118500815426199552",
+        "conversation_id": "2131278788709531803",
+        "created_at": "2026-12-12T16:35:34.000Z",
+        "display_text_range": [
+          27,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T17:35:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131790073603764225"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2096188848263008256",
+              "start": 0,
+              "username": "404Klukay"
+            },
+            {
+              "end": 27,
+              "id": "1788485889225834496",
+              "start": 11,
+              "username": "YesterdayOrange"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/s6bA7KqxVD",
+              "end": 51,
+              "expanded_url": "https://x.com/Richardiomee/status/2131790073603764225/photo/1",
+              "media_key": "3_2131790061238943744",
+              "start": 28,
+              "url": "https://t.co/s6bA7KqxVD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131790073603764225",
+        "in_reply_to_user_id": "2096188848263008256",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2131790061238943744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 49,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131789590256357574",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@404Klukay @YesterdayOrange https://t.co/s6bA7KqxVD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131793295433216225",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2131639364530933902",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13329,
+          "following_count": 5795,
+          "like_count": 115768,
+          "listed_count": 28,
+          "media_count": 3052,
+          "tweet_count": 24527
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-06T00:29:51.000Z",
+        "description": "",
+        "id": "2118500815426199552",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131790073603764225",
+        "name": "Richard",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 4,
+          "like_count": 5,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 11
+        },
+        "url": "",
+        "username": "Richardiomee",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-05T10:50:40.000Z",
+        "description": "",
+        "id": "2096188848263008256",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131791125384233288",
+        "name": "凛ゆう",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2096188848263008256/1795421834",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096189369178873856/cLTrS5-i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 50,
+          "like_count": 633,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 124
+        },
+        "url": "",
+        "username": "404Klukay",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2122719013545664967",
+    "created_at": "2026-11-17T15:50:25.000Z",
+    "display_text_range": [
+      0,
+      77
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T16:50:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122719013545664967"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/moekafuuchino/…",
+          "end": 101,
+          "expanded_url": "https://twitter.com/moekafuuchino/status/2122716895984189904",
+          "start": 78,
+          "url": "https://t.co/ns1qickm8T"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122719013545664967",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122716895984189904",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我觉得这个假设太乐观了……\n你秋招都没找到实习，技术栈也停留在前端，指望之后找实习这么顺利有点难。\n感觉不如把海硕的钱拿去躺平，40万你打工要攒十年呢…… https://t.co/ns1qickm8T"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2122719013545664967",
+        "created_at": "2026-11-17T15:50:25.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T16:50:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122719013545664967"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/moekafuuchino/…",
+              "end": 101,
+              "expanded_url": "https://twitter.com/moekafuuchino/status/2122716895984189904",
+              "start": 78,
+              "url": "https://t.co/ns1qickm8T"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122719013545664967",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122716895984189904",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我觉得这个假设太乐观了……\n你秋招都没找到实习，技术栈也停留在前端，指望之后找实习这么顺利有点难。\n感觉不如把海硕的钱拿去躺平，40万你打工要攒十年呢…… https://t.co/ns1qickm8T"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090993417744719872",
+        "conversation_id": "2122705752540537268",
+        "created_at": "2026-11-17T15:42:00.000Z",
+        "display_text_range": [
+          17,
+          154
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T16:42:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122716895984189904"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122716895984189904",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 31,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122715262810214879",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 港硕认可度比本校强就是，毕竟一堆9本过去读。\n感觉如果真的决定走港硕这条路，我得学后端开发和Agent，然后争取在入学之前就有一段全栈/Agent实习，不可能继续做前端了。\n港硕对我来说算是改变方向的机会，就是不知道能不能把握住机会，真的学点什么了，这也是我在评估的点之一。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122719013545664967",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2122245347233964079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13111,
+          "following_count": 5737,
+          "like_count": 112001,
+          "listed_count": 27,
+          "media_count": 2866,
+          "tweet_count": 23843
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-22T02:51:15.000Z",
+        "description": "Life swings like a pendulum backward and forward between pain and boredom | 男的 | tg: https://t.co/IuukNVwvJq",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+5z_gCbEFiWxkN…",
+                "end": 108,
+                "expanded_url": "https://t.me/+5z_gCbEFiWxkNjc9",
+                "start": 85,
+                "url": "https://t.co/IuukNVwvJq"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "deeplemon.win",
+                "end": 23,
+                "expanded_url": "https://www.deeplemon.win/",
+                "start": 0,
+                "url": "https://t.co/nejlUCxYOA"
+              }
+            ]
+          }
+        },
+        "id": "2090993417744719872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122716895984189904",
+        "name": "智乃",
+        "pinned_tweet_id": "2100234238310387902",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090993417744719872/1787367216",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090995335971950592/9TidCFGQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 609,
+          "following_count": 341,
+          "like_count": 2656,
+          "listed_count": 1,
+          "media_count": 120,
+          "tweet_count": 723
+        },
+        "url": "https://t.co/nejlUCxYOA",
+        "username": "moeKafuuChino",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2118389594668610037",
+    "created_at": "2026-11-06T06:30:09.000Z",
+    "display_text_range": [
+      8,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T07:30:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118591749790880045"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2081472398390353920",
+          "start": 0,
+          "username": "myz_cn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118591749790880045",
+    "in_reply_to_user_id": "2081472398390353920",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118541564393734350",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@myz_cn 互关喵"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2118389594668610037",
+        "created_at": "2026-11-06T06:30:09.000Z",
+        "display_text_range": [
+          8,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T07:30:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118591749790880045"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2081472398390353920",
+              "start": 0,
+              "username": "myz_cn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118591749790880045",
+        "in_reply_to_user_id": "2081472398390353920",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118541564393734350",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@myz_cn 互关喵"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2081472398390353920",
+        "conversation_id": "2118389594668610037",
+        "created_at": "2026-11-06T03:10:44.000Z",
+        "display_text_range": [
+          17,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T04:10:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118541564393734350"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118541564393734350",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118389594668610037",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118591749790880045",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2117872593776914551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12855,
+          "following_count": 5696,
+          "like_count": 110047,
+          "listed_count": 27,
+          "media_count": 2785,
+          "tweet_count": 23394
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-26T20:11:54.000Z",
+        "description": "祝你幸福，陌生人。",
+        "id": "2081472398390353920",
+        "is_identity_verified": false,
+        "location": "你家地下室",
+        "most_recent_tweet_id": "2118541564393734350",
+        "name": "myz.",
+        "pinned_tweet_id": "2111976124649796000",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2081472398390353920/1789280669",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107285386292543488/OyWxemyY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 284,
+          "following_count": 19,
+          "like_count": 11160,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 337
+        },
+        "url": "",
+        "username": "myz_cn",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

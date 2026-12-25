@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2116595900860751890",
+    "created_at": "2026-11-07T17:55:52.000Z",
+    "display_text_range": [
+      15,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T18:55:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119126704765681858"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2089133191797899264",
+          "start": 0,
+          "username": "HUSTer26re_nc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119126704765681858",
+    "in_reply_to_user_id": "2089133191797899264",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116596336602870240",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HUSTer26re_nc 没招了，不过武汉不是很贵，实习租房吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2116595900860751890",
+        "created_at": "2026-11-07T17:55:52.000Z",
+        "display_text_range": [
+          15,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T18:55:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119126704765681858"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2089133191797899264",
+              "start": 0,
+              "username": "HUSTer26re_nc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119126704765681858",
+        "in_reply_to_user_id": "2089133191797899264",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116596336602870240",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HUSTer26re_nc 没招了，不过武汉不是很贵，实习租房吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2089133191797899264",
+        "conversation_id": "2116595900860751890",
+        "created_at": "2026-10-31T18:21:05.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T19:21:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116596336602870240"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116596336602870240",
+        "in_reply_to_user_id": "2089133191797899264",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 111,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116595900860751890",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我承认我有点做题区了，但谁都不希望舍友这样吧。。。至少没买个耳机考虑下别人感受吧\n至少为自己的未来考虑考虑吧。而且图书馆又不是二十四小时开的。。总要在宿舍里待的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119126704765681858",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2117872593776914551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12896,
+          "following_count": 5712,
+          "like_count": 110261,
+          "listed_count": 27,
+          "media_count": 2787,
+          "tweet_count": 23440
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-16T23:33:50.000Z",
+        "description": "",
+        "id": "2089133191797899264",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118744980806320493",
+        "name": "RedirtErika",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089133841155756032/mOR8_G7t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9,
+          "following_count": 116,
+          "like_count": 147,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 37
+        },
+        "url": "",
+        "username": "HUSTer26re_nc",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

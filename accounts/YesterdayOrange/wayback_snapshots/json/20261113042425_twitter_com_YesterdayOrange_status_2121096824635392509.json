@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2121096824635392509",
+    "created_at": "2026-11-13T04:24:25.000Z",
+    "display_text_range": [
+      0,
+      124
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T05:24:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121096824635392509"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2090993417744719872",
+          "start": 3,
+          "username": "moeKafuuChino"
+        },
+        {
+          "end": 35,
+          "id": "1788485889225834496",
+          "start": 19,
+          "username": "YesterdayOrange"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121096824635392509",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121094253178962016",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @moeKafuuChino: @YesterdayOrange 现在计算机只适合两种人：\n真正热爱计算机，能够乐此不疲写程序/打竞赛的人，最好高中有NOIP经历，推特这种人非常多。\n特别能吃苦特别能卷，能把大学甚至是未来的生活当高中过的人。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2121096824635392509",
+        "created_at": "2026-11-13T04:24:25.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T05:24:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121096824635392509"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2090993417744719872",
+              "start": 3,
+              "username": "moeKafuuChino"
+            },
+            {
+              "end": 35,
+              "id": "1788485889225834496",
+              "start": 19,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121096824635392509",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121094253178962016",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @moeKafuuChino: @YesterdayOrange 现在计算机只适合两种人：\n真正热爱计算机，能够乐此不疲写程序/打竞赛的人，最好高中有NOIP经历，推特这种人非常多。\n特别能吃苦特别能卷，能把大学甚至是未来的生活当高中过的人。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090993417744719872",
+        "conversation_id": "2121071498584826365",
+        "created_at": "2026-11-13T04:14:12.000Z",
+        "display_text_range": [
+          17,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T05:14:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121094253178962016"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121094253178962016",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 29,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121071498584826365",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 现在计算机只适合两种人：\n真正热爱计算机，能够乐此不疲写程序/打竞赛的人，最好高中有NOIP经历，推特这种人非常多。\n特别能吃苦特别能卷，能把大学甚至是未来的生活当高中过的人。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121096824635392509",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2121061051743731843",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13033,
+          "following_count": 5719,
+          "like_count": 111072,
+          "listed_count": 27,
+          "media_count": 2814,
+          "tweet_count": 23670
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-22T02:51:15.000Z",
+        "description": "Life swings like a pendulum backward and forward between pain and boredom | 男的 | tg: https://t.co/IuukNVwvJq",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+5z_gCbEFiWxkN…",
+                "end": 108,
+                "expanded_url": "https://t.me/+5z_gCbEFiWxkNjc9",
+                "start": 85,
+                "url": "https://t.co/IuukNVwvJq"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "deeplemon.win",
+                "end": 23,
+                "expanded_url": "https://www.deeplemon.win/",
+                "start": 0,
+                "url": "https://t.co/nejlUCxYOA"
+              }
+            ]
+          }
+        },
+        "id": "2090993417744719872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121094253178962016",
+        "name": "智乃",
+        "pinned_tweet_id": "2100234238310387902",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090993417744719872/1787367216",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090995335971950592/9TidCFGQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 564,
+          "following_count": 307,
+          "like_count": 2526,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 678
+        },
+        "url": "https://t.co/nejlUCxYOA",
+        "username": "moeKafuuChino",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

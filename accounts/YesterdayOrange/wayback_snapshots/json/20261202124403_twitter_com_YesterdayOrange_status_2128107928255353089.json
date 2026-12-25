@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128061013660733440"
+      ],
+      "media_source_tweet_id": [
+        "2128061027552301122"
+      ]
+    },
+    "author_id": "1788485889225834496",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2128107928255353089",
+    "created_at": "2026-12-02T12:44:03.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T13:44:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128107928255353089"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1414046846645792770",
+          "start": 3,
+          "username": "Mor361917"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/baRoMB0ngv",
+          "end": 53,
+          "expanded_url": "https://x.com/Mor361917/status/2128061027552301122/photo/1",
+          "media_key": "3_2128061013660733440",
+          "start": 30,
+          "url": "https://t.co/baRoMB0ngv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128107928255353089",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2128061013660733440"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128061027552301122",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Mor361917: 抽空做了北非蛋\n熟悉的味道🤤 https://t.co/baRoMB0ngv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1542,
+        "media_key": "3_2128061013660733440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYhkN4ubEAAGyhR.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128061013660733440"
+          ],
+          "media_source_tweet_id": [
+            "2128061027552301122"
+          ]
+        },
+        "author_id": "1788485889225834496",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2128107928255353089",
+        "created_at": "2026-12-02T12:44:03.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T13:44:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128107928255353089"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1414046846645792770",
+              "start": 3,
+              "username": "Mor361917"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/baRoMB0ngv",
+              "end": 53,
+              "expanded_url": "https://x.com/Mor361917/status/2128061027552301122/photo/1",
+              "media_key": "3_2128061013660733440",
+              "start": 30,
+              "url": "https://t.co/baRoMB0ngv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128107928255353089",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2128061013660733440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128061027552301122",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Mor361917: 抽空做了北非蛋\n熟悉的味道🤤 https://t.co/baRoMB0ngv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128061013660733440"
+          ]
+        },
+        "author_id": "1414046846645792770",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2128061027552301122",
+        "created_at": "2026-12-02T09:37:41.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T10:37:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128061027552301122"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/baRoMB0ngv",
+              "end": 38,
+              "expanded_url": "https://x.com/Mor361917/status/2128061027552301122/photo/1",
+              "media_key": "3_2128061013660733440",
+              "start": 15,
+              "url": "https://t.co/baRoMB0ngv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128061027552301122",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2128061013660733440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 167,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "抽空做了北非蛋\n熟悉的味道🤤 https://t.co/baRoMB0ngv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128107928255353089",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2127976085044564148",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13199,
+          "following_count": 5779,
+          "like_count": 114220,
+          "listed_count": 27,
+          "media_count": 2995,
+          "tweet_count": 24301
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-07-11T02:20:24.000Z",
+        "description": "任何困难都难不倒...\nenby/mtx",
+        "id": "1414046846645792770",
+        "is_identity_verified": false,
+        "location": "1m",
+        "most_recent_tweet_id": "2128061027552301122",
+        "name": "LiFeMor",
+        "pinned_tweet_id": "2124586459797868622",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1414046846645792770/1796193213",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058378469793505280/oyWsPEbf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 148,
+          "following_count": 71,
+          "like_count": 3154,
+          "listed_count": 0,
+          "media_count": 59,
+          "tweet_count": 418
+        },
+        "url": "",
+        "username": "Mor361917",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

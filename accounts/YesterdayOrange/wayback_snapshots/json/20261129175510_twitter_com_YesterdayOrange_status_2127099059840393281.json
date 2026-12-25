@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2127099059840393281",
+    "created_at": "2026-11-29T17:55:10.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T18:55:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127099059840393281"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/qiumodesu/stat…",
+          "end": 35,
+          "expanded_url": "https://twitter.com/qiumodesu/status/2127059822730522890",
+          "start": 12,
+          "url": "https://t.co/vE2nx77vQ3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127099059840393281",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127059822730522890",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "请和我聊天吧我太无聊了 https://t.co/vE2nx77vQ3"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2127099059840393281",
+        "created_at": "2026-11-29T17:55:10.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T18:55:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127099059840393281"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/qiumodesu/stat…",
+              "end": 35,
+              "expanded_url": "https://twitter.com/qiumodesu/status/2127059822730522890",
+              "start": 12,
+              "url": "https://t.co/vE2nx77vQ3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127099059840393281",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127059822730522890",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "请和我聊天吧我太无聊了 https://t.co/vE2nx77vQ3"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1613468646323675138",
+        "conversation_id": "2127059822730522890",
+        "created_at": "2026-11-29T15:19:15.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T16:19:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127059822730522890"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127059822730522890",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1200,
+          "like_count": 23,
+          "quote_count": 1,
+          "reply_count": 12,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "请和我聊天吧我太无聊了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127099059840393281",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2126724047719604547",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13185,
+          "following_count": 5763,
+          "like_count": 113899,
+          "listed_count": 27,
+          "media_count": 2976,
+          "tweet_count": 24211
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-12T09:31:24.000Z",
+        "description": "赛博算卦小摊+不知名碎碎念bot，偶尔也作为不知名歌手。礼貌的私信基本都会回。\n另一个我@QiuZhiMoZhi\n匿名信箱：https://t.co/iiFFHaCAnG",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 44,
+                "username": "QiuZhiMoZhi"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/qiumodesu",
+                "end": 85,
+                "expanded_url": "https://ngl.link/qiumodesu",
+                "start": 62,
+                "url": "https://t.co/iiFFHaCAnG"
+              }
+            ]
+          }
+        },
+        "id": "1613468646323675138",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127091349405171715",
+        "name": "秋墨",
+        "pinned_tweet_id": "2118944200477790359",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1613468646323675138/1752300685",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124635453936799744/kFaNc17X_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 195,
+          "following_count": 38,
+          "like_count": 9674,
+          "listed_count": 0,
+          "media_count": 56,
+          "tweet_count": 739
+        },
+        "url": "",
+        "username": "QiuMoDesu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

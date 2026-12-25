@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2119130330204635201",
+    "created_at": "2026-11-07T18:10:16.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T19:10:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119130330204635201"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1414046846645792770",
+          "start": 3,
+          "username": "Mor361917"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119130330204635201",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119110919339086161",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Mor361917: 这无疑太黑色幽默与悲哀了，在这片土地上的所有人仿佛都受到了诅咒，错误只是不断被重复，然后将一个个鲜活的美丽的灵魂绞成碎渣"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2119130330204635201",
+        "created_at": "2026-11-07T18:10:16.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T19:10:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119130330204635201"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1414046846645792770",
+              "start": 3,
+              "username": "Mor361917"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119130330204635201",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119110919339086161",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Mor361917: 这无疑太黑色幽默与悲哀了，在这片土地上的所有人仿佛都受到了诅咒，错误只是不断被重复，然后将一个个鲜活的美丽的灵魂绞成碎渣"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1414046846645792770",
+        "conversation_id": "2119110919339086161",
+        "created_at": "2026-11-07T16:53:09.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T17:53:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119110919339086161"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/zx65535plus1/s…",
+              "end": 84,
+              "expanded_url": "https://twitter.com/zx65535plus1/status/2118948784185172477",
+              "start": 61,
+              "url": "https://t.co/24PPzvJmdz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119110919339086161",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 301,
+          "like_count": 3,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118948784185172477",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这无疑太黑色幽默与悲哀了，在这片土地上的所有人仿佛都受到了诅咒，错误只是不断被重复，然后将一个个鲜活的美丽的灵魂绞成碎渣 https://t.co/24PPzvJmdz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119130330204635201",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2117872593776914551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12895,
+          "following_count": 5711,
+          "like_count": 110263,
+          "listed_count": 27,
+          "media_count": 2788,
+          "tweet_count": 23448
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-07-11T02:20:24.000Z",
+        "description": "任何困难都难不倒...\nenby/mtx/民主社会主义",
+        "id": "1414046846645792770",
+        "is_identity_verified": false,
+        "location": "1m",
+        "most_recent_tweet_id": "2119112367388918120",
+        "name": "LiFeMor",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1414046846645792770/1729222180",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058378469793505280/oyWsPEbf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 52,
+          "following_count": 44,
+          "like_count": 1685,
+          "listed_count": 1,
+          "media_count": 23,
+          "tweet_count": 289
+        },
+        "url": "",
+        "username": "Mor361917",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

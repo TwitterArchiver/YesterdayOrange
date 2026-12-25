@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2111989846868926623",
+    "created_at": "2026-10-19T01:16:33.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T02:16:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111989846868926623"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/lonestar6002/s…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/lonestar6002/status/2111844188480561378",
+          "start": 5,
+          "url": "https://t.co/YIxchz1Jar"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111989846868926623",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111844188480561378",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "哇好羡慕 https://t.co/YIxchz1Jar"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2100,
+        "media_key": "3_2111844165923504128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU7HFHLaAAAn3E1.jpg",
+        "width": 3360
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2111989846868926623",
+        "created_at": "2026-10-19T01:16:33.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T02:16:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111989846868926623"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lonestar6002/s…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/lonestar6002/status/2111844188480561378",
+              "start": 5,
+              "url": "https://t.co/YIxchz1Jar"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111989846868926623",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111844188480561378",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "哇好羡慕 https://t.co/YIxchz1Jar"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111844165923504128"
+          ]
+        },
+        "author_id": "1834808288007053312",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2111844188480561378",
+        "created_at": "2026-10-18T15:37:45.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T16:37:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111844188480561378"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/8ke5PHZFX3",
+              "end": 34,
+              "expanded_url": "https://x.com/lonestar6002/status/2111844188480561378/photo/1",
+              "media_key": "3_2111844165923504128",
+              "start": 11,
+              "url": "https://t.co/8ke5PHZFX3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111844188480561378",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2111844165923504128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 55,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "rush hours https://t.co/8ke5PHZFX3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "有你明澈强烈的欢快， \n使倦怠永不会出现， \n烦恼的阴影从来 \n接近不得你的身边， \n你爱，却从不知晓过分充满爱的悲哀。\n逃生舱 @haishishenlou25\n沙糖桔 @kiraspirit13883",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 81,
+                "start": 65,
+                "username": "haishishenlou25"
+              },
+              {
+                "end": 102,
+                "start": 86,
+                "username": "kiraspirit13883"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111989846868926623",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2111844846604595396",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12768,
+          "following_count": 5647,
+          "like_count": 108235,
+          "listed_count": 26,
+          "media_count": 2751,
+          "tweet_count": 23042
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-14T04:16:23.000Z",
+        "description": "CUC '29, Undergrad researcher, Beijing\nPrefer to communicate in Chinese and English\n\nwish i could unfold what you truly are",
+        "id": "1834808288007053312",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111983630822387979",
+        "name": "omelette",
+        "pinned_tweet_id": "1957473669833441290",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1834808288007053312/1791874620",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1868703221432434693/PqqhzshA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 82,
+          "following_count": 728,
+          "like_count": 4440,
+          "listed_count": 0,
+          "media_count": 90,
+          "tweet_count": 1148
+        },
+        "url": "",
+        "username": "lonestar6002",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

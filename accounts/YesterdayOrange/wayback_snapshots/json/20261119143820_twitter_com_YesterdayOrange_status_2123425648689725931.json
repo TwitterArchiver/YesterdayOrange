@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2123425648689725931",
+    "created_at": "2026-11-19T14:38:20.000Z",
+    "display_text_range": [
+      0,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T15:38:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123425648689725931"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ttebRuis/statu…",
+          "end": 48,
+          "expanded_url": "https://twitter.com/ttebRuis/status/2123228871432753261",
+          "start": 25,
+          "url": "https://t.co/nmcdCX30oi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123425648689725931",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123228871432753261",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "唉好心酸……每次面试都不过。工作为啥那么难找…… https://t.co/nmcdCX30oi"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2123425648689725931",
+        "created_at": "2026-11-19T14:38:20.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T15:38:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123425648689725931"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ttebRuis/statu…",
+              "end": 48,
+              "expanded_url": "https://twitter.com/ttebRuis/status/2123228871432753261",
+              "start": 25,
+              "url": "https://t.co/nmcdCX30oi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123425648689725931",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123228871432753261",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "唉好心酸……每次面试都不过。工作为啥那么难找…… https://t.co/nmcdCX30oi"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1760352837736046594",
+        "conversation_id": "2123228871432753261",
+        "created_at": "2026-11-19T01:36:25.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T02:36:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123228871432753261"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123228871432753261",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 329,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "唉好心酸……每次面试都不过。工作为啥那么难找……"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123425648689725931",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2122934312589041923",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13147,
+          "following_count": 5755,
+          "like_count": 112480,
+          "listed_count": 27,
+          "media_count": 2881,
+          "tweet_count": 23927
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-21T17:16:51.000Z",
+        "description": "这个世界坏坏的……",
+        "id": "1760352837736046594",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123228871432753261",
+        "name": "名为泪的淤青",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1760352837736046594/1756200474",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1960272922179936256/c8R040Fg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 82,
+          "following_count": 70,
+          "like_count": 833,
+          "listed_count": 0,
+          "media_count": 112,
+          "tweet_count": 1212
+        },
+        "url": "",
+        "username": "ttebRuis",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

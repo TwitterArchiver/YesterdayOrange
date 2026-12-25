@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2122953594626601320",
+    "created_at": "2026-11-18T07:22:34.000Z",
+    "display_text_range": [
+      0,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T08:22:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122953594626601320"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/xioyu0/status/…",
+          "end": 44,
+          "expanded_url": "https://twitter.com/xioyu0/status/2122761722733965428",
+          "start": 21,
+          "url": "https://t.co/FplRApEEnH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122953594626601320",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122761722733965428",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我的xp是给互关当杯子☺️，互关和我贴贴 https://t.co/FplRApEEnH"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2122953594626601320",
+        "created_at": "2026-11-18T07:22:34.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T08:22:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122953594626601320"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/xioyu0/status/…",
+              "end": 44,
+              "expanded_url": "https://twitter.com/xioyu0/status/2122761722733965428",
+              "start": 21,
+              "url": "https://t.co/FplRApEEnH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122953594626601320",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122761722733965428",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我的xp是给互关当杯子☺️，互关和我贴贴 https://t.co/FplRApEEnH"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1919233575100334080",
+        "conversation_id": "2122761722733965428",
+        "created_at": "2026-11-17T18:40:08.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T19:40:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122761722733965428"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122761722733965428",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 10284,
+          "like_count": 72,
+          "quote_count": 3,
+          "reply_count": 11,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "我的xp是给小男孩当杯子☺️"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122953594626601320",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2122934312589041923",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13133,
+          "following_count": 5748,
+          "like_count": 112131,
+          "listed_count": 27,
+          "media_count": 2871,
+          "tweet_count": 23874
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-05T03:32:02.000Z",
+        "description": "07 180 55 请和我交朋友吧！🚪88\n18+ Only 🔞| All models are adults (18+) |\n18岁以下禁止私信，私信默认已成年",
+        "id": "1919233575100334080",
+        "is_identity_verified": false,
+        "location": "河南",
+        "most_recent_tweet_id": "2122928599363957199",
+        "name": "苹果🍎",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1919233575100334080/1746571649",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2049097403920478208/YptopbZ0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2276,
+          "following_count": 106,
+          "like_count": 361,
+          "listed_count": 4,
+          "media_count": 15,
+          "tweet_count": 169
+        },
+        "url": "",
+        "username": "xioyu0",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

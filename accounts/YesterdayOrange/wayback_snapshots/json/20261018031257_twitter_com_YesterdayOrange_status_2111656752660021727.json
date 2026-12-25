@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2110562632105406890",
+    "created_at": "2026-10-18T03:12:57.000Z",
+    "display_text_range": [
+      45,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T04:12:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111656752660021727"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1882500023218548736",
+          "start": 0,
+          "username": "444444444sb"
+        },
+        {
+          "end": 29,
+          "id": "1887401098178342912",
+          "start": 13,
+          "username": "Taolixianshichu"
+        },
+        {
+          "end": 44,
+          "id": "1722138740905365504",
+          "start": 30,
+          "username": "ZEgegege75391"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111656752660021727",
+    "in_reply_to_user_id": "1882500023218548736",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111655782882427230",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@444444444sb @Taolixianshichu @ZEgegege75391 那我没考警校，现在我是被歧视了吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2110562632105406890",
+        "created_at": "2026-10-18T03:12:57.000Z",
+        "display_text_range": [
+          45,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T04:12:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111656752660021727"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1882500023218548736",
+              "start": 0,
+              "username": "444444444sb"
+            },
+            {
+              "end": 29,
+              "id": "1887401098178342912",
+              "start": 13,
+              "username": "Taolixianshichu"
+            },
+            {
+              "end": 44,
+              "id": "1722138740905365504",
+              "start": 30,
+              "username": "ZEgegege75391"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111656752660021727",
+        "in_reply_to_user_id": "1882500023218548736",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111655782882427230",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@444444444sb @Taolixianshichu @ZEgegege75391 那我没考警校，现在我是被歧视了吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1882500023218548736",
+        "conversation_id": "2110562632105406890",
+        "created_at": "2026-10-18T03:09:05.000Z",
+        "display_text_range": [
+          49,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T04:09:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111655782882427230"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1887401098178342912",
+              "start": 0,
+              "username": "Taolixianshichu"
+            },
+            {
+              "end": 31,
+              "id": "1722138740905365504",
+              "start": 17,
+              "username": "ZEgegege75391"
+            },
+            {
+              "end": 48,
+              "id": "1788485889225834496",
+              "start": 32,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111655782882427230",
+        "in_reply_to_user_id": "1887401098178342912",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111650112904757345",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Taolixianshichu @ZEgegege75391 @YesterdayOrange 现在基层就是缺男警去当苦力，需求决定供应"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "有你明澈强烈的欢快， \n使倦怠永不会出现， \n烦恼的阴影从来 \n接近不得你的身边， \n你爱，却从不知晓过分充满爱的悲哀。\n逃生舱 @haishishenlou25\n沙糖桔 @kiraspirit13883",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 81,
+                "start": 65,
+                "username": "haishishenlou25"
+              },
+              {
+                "end": 102,
+                "start": 86,
+                "username": "kiraspirit13883"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111656752660021727",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2110706200237261176",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12763,
+          "following_count": 5642,
+          "like_count": 108132,
+          "listed_count": 26,
+          "media_count": 2747,
+          "tweet_count": 23013
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-23T18:46:06.000Z",
+        "description": "",
+        "id": "1882500023218548736",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111656480487457091",
+        "name": "fok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1882500023218548736/1753584766",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1949301826240839681/EHicz0io_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5,
+          "following_count": 38,
+          "like_count": 3269,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 169
+        },
+        "url": "",
+        "username": "444444444sb",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T07:21:23.000Z",
+        "description": "我很荣幸看到全世界的女权主义用各种语言在我主页畅所欲言！\n大部分时候是在收集文梗以及思考，喜欢看一些作品代餐🇬🇧也是情有可原的🥺\n家产Aph🇬🇧相关，有All🇬🇧属性，杂食，喜欢聊All🇬🇧相关",
+        "id": "1887401098178342912",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111650366131757493",
+        "name": "爱心酱",
+        "pinned_tweet_id": "1900459980777808315",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1887402260583620611/xYv3tyLc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 130,
+          "following_count": 529,
+          "like_count": 40862,
+          "listed_count": 1,
+          "media_count": 38,
+          "tweet_count": 11737
+        },
+        "url": "",
+        "username": "Taolixianshichu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-08T06:27:57.000Z",
+        "description": "......",
+        "id": "1722138740905365504",
+        "is_identity_verified": false,
+        "location": "Depression",
+        "most_recent_tweet_id": "2111452306470498775",
+        "name": "ZHEgegege",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1722178083518824448/sdxdF8tf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 156,
+          "following_count": 534,
+          "like_count": 62352,
+          "listed_count": 2,
+          "media_count": 89,
+          "tweet_count": 10064
+        },
+        "url": "",
+        "username": "ZEgegege75391",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

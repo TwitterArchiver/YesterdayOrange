@@ -1,0 +1,166 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2111776786006913099",
+    "created_at": "2026-10-18T11:09:55.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T12:09:45.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111776744537718937",
+      "2111776786006913099"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2111776786006913099",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "没绷住，我舍友把我之前在出版社当测试找前端bug的实习经历复制了过去🤣（之前空白）\n也两三天能七八个面试了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2111776744537718937",
+        "created_at": "2026-10-18T11:09:45.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T12:09:45.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111776744537718937",
+          "2111776786006913099"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111776744537718937",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "没绷住，我舍友把我之前在出版社当测试找前端不过的实习经历复制了过去🤣（之前空白）\n也两三天能七八个面试了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2111776786006913099",
+        "created_at": "2026-10-18T11:09:55.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T12:09:45.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111776744537718937",
+          "2111776786006913099"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111776786006913099",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "没绷住，我舍友把我之前在出版社当测试找前端bug的实习经历复制了过去🤣（之前空白）\n也两三天能七八个面试了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "有你明澈强烈的欢快， \n使倦怠永不会出现， \n烦恼的阴影从来 \n接近不得你的身边， \n你爱，却从不知晓过分充满爱的悲哀。\n逃生舱 @haishishenlou25\n沙糖桔 @kiraspirit13883",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 81,
+                "start": 65,
+                "username": "haishishenlou25"
+              },
+              {
+                "end": 102,
+                "start": 86,
+                "username": "kiraspirit13883"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111776786006913099",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2111686808513945883",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12768,
+          "following_count": 5645,
+          "like_count": 108199,
+          "listed_count": 26,
+          "media_count": 2749,
+          "tweet_count": 23033
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

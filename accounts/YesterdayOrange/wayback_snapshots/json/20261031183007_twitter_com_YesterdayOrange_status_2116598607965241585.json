@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2116598607965241585",
+    "created_at": "2026-10-31T18:30:07.000Z",
+    "display_text_range": [
+      0,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T19:30:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116598607965241585"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/wai__tung/stat…",
+          "end": 42,
+          "expanded_url": "https://twitter.com/wai__tung/status/2006088790788739509",
+          "start": 19,
+          "url": "https://t.co/OSlP03bhh7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116598607965241585",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 6,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2006088790788739509",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我真诚地羡慕每一个不厌恶自己专业的人 https://t.co/OSlP03bhh7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2006088763261476864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G9cPGfoaYAAzIrd.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2006088763232096256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G9cPGfhaEAAIGFB.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2116598607965241585",
+        "created_at": "2026-10-31T18:30:07.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T19:30:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116598607965241585"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/wai__tung/stat…",
+              "end": 42,
+              "expanded_url": "https://twitter.com/wai__tung/status/2006088790788739509",
+              "start": 19,
+              "url": "https://t.co/OSlP03bhh7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116598607965241585",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2006088790788739509",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我真诚地羡慕每一个不厌恶自己专业的人 https://t.co/OSlP03bhh7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2006088763261476864",
+            "3_2006088763232096256"
+          ]
+        },
+        "author_id": "1202911371521744898",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2006088790788739509",
+        "created_at": "2025-12-30T19:43:33.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2025-12-30T20:43:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2006088790788739509"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HII0wR1OIR",
+              "end": 117,
+              "expanded_url": "https://x.com/HulunSi/status/2006088790788739509/photo/1",
+              "media_key": "3_2006088763261476864",
+              "start": 94,
+              "url": "https://t.co/HII0wR1OIR"
+            },
+            {
+              "display_url": "pic.x.com/HII0wR1OIR",
+              "end": 117,
+              "expanded_url": "https://x.com/HulunSi/status/2006088790788739509/photo/1",
+              "media_key": "3_2006088763232096256",
+              "start": 94,
+              "url": "https://t.co/HII0wR1OIR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2006088790788739509",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2006088763261476864"
+          },
+          {
+            "media_key": "3_2006088763232096256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 138,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "一同学给我发来一个课程表app项目，点进去发现是用flutter写的😺。clone下来在模拟器上试了一下发现有bug🪳。顺手修bug，写issue，写pr，半个下午就这样过去了。😀☺️😄 https://t.co/HII0wR1OIR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "有你明澈强烈的欢快， \n使倦怠永不会出现， \n烦恼的阴影从来 \n接近不得你的身边， \n你爱，却从不知晓过分充满爱的悲哀。\n逃生舱 @haishishenlou25\n沙糖桔 @kiraspirit13883",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 81,
+                "start": 65,
+                "username": "haishishenlou25"
+              },
+              {
+                "end": 102,
+                "start": 86,
+                "username": "kiraspirit13883"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116598607965241585",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2116217445220573668",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12824,
+          "following_count": 5683,
+          "like_count": 109491,
+          "listed_count": 26,
+          "media_count": 2773,
+          "tweet_count": 23294
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-12-06T11:23:42.000Z",
+        "description": "23级计科本科在读\nAMAB/🌈/infp\n比较社恐，欢迎主动来找我聊天和交朋友哦",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.hltt.online/?utm_source=xp…",
+                "end": 23,
+                "expanded_url": "https://blog.hltt.online?utm_source=xprofile",
+                "start": 0,
+                "url": "https://t.co/Sx21NuiFaC"
+              }
+            ]
+          }
+        },
+        "id": "1202911371521744898",
+        "is_identity_verified": false,
+        "location": "🏫海淀",
+        "most_recent_tweet_id": "2116500848163557600",
+        "name": "惠通",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1202911371521744898/1787316246",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1362356059856232448/smupo3Ly_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 221,
+          "following_count": 276,
+          "like_count": 3145,
+          "listed_count": 0,
+          "media_count": 117,
+          "tweet_count": 466
+        },
+        "url": "https://t.co/Sx21NuiFaC",
+        "username": "wai__tung",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

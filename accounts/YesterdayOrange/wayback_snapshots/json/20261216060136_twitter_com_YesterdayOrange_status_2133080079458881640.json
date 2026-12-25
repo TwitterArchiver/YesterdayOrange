@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2133050126348570754",
+    "created_at": "2026-12-16T06:01:36.000Z",
+    "display_text_range": [
+      8,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T07:01:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133080079458881640"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1952043317094694912",
+          "start": 0,
+          "username": "kyvole"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133080079458881640",
+    "in_reply_to_user_id": "1952043317094694912",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133050126348570754",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kyvole 具体一些呢（？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2133050126348570754",
+        "created_at": "2026-12-16T06:01:36.000Z",
+        "display_text_range": [
+          8,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T07:01:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133080079458881640"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1952043317094694912",
+              "start": 0,
+              "username": "kyvole"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133080079458881640",
+        "in_reply_to_user_id": "1952043317094694912",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133050126348570754",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kyvole 具体一些呢（？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1952043317094694912",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sociology",
+              "id": "1088163371365482496",
+              "name": "Sociology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1278093262406815744",
+              "name": "Fields of study"
+            }
+          }
+        ],
+        "conversation_id": "2133050126348570754",
+        "created_at": "2026-12-16T04:02:34.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T05:02:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133050126348570754"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2133050126348570754",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 212,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "还有一天时间。。。\n我在犹豫我要不要抛下社会学和哲学转到化学，尽管我仍然幻想着成为学术大拿，但是这么做失败的几率和代价的确有些太高了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133080079458881640",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2132914878151270885",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13345,
+          "following_count": 5795,
+          "like_count": 116201,
+          "listed_count": 28,
+          "media_count": 3076,
+          "tweet_count": 24619
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-03T16:26:35.000Z",
+        "description": "不知道写什么\n\n偶尔读点书的看番死宅\n微见证预警",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/kyvole",
+                "end": 23,
+                "expanded_url": "http://t.me/kyvole",
+                "start": 0,
+                "url": "https://t.co/KmXaeAJu84"
+              }
+            ]
+          }
+        },
+        "id": "1952043317094694912",
+        "is_identity_verified": false,
+        "location": "临安府",
+        "most_recent_tweet_id": "2133050217935356104",
+        "name": "言鬻凡心",
+        "pinned_tweet_id": "1999900698218287286",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1952043317094694912/1765645557",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999885236277252096/pmXG0Sot_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 91,
+          "following_count": 356,
+          "like_count": 3447,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 661
+        },
+        "url": "https://t.co/KmXaeAJu84",
+        "username": "kyvole",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

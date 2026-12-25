@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2107715385596555279",
+    "created_at": "2026-10-07T06:11:22.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T07:11:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107715385596555279"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/kioru171604/st…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/kioru171604/status/2107140743454490997",
+          "start": 6,
+          "url": "https://t.co/Vd0CT7qGUx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107715385596555279",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107140743454490997",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我要骚扰你 https://t.co/Vd0CT7qGUx"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2107715385596555279",
+        "created_at": "2026-10-07T06:11:22.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T07:11:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107715385596555279"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/kioru171604/st…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/kioru171604/status/2107140743454490997",
+              "start": 6,
+              "url": "https://t.co/Vd0CT7qGUx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107715385596555279",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107140743454490997",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我要骚扰你 https://t.co/Vd0CT7qGUx"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2030522613341290496",
+        "conversation_id": "2107140743454490997",
+        "created_at": "2026-10-05T16:07:56.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T17:07:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107140743454490997"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107140743454490997",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 933,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 13,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我要骚扰你"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "悼良会之永绝兮，哀一逝而异乡。\n逃生舱 @haishishenlou25\n沙糖桔 @kiraspirit13883",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 36,
+                "start": 20,
+                "username": "haishishenlou25"
+              },
+              {
+                "end": 57,
+                "start": 41,
+                "username": "kiraspirit13883"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107715385596555279",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2107174790884958473",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12749,
+          "following_count": 5620,
+          "like_count": 107571,
+          "listed_count": 25,
+          "media_count": 2732,
+          "tweet_count": 22806
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-08T05:55:01.000Z",
+        "description": "Keep hidden qwq\n男生正常穿搭分享（不吃糖）2010\n不线下/非盈利/性骚扰不回 交朋友可能可以\n非键政/很无聊/超友善。！叫我秋露就好了\n问我什么🤔https://t.co/1snSYqk3jX",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kiorudewey",
+                "end": 105,
+                "expanded_url": "https://ngl.link/kiorudewey",
+                "start": 82,
+                "url": "https://t.co/1snSYqk3jX"
+              }
+            ]
+          }
+        },
+        "id": "2030522613341290496",
+        "is_identity_verified": false,
+        "location": "碳酸藍莓製造商",
+        "most_recent_tweet_id": "2107702058526888284",
+        "name": "キオル",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2030522613341290496/1786553597",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105250977465122816/m7gtDfPo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1101,
+          "following_count": 71,
+          "like_count": 1686,
+          "listed_count": 3,
+          "media_count": 55,
+          "tweet_count": 536
+        },
+        "url": "",
+        "username": "Kioru171604",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

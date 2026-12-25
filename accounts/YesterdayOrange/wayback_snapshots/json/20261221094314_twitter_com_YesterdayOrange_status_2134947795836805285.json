@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2134947795836805285",
+    "created_at": "2026-12-21T09:43:14.000Z",
+    "display_text_range": [
+      0,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-21T10:43:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2134947795836805285"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/zhiyeranxi/sta…",
+          "end": 48,
+          "expanded_url": "https://twitter.com/zhiyeranxi/status/2134918598389051442",
+          "start": 25,
+          "url": "https://t.co/HBmFRNaHW6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134947795836805285",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134918598389051442",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你们谁支付宝或者微信有钱啊 我拿圣诞快乐和你们换 https://t.co/HBmFRNaHW6"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2134947795836805285",
+        "created_at": "2026-12-21T09:43:14.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T10:43:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134947795836805285"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/zhiyeranxi/sta…",
+              "end": 48,
+              "expanded_url": "https://twitter.com/zhiyeranxi/status/2134918598389051442",
+              "start": 25,
+              "url": "https://t.co/HBmFRNaHW6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134947795836805285",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134918598389051442",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你们谁支付宝或者微信有钱啊 我拿圣诞快乐和你们换 https://t.co/HBmFRNaHW6"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2072699786336075776",
+        "conversation_id": "2134918598389051442",
+        "created_at": "2026-12-21T07:47:13.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T08:47:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134918598389051442"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/victoriousdove…",
+              "end": 48,
+              "expanded_url": "https://twitter.com/victoriousdove9/status/2134878702748229784",
+              "start": 25,
+              "url": "https://t.co/wa9tDOFQkS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134918598389051442",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 179,
+          "like_count": 8,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134878702748229784",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你们谁支付宝或者微信有钱啊 我拿圣诞快乐和你们换 https://t.co/wa9tDOFQkS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2134947795836805285",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2134853650141089891",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13412,
+          "following_count": 5800,
+          "like_count": 116957,
+          "listed_count": 29,
+          "media_count": 3132,
+          "tweet_count": 24839
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-02T15:14:29.000Z",
+        "description": "这是梦与幻的乐园 记录着虚幻的世界\n性格飘忽不定，坚定的悲剧爱好者\n负能量与正能量的集合体 预感到自己会在某个夏日结束前离开",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zhi%E2%80%86y%…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zhi%E2%80%86y%E2%80%86er%E2%80%86an%E2%80%86xi/pix",
+                "start": 0,
+                "url": "https://t.co/oWZl1KePwp"
+              }
+            ]
+          }
+        },
+        "id": "2072699786336075776",
+        "is_identity_verified": false,
+        "location": "Dream country",
+        "most_recent_tweet_id": "2134934175547576633",
+        "name": "凪夜染汐",
+        "pinned_tweet_id": "2133806227859935713",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2072699786336075776/1783005464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072700977178722304/RalLc1Iw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 723,
+          "following_count": 509,
+          "like_count": 13167,
+          "listed_count": 3,
+          "media_count": 142,
+          "tweet_count": 3807
+        },
+        "url": "https://t.co/oWZl1KePwp",
+        "username": "zhiyeranxi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

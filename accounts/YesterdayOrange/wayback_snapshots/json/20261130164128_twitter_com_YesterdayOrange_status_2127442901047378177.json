@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2127442901047378177",
+    "created_at": "2026-11-30T16:41:28.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T17:41:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127442901047378177"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1890802511302561792",
+          "start": 3,
+          "username": "sugary_bean_"
+        },
+        {
+          "end": 27,
+          "id": "2112794441732022272",
+          "start": 18,
+          "username": "xijanjan"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127442901047378177",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127440339242021256",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sugary_bean_: @xijanjan 如果能上清北华五却砸了，那人生确实完了\n如果你本来就上不了这些，那高考真的无所谓"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2127442901047378177",
+        "created_at": "2026-11-30T16:41:28.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T17:41:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127442901047378177"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1890802511302561792",
+              "start": 3,
+              "username": "sugary_bean_"
+            },
+            {
+              "end": 27,
+              "id": "2112794441732022272",
+              "start": 18,
+              "username": "xijanjan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127442901047378177",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127440339242021256",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sugary_bean_: @xijanjan 如果能上清北华五却砸了，那人生确实完了\n如果你本来就上不了这些，那高考真的无所谓"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1890802511302561792",
+        "conversation_id": "2127416353250570476",
+        "created_at": "2026-11-30T16:31:17.000Z",
+        "display_text_range": [
+          10,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T17:31:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127440339242021256"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2112794441732022272",
+              "start": 0,
+              "username": "xijanjan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127440339242021256",
+        "in_reply_to_user_id": "2112794441732022272",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 26,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127416353250570476",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xijanjan 如果能上清北华五却砸了，那人生确实完了\n如果你本来就上不了这些，那高考真的无所谓"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127442901047378177",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2127343614770700446",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13188,
+          "following_count": 5767,
+          "like_count": 114010,
+          "listed_count": 27,
+          "media_count": 2979,
+          "tweet_count": 24237
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-15T16:37:12.000Z",
+        "description": "愿绝不甚至未曾走上与命运的擂台",
+        "id": "1890802511302561792",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127442066359910654",
+        "name": "素咖喱白垩鹌",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1890802711274434560/6qQOM2-X_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 45,
+          "following_count": 272,
+          "like_count": 9285,
+          "listed_count": 1,
+          "media_count": 69,
+          "tweet_count": 1600
+        },
+        "url": "",
+        "username": "sugary_bean_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-21T06:34:56.000Z",
+        "description": "男生  \n接定制服装或者视频\n日常更新女装小癖好与绘画  欢迎扩列交友，来找我玩直接加置顶群哦Σ_(꒪ཀ꒪」∠) Ⳋ",
+        "id": "2112794441732022272",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127416353250570476",
+        "name": "xi-jan",
+        "pinned_tweet_id": "2112915727686713750",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2112794441732022272/1792566367",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117513087947563008/OT6JxQ69_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 177,
+          "following_count": 172,
+          "like_count": 132,
+          "listed_count": 0,
+          "media_count": 44,
+          "tweet_count": 159
+        },
+        "url": "",
+        "username": "xijanjan",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

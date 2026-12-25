@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2107712157874065824",
+    "created_at": "2026-10-07T05:58:32.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T06:58:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107712157874065824"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/jishenghu126/s…",
+          "end": 47,
+          "expanded_url": "https://twitter.com/jishenghu126/status/2107615284312113361",
+          "start": 24,
+          "url": "https://t.co/069lLEOA0j"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107712157874065824",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107615284312113361",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你每天都在刷推特，根本不在乎我。\n我们分手吧… https://t.co/069lLEOA0j"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2107712157874065824",
+        "created_at": "2026-10-07T05:58:32.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T06:58:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107712157874065824"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/jishenghu126/s…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/jishenghu126/status/2107615284312113361",
+              "start": 24,
+              "url": "https://t.co/069lLEOA0j"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107712157874065824",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107615284312113361",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你每天都在刷推特，根本不在乎我。\n我们分手吧… https://t.co/069lLEOA0j"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2094034650998181888",
+        "conversation_id": "2107615284312113361",
+        "created_at": "2026-10-06T23:33:36.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T00:33:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107615284312113361"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107615284312113361",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 335,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "你每天都在刷推特，根本不在乎我。\n我们分手吧…"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "悼良会之永绝兮，哀一逝而异乡。\n逃生舱 @haishishenlou25\n沙糖桔 @kiraspirit13883",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 36,
+                "start": 20,
+                "username": "haishishenlou25"
+              },
+              {
+                "end": 57,
+                "start": 41,
+                "username": "kiraspirit13883"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107712157874065824",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2107174790884958473",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12749,
+          "following_count": 5620,
+          "like_count": 107570,
+          "listed_count": 25,
+          "media_count": 2732,
+          "tweet_count": 22803
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-30T12:09:55.000Z",
+        "description": "北海的花开了，我推你去走走。",
+        "id": "2094034650998181888",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107704423925547217",
+        "name": "槲寄生.(三代)",
+        "pinned_tweet_id": "2107503112852574268",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2094034650998181888/1788623213",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105992841872965632/MOMT4IsS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 54,
+          "following_count": 61,
+          "like_count": 1098,
+          "listed_count": 0,
+          "media_count": 28,
+          "tweet_count": 368
+        },
+        "url": "",
+        "username": "jishenghu126",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

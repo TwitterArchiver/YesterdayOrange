@@ -1,0 +1,170 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127258974148022273"
+      ]
+    },
+    "author_id": "1788485889225834496",
+    "conversation_id": "2127258995157324006",
+    "created_at": "2026-11-30T04:30:41.000Z",
+    "display_text_range": [
+      0,
+      92
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T05:30:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127258995157324006"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/7bKU6YzASA",
+          "end": 116,
+          "expanded_url": "https://x.com/YesterdayOrange/status/2127258995157324006/photo/1",
+          "media_key": "3_2127258974148022273",
+          "start": 93,
+          "url": "https://t.co/7bKU6YzASA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127258995157324006",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127258974148022273"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "第一个常识：评价技术工程师的时候要看重的是能力\n第二个常识：不管人家嘴上在说什么 人家在为中国的大模型实打实做贡献\n二编：知乎也是神了 我也没说啥呀 回复的一半评论给我吞了是什么意思呀 https://t.co/7bKU6YzASA"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1362,
+        "media_key": "3_2127258974148022273",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYWKxCta0AE0Cjk.jpg",
+        "width": 1168
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127258974148022273"
+          ]
+        },
+        "author_id": "1788485889225834496",
+        "conversation_id": "2127258995157324006",
+        "created_at": "2026-11-30T04:30:41.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T05:30:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127258995157324006"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7bKU6YzASA",
+              "end": 116,
+              "expanded_url": "https://x.com/YesterdayOrange/status/2127258995157324006/photo/1",
+              "media_key": "3_2127258974148022273",
+              "start": 93,
+              "url": "https://t.co/7bKU6YzASA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127258995157324006",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127258974148022273"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "第一个常识：评价技术工程师的时候要看重的是能力\n第二个常识：不管人家嘴上在说什么 人家在为中国的大模型实打实做贡献\n二编：知乎也是神了 我也没说啥呀 回复的一半评论给我吞了是什么意思呀 https://t.co/7bKU6YzASA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127258995157324006",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2126724047719604547",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13185,
+          "following_count": 5764,
+          "like_count": 113898,
+          "listed_count": 27,
+          "media_count": 2977,
+          "tweet_count": 24220
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

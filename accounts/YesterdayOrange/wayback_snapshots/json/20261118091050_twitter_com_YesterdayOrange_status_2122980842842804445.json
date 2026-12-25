@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2122980842842804445",
+    "created_at": "2026-11-18T09:10:50.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T10:10:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122980842842804445"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/omga123456/sta…",
+          "end": 26,
+          "expanded_url": "https://twitter.com/omga123456/status/2122978197751124305",
+          "start": 3,
+          "url": "https://t.co/khANKckgty"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122980842842804445",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122978197751124305",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "对的 https://t.co/khANKckgty"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2122980842842804445",
+        "created_at": "2026-11-18T09:10:50.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T10:10:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122980842842804445"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/omga123456/sta…",
+              "end": 26,
+              "expanded_url": "https://twitter.com/omga123456/status/2122978197751124305",
+              "start": 3,
+              "url": "https://t.co/khANKckgty"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122980842842804445",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122978197751124305",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "对的 https://t.co/khANKckgty"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1977702669507874816",
+        "conversation_id": "2122957299337879840",
+        "created_at": "2026-11-18T09:00:20.000Z",
+        "display_text_range": [
+          17,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T10:00:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122978197751124305"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122978197751124305",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 23,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122957299337879840",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 难道我毕业就从计算机跑路是对的？😞"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122980842842804445",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2122934312589041923",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13138,
+          "following_count": 5748,
+          "like_count": 112158,
+          "listed_count": 27,
+          "media_count": 2872,
+          "tweet_count": 23881
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-13T11:47:36.000Z",
+        "description": "04 女//正处于一个探索自己的时期//🚬",
+        "id": "1977702669507874816",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122980565314113614",
+        "name": "好吃好吃真好吃",
+        "pinned_tweet_id": "2116538164215161338",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1977702669507874816/1764864801",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2014461233752342528/5W1uQmvh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1029,
+          "following_count": 165,
+          "like_count": 10022,
+          "listed_count": 0,
+          "media_count": 138,
+          "tweet_count": 2487
+        },
+        "url": "",
+        "username": "OMGa123456",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

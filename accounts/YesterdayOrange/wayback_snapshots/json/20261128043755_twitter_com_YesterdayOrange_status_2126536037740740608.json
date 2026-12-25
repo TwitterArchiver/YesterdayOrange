@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2126536037740740608",
+    "created_at": "2026-11-28T04:37:55.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T05:37:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126536037740740608"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/_parallels17_/…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/_parallels17_/status/2126345312780648568",
+          "start": 5,
+          "url": "https://t.co/Kk22PS08z0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126536037740740608",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126345312780648568",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "生日快乐 https://t.co/Kk22PS08z0"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2126536037740740608",
+        "created_at": "2026-11-28T04:37:55.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T05:37:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126536037740740608"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/_parallels17_/…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/_parallels17_/status/2126345312780648568",
+              "start": 5,
+              "url": "https://t.co/Kk22PS08z0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126536037740740608",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126345312780648568",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "生日快乐 https://t.co/Kk22PS08z0"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1727129411017920512",
+        "conversation_id": "2126345312780648568",
+        "created_at": "2026-11-27T16:00:02.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T17:00:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126345312780648568"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126345312780648568",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 7168,
+          "like_count": 194,
+          "quote_count": 0,
+          "reply_count": 91,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "23岁，祝我生日快乐"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126536037740740608",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2126378719313101204",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13179,
+          "following_count": 5761,
+          "like_count": 113719,
+          "listed_count": 27,
+          "media_count": 2966,
+          "tweet_count": 24157
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-22T00:58:57.000Z",
+        "description": "追求幸福的人 | 社恐 |二次元 | 渴望成为多面手，希望创作出心中的故事 |欢迎扩列\nalways with❤️：@yoruranran",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 69,
+                "start": 58,
+                "username": "yoruranran"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/parallels1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/parallels1",
+                "start": 0,
+                "url": "https://t.co/w7AKfh0wRD"
+              }
+            ]
+          }
+        },
+        "id": "1727129411017920512",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126505365407940754",
+        "name": "平行线",
+        "pinned_tweet_id": "2088658534217261174",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1727129411017920512/1772629861",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118578193754210304/ZiTVJP_q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 313,
+          "following_count": 249,
+          "like_count": 5024,
+          "listed_count": 0,
+          "media_count": 102,
+          "tweet_count": 1320
+        },
+        "url": "https://t.co/w7AKfh0wRD",
+        "username": "_parallels17_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

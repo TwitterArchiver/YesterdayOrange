@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2126541172227350664",
+    "created_at": "2026-11-28T04:58:19.000Z",
+    "display_text_range": [
+      0,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T05:58:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126541172227350664"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/moekafuuchino/…",
+          "end": 53,
+          "expanded_url": "https://twitter.com/moekafuuchino/status/2126363004245828084",
+          "start": 30,
+          "url": "https://t.co/rIfiIhO6Zn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126541172227350664",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126363004245828084",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "怎么做梦还想着学计算机去大厂啊😭\n都做梦了能不能想点好的。 https://t.co/rIfiIhO6Zn"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1954,
+        "media_key": "3_2126362996951916544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYJb4TjaoAAMqdG.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2126541172227350664",
+        "created_at": "2026-11-28T04:58:19.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T05:58:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126541172227350664"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/moekafuuchino/…",
+              "end": 53,
+              "expanded_url": "https://twitter.com/moekafuuchino/status/2126363004245828084",
+              "start": 30,
+              "url": "https://t.co/rIfiIhO6Zn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126541172227350664",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126363004245828084",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "怎么做梦还想着学计算机去大厂啊😭\n都做梦了能不能想点好的。 https://t.co/rIfiIhO6Zn"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126362996951916544"
+          ]
+        },
+        "author_id": "2090993417744719872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126363004245828084",
+        "created_at": "2026-11-27T17:10:20.000Z",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T18:10:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126363004245828084"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sef8fcvrSR",
+              "end": 159,
+              "expanded_url": "https://x.com/moeKafuuChino/status/2126363004245828084/photo/1",
+              "media_key": "3_2126362996951916544",
+              "start": 136,
+              "url": "https://t.co/sef8fcvrSR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126363004245828084",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126362996951916544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 960,
+          "like_count": 29,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "用Deepseek写了我和智乃恋爱的小说，6万字，花了两个小时看完了……\n设定是我自己写的：我和智乃在北海道大学读书，在智乃打工的咖啡店相识。我学计算机，毕业去了乐天，智乃坚持梦想，也去了东京开咖啡馆，然后我获得了硅谷大厂的工作机会，智乃也跟着我去了并在那里开咖啡店…… https://t.co/sef8fcvrSR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126541172227350664",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2126378719313101204",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13179,
+          "following_count": 5761,
+          "like_count": 113721,
+          "listed_count": 27,
+          "media_count": 2966,
+          "tweet_count": 24158
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-22T02:51:15.000Z",
+        "description": "Life swings like a pendulum backward and forward between pain and boredom | He/Him | tg: https://t.co/IuukNVwvJq",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+5z_gCbEFiWxkN…",
+                "end": 112,
+                "expanded_url": "https://t.me/+5z_gCbEFiWxkNjc9",
+                "start": 89,
+                "url": "https://t.co/IuukNVwvJq"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "deeplemon.win",
+                "end": 23,
+                "expanded_url": "https://www.deeplemon.win/",
+                "start": 0,
+                "url": "https://t.co/nejlUCxYOA"
+              }
+            ]
+          }
+        },
+        "id": "2090993417744719872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126363786273780097",
+        "name": "智乃",
+        "pinned_tweet_id": "2100234238310387902",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090993417744719872/1787367216",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090995335971950592/9TidCFGQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 721,
+          "following_count": 383,
+          "like_count": 3104,
+          "listed_count": 1,
+          "media_count": 124,
+          "tweet_count": 825
+        },
+        "url": "https://t.co/nejlUCxYOA",
+        "username": "moeKafuuChino",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

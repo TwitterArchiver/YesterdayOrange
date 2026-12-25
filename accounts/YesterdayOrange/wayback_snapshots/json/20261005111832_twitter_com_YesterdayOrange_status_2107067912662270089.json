@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2107067912662270089",
+    "created_at": "2026-10-05T11:18:32.000Z",
+    "display_text_range": [
+      0,
+      1
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T12:18:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107067912662270089"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/brosianes/stat…",
+          "end": 25,
+          "expanded_url": "https://twitter.com/brosianes/status/2107028565338554554",
+          "start": 2,
+          "url": "https://t.co/qruPUZU9QG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107067912662270089",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107028565338554554",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "来 https://t.co/qruPUZU9QG"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2107067912662270089",
+        "created_at": "2026-10-05T11:18:32.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T12:18:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107067912662270089"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/brosianes/stat…",
+              "end": 25,
+              "expanded_url": "https://twitter.com/brosianes/status/2107028565338554554",
+              "start": 2,
+              "url": "https://t.co/qruPUZU9QG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107067912662270089",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107028565338554554",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "来 https://t.co/qruPUZU9QG"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035898194366963712",
+        "conversation_id": "2107028565338554554",
+        "created_at": "2026-10-05T08:42:11.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T09:42:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107028565338554554"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "蓝V互口"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/CyberHono/stat…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/CyberHono/status/2107026620540199205",
+              "start": 6,
+              "url": "https://t.co/QGQOBreZy8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107028565338554554",
+        "lang": "qht",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 934,
+          "like_count": 31,
+          "quote_count": 1,
+          "reply_count": 14,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107026620540199205",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "#蓝V互口 https://t.co/QGQOBreZy8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "悼良会之永绝兮，哀一逝而异乡。\n逃生舱 @haishishenlou25\n沙糖桔 @kiraspirit13883",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 36,
+                "start": 20,
+                "username": "haishishenlou25"
+              },
+              {
+                "end": 57,
+                "start": 41,
+                "username": "kiraspirit13883"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107067912662270089",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2106427093596914027",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12743,
+          "following_count": 5617,
+          "like_count": 107384,
+          "listed_count": 24,
+          "media_count": 2729,
+          "tweet_count": 22764
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T01:55:45.000Z",
+        "description": "🎵一起逛美食街🍛进奶茶店🥤全部都尝一遍✨！\n· 史诗款大啥子 / 复古款能工智人 / 绝对清水的日常推\n· 喜欢这个世界上的好多东西💕传说级的大胃袋🍖世界上最不会Coding的人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/brosianes",
+                "end": 23,
+                "expanded_url": "https://ngl.link/brosianes",
+                "start": 0,
+                "url": "https://t.co/Axg5pA6Ats"
+              }
+            ]
+          }
+        },
+        "id": "2035898194366963712",
+        "is_identity_verified": false,
+        "location": "With GGGUA",
+        "most_recent_tweet_id": "2107039581073993930",
+        "name": "Ambrosia✨",
+        "pinned_tweet_id": "2105239578944909697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035898194366963712/1790600084",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104552260714065920/SvCooZg5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 989,
+          "following_count": 267,
+          "like_count": 5588,
+          "listed_count": 3,
+          "media_count": 207,
+          "tweet_count": 2900
+        },
+        "url": "https://t.co/Axg5pA6Ats",
+        "username": "Brosianes",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

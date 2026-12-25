@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2119448133629550777",
+    "created_at": "2026-11-08T16:58:14.000Z",
+    "display_text_range": [
+      15,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T17:58:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119474589436932299"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1395063862936883201",
+          "start": 0,
+          "username": "christchisato"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119474589436932299",
+    "in_reply_to_user_id": "1395063862936883201",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119474124993290275",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@christchisato 你都大厂了啊😭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2119448133629550777",
+        "created_at": "2026-11-08T16:58:14.000Z",
+        "display_text_range": [
+          15,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T17:58:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119474589436932299"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1395063862936883201",
+              "start": 0,
+              "username": "christchisato"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119474589436932299",
+        "in_reply_to_user_id": "1395063862936883201",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119474124993290275",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@christchisato 你都大厂了啊😭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1395063862936883201",
+        "conversation_id": "2119448133629550777",
+        "created_at": "2026-11-08T16:56:23.000Z",
+        "display_text_range": [
+          17,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T17:56:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119474124993290275"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119474124993290275",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119448133629550777",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 这种能过面试嘛，我感觉我简历上自己的开源项目有时候都讲不清楚更别说别人了（也有可能是AI用多了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119474589436932299",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2119339577270030595",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12892,
+          "following_count": 5707,
+          "like_count": 110403,
+          "listed_count": 27,
+          "media_count": 2790,
+          "tweet_count": 23484
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-05-19T17:08:48.000Z",
+        "description": "全栈开发者",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "sfkm.me",
+                "end": 23,
+                "expanded_url": "http://www.sfkm.me",
+                "start": 0,
+                "url": "https://t.co/1f1YYo64P8"
+              }
+            ]
+          }
+        },
+        "id": "1395063862936883201",
+        "is_identity_verified": false,
+        "location": "深圳/香港/重庆",
+        "most_recent_tweet_id": "2119474124993290275",
+        "name": "远野千束",
+        "pinned_tweet_id": "1948818926697361419",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1395063862936883201/1775646902",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118800133081239552/5MHWzj8z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1656,
+          "following_count": 566,
+          "like_count": 3932,
+          "listed_count": 2,
+          "media_count": 97,
+          "tweet_count": 468
+        },
+        "url": "https://t.co/1f1YYo64P8",
+        "username": "christchisato",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

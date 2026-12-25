@@ -1,0 +1,351 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1310987643765678083",
+          "name": "Genshin Impact"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1310987643765678083",
+          "name": "Genshin Impact"
+        }
+      }
+    ],
+    "conversation_id": "2122283200731050226",
+    "created_at": "2026-11-16T10:58:39.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T11:58:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122283200731050226"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/EdwinHarrow/st…",
+          "end": 35,
+          "expanded_url": "https://twitter.com/EdwinHarrow/status/2121971042013040924",
+          "start": 12,
+          "url": "https://t.co/brwk7L3p95"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122283200731050226",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121971042013040924",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "张桂梅和张雪峰都是原神 https://t.co/brwk7L3p95"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          }
+        ],
+        "conversation_id": "2122283200731050226",
+        "created_at": "2026-11-16T10:58:39.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T11:58:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122283200731050226"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/EdwinHarrow/st…",
+              "end": 35,
+              "expanded_url": "https://twitter.com/EdwinHarrow/status/2121971042013040924",
+              "start": 12,
+              "url": "https://t.co/brwk7L3p95"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122283200731050226",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121971042013040924",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "张桂梅和张雪峰都是原神 https://t.co/brwk7L3p95"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075097063298310145",
+        "conversation_id": "2121971042013040924",
+        "created_at": "2026-11-15T14:18:15.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T15:18:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121971042013040924"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121971042013040924",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 466,
+                "start": 462,
+                "tag": "张桂梅"
+              },
+              {
+                "end": 475,
+                "start": 468,
+                "tag": "华坪女子高中"
+              },
+              {
+                "end": 481,
+                "start": 476,
+                "tag": "教育公平"
+              }
+            ]
+          },
+          "text": "十多年前，我就知道张桂梅这个人了。\n那时候年纪还小，也没怎么了解过她的事迹，只是默认她做了不少好事。毕竟，总不能被反复宣传的先进典型都是徒有虚名的吧。\n\n结果直到前几年，我才知道，原来华坪女子高中是一所公办学校，建校资金主要来自政府财政，日常办学也依靠财政支持。\n\n因为看了那么多关于张桂梅的宣传，我一直以为她是靠自己出钱、四处拉赞助、募集善款之类的方式，艰难地把学校办起来的。\n\n既然是公办学校，花的是公共财政的钱，那么学校的建设与成果，为什么总是围绕某一个人的奉献来叙述？\n\n而且，还有一个更让我困惑的问题。\n\n既然是财政出资的公办学校，为什么最终办成了一所只招收女性的学校？\n贫困男孩难道就不存在吗？为什么可以按照性别划定公共教育资源的受益范围？这种安排究竟经过了怎样的论证，又凭什么被认为是合理的？这种性别限定的招生模式，甚至还被当作值得赞颂的典范。\n\n一个人可以有自己的教育理想，但当实现这个理想动用的是公共财政时，它就不是个人私域的事了。\n\n我觉得，这些问题至少应该得到回答，而不是被个人奉献的叙事一笔带过。\n\n#张桂梅  #华坪女子高中 #教育公平"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 69,
+          "impression_count": 224050,
+          "like_count": 535,
+          "quote_count": 4,
+          "reply_count": 72,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "十多年前，我就知道张桂梅这个人了。\n那时候年纪还小，也没怎么了解过她的事迹，只是默认她做了不少好事。毕竟，总不能被反复宣传的先进典型都是徒有虚名的吧。\n\n结果直到前几年，我才知道，原来华坪女子高中是一所公办学校，建校资金主要来自政府财政，日常办学也依靠财政支持。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122283200731050226",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2122245347233964079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13102,
+          "following_count": 5736,
+          "like_count": 111810,
+          "listed_count": 27,
+          "media_count": 2855,
+          "tweet_count": 23808
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-09T05:58:21.000Z",
+        "description": "来自拉莱耶。记录一些关于母地的想法。",
+        "id": "2075097063298310145",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122279465619431635",
+        "name": "拉莱耶的异种",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075097063298310145/1794475975",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120812024527777792/gqOfZKQW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 253,
+          "following_count": 184,
+          "like_count": 464,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 80
+        },
+        "url": "",
+        "username": "EdwinHarrow",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

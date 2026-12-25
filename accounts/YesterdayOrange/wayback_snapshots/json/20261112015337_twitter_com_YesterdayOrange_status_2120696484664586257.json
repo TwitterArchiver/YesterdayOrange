@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2120696484664586257",
+    "created_at": "2026-11-12T01:53:37.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T02:53:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120696484664586257"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Hoshino_Ayaka9…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/Hoshino_Ayaka97/status/2120694574008226046",
+          "start": 8,
+          "url": "https://t.co/nm0F4qiwwv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120696484664586257",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 2,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120694574008226046",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "记得给我看烟花 https://t.co/nm0F4qiwwv"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2120696484664586257",
+        "created_at": "2026-11-12T01:53:37.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T02:53:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120696484664586257"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Hoshino_Ayaka9…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/Hoshino_Ayaka97/status/2120694574008226046",
+              "start": 8,
+              "url": "https://t.co/nm0F4qiwwv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120696484664586257",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120694574008226046",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "记得给我看烟花 https://t.co/nm0F4qiwwv"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1600096860114501633",
+        "conversation_id": "2120548178458292564",
+        "created_at": "2026-11-12T01:46:01.000Z",
+        "display_text_range": [
+          17,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T02:46:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120694574008226046"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120694574008226046",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120548178458292564",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 能不能用提示词注入攻击AI面试官"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120696484664586257",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2120466599916531847",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12912,
+          "following_count": 5715,
+          "like_count": 110855,
+          "listed_count": 27,
+          "media_count": 2811,
+          "tweet_count": 23626
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-06T11:56:44.000Z",
+        "description": "成为一只可爱的会飞的猫猫，到世界各地旅行（睡懒觉）|火星殖民地大小姐|地球猫猫教EarthCatReligion|Betelgeuse Traveler|EarthOnline Player||Energy=milk×coffee²\n🦋→https://t.co/WnD9mVRLvR",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "bsky.app/profile/hoshin…",
+                "end": 143,
+                "expanded_url": "https://bsky.app/profile/hoshinoayaka97.bsky.social",
+                "start": 120,
+                "url": "https://t.co/WnD9mVRLvR"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Hoshino_Ayaka",
+                "end": 23,
+                "expanded_url": "https://t.me/Hoshino_Ayaka",
+                "start": 0,
+                "url": "https://t.co/LXAlX7duga"
+              }
+            ]
+          }
+        },
+        "id": "1600096860114501633",
+        "is_identity_verified": false,
+        "location": "地球联邦火星殖民地",
+        "most_recent_tweet_id": "2120696144447889635",
+        "name": "星野スーパーあやかAyakaカフェイン中毒$エネルギー不足",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1600096860114501633/1793154409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115269020526190592/lyNLcRtm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 600,
+          "following_count": 581,
+          "like_count": 35192,
+          "listed_count": 2,
+          "media_count": 519,
+          "tweet_count": 3982
+        },
+        "url": "https://t.co/LXAlX7duga",
+        "username": "Hoshino_Ayaka97",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

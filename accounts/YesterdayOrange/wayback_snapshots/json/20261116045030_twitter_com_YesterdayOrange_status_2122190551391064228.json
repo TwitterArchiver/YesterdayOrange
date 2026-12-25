@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2122018639968940095",
+    "created_at": "2026-11-16T04:50:30.000Z",
+    "display_text_range": [
+      15,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T05:50:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122190551391064228"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1808164069939335173",
+          "start": 0,
+          "username": "FireGuo114514"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122190551391064228",
+    "in_reply_to_user_id": "1808164069939335173",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122182311768977762",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@FireGuo114514 互关喵w"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2122018639968940095",
+        "created_at": "2026-11-16T04:50:30.000Z",
+        "display_text_range": [
+          15,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T05:50:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122190551391064228"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1808164069939335173",
+              "start": 0,
+              "username": "FireGuo114514"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122190551391064228",
+        "in_reply_to_user_id": "1808164069939335173",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122182311768977762",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FireGuo114514 互关喵w"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1808164069939335173",
+        "conversation_id": "2122018639968940095",
+        "created_at": "2026-11-16T04:17:46.000Z",
+        "display_text_range": [
+          17,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T05:17:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122182311768977762"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122182311768977762",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122018639968940095",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 1235678"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122190551391064228",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2121867351302033778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13093,
+          "following_count": 5726,
+          "like_count": 111657,
+          "listed_count": 27,
+          "media_count": 2845,
+          "tweet_count": 23782
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-02T15:41:51.000Z",
+        "description": "高校在读生/计算机系/只闲逛不见证/GitHub：FireGuo1145/个人主页：https://t.co/2k4mhNyDMN\nHRT：2026 09 18\n无证含糖",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "fireguo.com",
+                "end": 65,
+                "expanded_url": "http://fireguo.com",
+                "start": 42,
+                "url": "https://t.co/2k4mhNyDMN"
+              }
+            ]
+          }
+        },
+        "id": "1808164069939335173",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122183908813107328",
+        "name": "FireGuo🏳️‍⚧️🍥",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121222587678388224/oEF0J9VS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 36,
+          "following_count": 98,
+          "like_count": 2033,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 207
+        },
+        "url": "",
+        "username": "FireGuo114514",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

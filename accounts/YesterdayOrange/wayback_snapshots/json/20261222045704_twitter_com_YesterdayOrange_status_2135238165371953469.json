@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2135048065283399809",
+    "created_at": "2026-12-22T04:57:04.000Z",
+    "display_text_range": [
+      11,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-22T05:57:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135238165371953469"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1511395413655359494",
+          "start": 0,
+          "username": "Sobri7260"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135238165371953469",
+    "in_reply_to_user_id": "1511395413655359494",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135237212430299138",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Sobri7260 那你要和我聊天吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2135048065283399809",
+        "created_at": "2026-12-22T04:57:04.000Z",
+        "display_text_range": [
+          11,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T05:57:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135238165371953469"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1511395413655359494",
+              "start": 0,
+              "username": "Sobri7260"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135238165371953469",
+        "in_reply_to_user_id": "1511395413655359494",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135237212430299138",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sobri7260 那你要和我聊天吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511395413655359494",
+        "conversation_id": "2135048065283399809",
+        "created_at": "2026-12-22T04:53:16.000Z",
+        "display_text_range": [
+          17,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T05:53:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135237212430299138"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135237212430299138",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135048065283399809",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 那很好了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2135238165371953469",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2134853650141089891",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13416,
+          "following_count": 5805,
+          "like_count": 117013,
+          "listed_count": 29,
+          "media_count": 3137,
+          "tweet_count": 24859
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-05T17:28:58.000Z",
+        "description": "Hi~everyone,you can call me 【Sobri】 or 【Iann】!!!💚💚💚平时会发一些oc产物-只会画Q版-人体糟糕-绘画都是自己的模板-什么都涉猎一点点-混沌人-会胡言乱语-不喜欢我可以自行拉黑。【she/her】。22。！！！禁止使用AI！！！",
+        "id": "1511395413655359494",
+        "is_identity_verified": false,
+        "location": "YOUR HEART💚💚💚",
+        "most_recent_tweet_id": "2135237591079481366",
+        "name": "💚Sobri💚【🖤🫀】",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511395413655359494/1797791866",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132583275688308736/mKrQvcvI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 52,
+          "following_count": 275,
+          "like_count": 4529,
+          "listed_count": 0,
+          "media_count": 132,
+          "tweet_count": 1076
+        },
+        "url": "",
+        "username": "Sobri7260",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

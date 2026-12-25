@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2119139590779126221",
+    "created_at": "2026-11-07T18:47:04.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T19:47:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119139590779126221"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/akinonya/statu…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/akinonya/status/2119139276248228231",
+          "start": 14,
+          "url": "https://t.co/rnYSFSBOb9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119139590779126221",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119139276248228231",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你能当我的 ATM 奴吗🤑 https://t.co/rnYSFSBOb9"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2119139590779126221",
+        "created_at": "2026-11-07T18:47:04.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T19:47:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119139590779126221"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/akinonya/statu…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/akinonya/status/2119139276248228231",
+              "start": 14,
+              "url": "https://t.co/rnYSFSBOb9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119139590779126221",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119139276248228231",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你能当我的 ATM 奴吗🤑 https://t.co/rnYSFSBOb9"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1144057372769341440",
+        "conversation_id": "2119121330297765954",
+        "created_at": "2026-11-07T18:45:49.000Z",
+        "display_text_range": [
+          17,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T19:45:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119139276248228231"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119139276248228231",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119121330297765954",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 你能当我的 ATM 奴吗🤑"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119139590779126221",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2117872593776914551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12895,
+          "following_count": 5711,
+          "like_count": 110263,
+          "listed_count": 27,
+          "media_count": 2788,
+          "tweet_count": 23450
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-06-27T01:38:28.000Z",
+        "description": "😖 CS is Trash | 👩‍💻 ex-FOSS Developer (@realV2Fly) | 📈 Losing Money in Stock Market | 💬 en, zh-CN, zh-TW\nBuilding: https://t.co/6wje2pI3bJ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 39,
+                "username": "realV2Fly"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "termind.akinokaede.com",
+                "end": 138,
+                "expanded_url": "https://termind.akinokaede.com",
+                "start": 115,
+                "url": "https://t.co/6wje2pI3bJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "akinokae.de",
+                "end": 23,
+                "expanded_url": "https://akinokae.de",
+                "start": 0,
+                "url": "https://t.co/uNiGTwQcTQ"
+              }
+            ]
+          }
+        },
+        "id": "1144057372769341440",
+        "is_identity_verified": false,
+        "location": "_fw_start + 0x200000",
+        "most_recent_tweet_id": "2119139276248228231",
+        "name": "秋野かえで",
+        "pinned_tweet_id": "2118772115336036613",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1144057372769341440/1785952114",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085060269676670976/wuTmo_dd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 465,
+          "following_count": 157,
+          "like_count": 166,
+          "listed_count": 1,
+          "media_count": 61,
+          "tweet_count": 1384
+        },
+        "url": "https://t.co/uNiGTwQcTQ",
+        "username": "AkinoNya",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2134998286725747098",
+    "created_at": "2026-12-21T13:03:52.000Z",
+    "display_text_range": [
+      0,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-21T14:03:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2134998286725747098"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/kariyume123/st…",
+          "end": 40,
+          "expanded_url": "https://twitter.com/kariyume123/status/2134867405293920496",
+          "start": 17,
+          "url": "https://t.co/oGN41cwNj6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134998286725747098",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134867405293920496",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我也想被领养😢，一个月12k即可 https://t.co/oGN41cwNj6"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 566,
+        "media_key": "3_2134867392794914816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaCSlS4a8AA-nzC.jpg",
+        "width": 1080
+      },
+      {
+        "height": 828,
+        "media_key": "3_2134867398922764288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaCSlptagAAAu_Z.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2134998286725747098",
+        "created_at": "2026-12-21T13:03:52.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T14:03:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134998286725747098"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/kariyume123/st…",
+              "end": 40,
+              "expanded_url": "https://twitter.com/kariyume123/status/2134867405293920496",
+              "start": 17,
+              "url": "https://t.co/oGN41cwNj6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134998286725747098",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134867405293920496",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我也想被领养😢，一个月12k即可 https://t.co/oGN41cwNj6"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2134867392794914816",
+            "3_2134867398922764288"
+          ]
+        },
+        "author_id": "2091210488873177088",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2134867405293920496",
+        "created_at": "2026-12-21T04:23:47.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T05:23:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134867405293920496"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uScGPVF2HU",
+              "end": 59,
+              "expanded_url": "https://x.com/Kariyume123/status/2134867405293920496/photo/1",
+              "media_key": "3_2134867392794914816",
+              "start": 36,
+              "url": "https://t.co/uScGPVF2HU"
+            },
+            {
+              "display_url": "pic.x.com/uScGPVF2HU",
+              "end": 59,
+              "expanded_url": "https://x.com/Kariyume123/status/2134867405293920496/photo/2",
+              "media_key": "3_2134867398922764288",
+              "start": 36,
+              "url": "https://t.co/uScGPVF2HU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134867405293920496",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2134867392794914816"
+          },
+          {
+            "media_key": "3_2134867398922764288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 540,
+          "like_count": 15,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 2
+        },
+        "reply_settings": "other",
+        "text": "哎呀我服了😡\n找妈妈没人要 找人领养没人要 我是个什么东西啊卧槽😭😭😭 https://t.co/uScGPVF2HU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2134998286725747098",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2134853650141089891",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13410,
+          "following_count": 5801,
+          "like_count": 116955,
+          "listed_count": 29,
+          "media_count": 3135,
+          "tweet_count": 24844
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-22T17:09:56.000Z",
+        "description": "｜出厂日期12.12.31｜无证含糖🍥｜HRT:2026/11/22｜在混沌与高昂的深渊中起舞｜精神药物进食ing｜最爱的姐姐：@linnanoda \n｜家暴党｜休学中｜老娘不约！！！\n不太会说话…（小社恐、想要朋友｜只会fo同类和喜欢的人类喵♡\n\n给看到这里的你一个大抱抱(づ′▽`)づ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 74,
+                "start": 64,
+                "username": "linnanoda"
+              }
+            ]
+          }
+        },
+        "id": "2091210488873177088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2134967356954923389",
+        "name": "ღ假梦梦梦梦🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2134158151243231711",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2091210488873177088/1791981040",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110300667751641088/BwFyzEUp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 613,
+          "following_count": 430,
+          "like_count": 3519,
+          "listed_count": 0,
+          "media_count": 27,
+          "tweet_count": 909
+        },
+        "url": "",
+        "username": "Kariyume123",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

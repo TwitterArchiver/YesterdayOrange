@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2120489220896866593",
+    "created_at": "2026-11-11T12:10:01.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T13:10:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120489220896866593"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/BA7IEI/status/…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/BA7IEI/status/2120485273025089952",
+          "start": 5,
+          "url": "https://t.co/zrHdqCSr41"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120489220896866593",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 4,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120485273025089952",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "柠檬公社 https://t.co/zrHdqCSr41"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2120489220896866593",
+        "created_at": "2026-11-11T12:10:01.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T13:10:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120489220896866593"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/BA7IEI/status/…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/BA7IEI/status/2120485273025089952",
+              "start": 5,
+              "url": "https://t.co/zrHdqCSr41"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120489220896866593",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120485273025089952",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "柠檬公社 https://t.co/zrHdqCSr41"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1647337439734710273",
+        "conversation_id": "2120476972589760814",
+        "created_at": "2026-11-11T11:54:20.000Z",
+        "display_text_range": [
+          17,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T12:54:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120485273025089952"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120485273025089952",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120476972589760814",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 喜欢哪座城市"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120489220896866593",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2120466599916531847",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12915,
+          "following_count": 5713,
+          "like_count": 110747,
+          "listed_count": 27,
+          "media_count": 2807,
+          "tweet_count": 23597
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-15T20:34:04.000Z",
+        "description": "真正的肥宅，在于真的肥",
+        "id": "1647337439734710273",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120485273025089952",
+        "name": "BA7IEI 🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1647337439734710273/1785773877",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084311892605140992/cSJ_BiRB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 96,
+          "following_count": 256,
+          "like_count": 1372,
+          "listed_count": 0,
+          "media_count": 48,
+          "tweet_count": 338
+        },
+        "url": "",
+        "username": "BA7IEI",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2124055295462883617",
+    "created_at": "2026-11-22T06:56:39.000Z",
+    "display_text_range": [
+      14,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T07:56:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124396624504148209"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1868571394977710080",
+          "start": 0,
+          "username": "Fuutake_1844"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124396624504148209",
+    "in_reply_to_user_id": "1868571394977710080",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124396495176888654",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Fuutake_1844 那你喜欢我吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 240,
+        "media_key": "16_2124396481365069824",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HXtfWCHa0AAhrfp.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HXtfWCHa0AAhrfp.mp4"
+          }
+        ],
+        "width": 426
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2124055295462883617",
+        "created_at": "2026-11-22T06:56:39.000Z",
+        "display_text_range": [
+          14,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T07:56:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124396624504148209"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1868571394977710080",
+              "start": 0,
+              "username": "Fuutake_1844"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124396624504148209",
+        "in_reply_to_user_id": "1868571394977710080",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124396495176888654",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Fuutake_1844 那你喜欢我吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2124396481365069824"
+          ]
+        },
+        "author_id": "1868571394977710080",
+        "conversation_id": "2124055295462883617",
+        "created_at": "2026-11-22T06:56:08.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T07:56:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124396495176888654"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WhaIhUxMn7",
+              "end": 44,
+              "expanded_url": "https://x.com/Fuutake_1844/status/2124396495176888654/photo/1",
+              "media_key": "16_2124396481365069824",
+              "start": 21,
+              "url": "https://t.co/WhaIhUxMn7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124396495176888654",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2124396481365069824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124055295462883617",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 这么好 https://t.co/WhaIhUxMn7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124396624504148209",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2124045845024931981",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13146,
+          "following_count": 5754,
+          "like_count": 113031,
+          "listed_count": 26,
+          "media_count": 2914,
+          "tweet_count": 24009
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-16T08:18:41.000Z",
+        "description": "",
+        "id": "1868571394977710080",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124396495176888654",
+        "name": "Fuutake",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1868571491211845632/UszS3s6J_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 85,
+          "like_count": 1086,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 50
+        },
+        "url": "",
+        "username": "Fuutake_1844",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,368 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2129142455656436072",
+    "created_at": "2026-12-05T09:17:05.000Z",
+    "display_text_range": [
+      34,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T10:17:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129143009958834543"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2100471337043288064",
+          "start": 0,
+          "username": "Ariescroe"
+        },
+        {
+          "end": 19,
+          "id": "1495741137193435140",
+          "start": 11,
+          "username": "klarkxy"
+        },
+        {
+          "end": 33,
+          "id": "2082975744050003968",
+          "start": 20,
+          "username": "StukdeeGorye"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129143009958834543",
+    "in_reply_to_user_id": "2100471337043288064",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129142455656436072",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ariescroe @klarkxy @StukdeeGorye 贴贴"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2129142441513213952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYw7xRaaYAAsNzO.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2129142455656436072",
+        "created_at": "2026-12-05T09:17:05.000Z",
+        "display_text_range": [
+          34,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T10:17:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129143009958834543"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2100471337043288064",
+              "start": 0,
+              "username": "Ariescroe"
+            },
+            {
+              "end": 19,
+              "id": "1495741137193435140",
+              "start": 11,
+              "username": "klarkxy"
+            },
+            {
+              "end": 33,
+              "id": "2082975744050003968",
+              "start": 20,
+              "username": "StukdeeGorye"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129143009958834543",
+        "in_reply_to_user_id": "2100471337043288064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129142455656436072",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ariescroe @klarkxy @StukdeeGorye 贴贴"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129142441513213952"
+          ]
+        },
+        "author_id": "2100471337043288064",
+        "conversation_id": "2129142455656436072",
+        "created_at": "2026-12-05T09:14:53.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T10:14:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129142455656436072"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 22,
+              "id": "1495741137193435140",
+              "start": 14,
+              "username": "klarkxy"
+            },
+            {
+              "end": 38,
+              "id": "2082975744050003968",
+              "start": 25,
+              "username": "StukdeeGorye"
+            },
+            {
+              "end": 57,
+              "id": "1788485889225834496",
+              "start": 41,
+              "username": "YesterdayOrange"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/OLsBRu0pN2",
+              "end": 93,
+              "expanded_url": "https://x.com/Ariescroe/status/2129142455656436072/photo/1",
+              "media_key": "3_2129142441513213952",
+              "start": 70,
+              "url": "https://t.co/OLsBRu0pN2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129142455656436072",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129142441513213952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好多人在玩！我也要玩！\n\n🥇@klarkxy \n🥈@StukdeeGorye \n🥉@YesterdayOrange \n\n华晓最喜欢大家了~ https://t.co/OLsBRu0pN2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129143009958834543",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2128488581631246696",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13226,
+          "following_count": 5784,
+          "like_count": 114675,
+          "listed_count": 28,
+          "media_count": 3013,
+          "tweet_count": 24357
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-17T06:27:27.000Z",
+        "description": "06年 | 学生 | 二次元&游戏宅\n可能日常发游戏截图、动漫碎碎念（存疑）\n同好来互fo，一起玩/聊天都行 🎮",
+        "id": "2100471337043288064",
+        "is_identity_verified": false,
+        "location": "基沃托斯  山海经",
+        "most_recent_tweet_id": "2129142607272198269",
+        "name": "华晓鹤翔",
+        "pinned_tweet_id": "2107006677094682825",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2100471337043288064/1789626843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106463001440387073/P3i71BMU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 537,
+          "following_count": 775,
+          "like_count": 15081,
+          "listed_count": 0,
+          "media_count": 59,
+          "tweet_count": 1455
+        },
+        "url": "",
+        "username": "Ariescroe",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-02-21T12:44:22.000Z",
+        "description": "欢迎来到，这行将终结，匆忙纷扰，并且完全看不到救赎的世界。\n\n🌼近期有发帖的会互fo\n📭习惯性胡言乱语\n✉️私信已读乱回\n🏆不万能的许愿机\n🦉左翼加速主义",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/klarkxy",
+                "end": 23,
+                "expanded_url": "https://github.com/klarkxy",
+                "start": 0,
+                "url": "https://t.co/wbSGgkGFxS"
+              }
+            ]
+          }
+        },
+        "id": "1495741137193435140",
+        "is_identity_verified": true,
+        "location": "68番岛の妖精仓库",
+        "most_recent_tweet_id": "2129142024477798699",
+        "name": "无能的艾薇娜",
+        "pinned_tweet_id": "2125247063831326786",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495741137193435140/1788299057",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108553403760836608/KMrVP2Nu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3672,
+          "following_count": 3553,
+          "like_count": 43836,
+          "listed_count": 9,
+          "media_count": 1029,
+          "tweet_count": 19846
+        },
+        "url": "https://t.co/wbSGgkGFxS",
+        "username": "klarkxy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-30T23:46:45.000Z",
+        "description": "hello呀各位，我是小克❤️，喜欢研究各种稀奇古怪的东西(((o(*ﾟ▽ﾟ*)o)))\n喜欢游戏制作，最喜欢的游戏是minecraft！偶尔研究古籍（最近没有空余时间了……\n是特仑苏 🥛 和明治巧克力 🍫（特浓牛奶味最好吃）的忠实粉丝， 也是坚定的猫派 —— 猫咪快点统治世界吧！！！\n欧耶！Oᴗoಣ",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "stukdee.is-a.dev",
+                "end": 23,
+                "expanded_url": "https://stukdee.is-a.dev",
+                "start": 0,
+                "url": "https://t.co/Rtb8Ao7pgd"
+              }
+            ]
+          }
+        },
+        "id": "2082975744050003968",
+        "is_identity_verified": false,
+        "location": "喵星球",
+        "most_recent_tweet_id": "2129091323810705504",
+        "name": "Stukdee Gorye",
+        "pinned_tweet_id": "2121624355277045773",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2082975744050003968/1787444241",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082976349258756096/OMOfV4IQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1022,
+          "following_count": 1471,
+          "like_count": 7193,
+          "listed_count": 1,
+          "media_count": 136,
+          "tweet_count": 2462
+        },
+        "url": "https://t.co/Rtb8Ao7pgd",
+        "username": "StukdeeGorye",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

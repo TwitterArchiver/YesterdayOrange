@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2127407963354943987",
+    "created_at": "2026-11-30T14:22:38.000Z",
+    "display_text_range": [
+      0,
+      123
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T15:22:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127407963354943987"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1771831647320801280",
+          "start": 3,
+          "username": "xi_mo_jiang"
+        },
+        {
+          "end": 33,
+          "id": "1788485889225834496",
+          "start": 17,
+          "username": "YesterdayOrange"
+        },
+        {
+          "end": 46,
+          "id": "2061845670915629060",
+          "start": 34,
+          "username": "HWatson2007"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127407963354943987",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127398972772012503",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xi_mo_jiang: @YesterdayOrange @HWatson2007 呃，问题来了，许多只有5万或者甚至只有5000注册资本的个体工商户都会有这种类似的起诉以及问题，那他们都欠薪了吗？哪个开公司的没有挨几个起诉过，很正常啦"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2127407963354943987",
+        "created_at": "2026-11-30T14:22:38.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T15:22:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127407963354943987"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1771831647320801280",
+              "start": 3,
+              "username": "xi_mo_jiang"
+            },
+            {
+              "end": 33,
+              "id": "1788485889225834496",
+              "start": 17,
+              "username": "YesterdayOrange"
+            },
+            {
+              "end": 46,
+              "id": "2061845670915629060",
+              "start": 34,
+              "username": "HWatson2007"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127407963354943987",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127398972772012503",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xi_mo_jiang: @YesterdayOrange @HWatson2007 呃，问题来了，许多只有5万或者甚至只有5000注册资本的个体工商户都会有这种类似的起诉以及问题，那他们都欠薪了吗？哪个开公司的没有挨几个起诉过，很正常啦"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1771831647320801280",
+        "conversation_id": "2127263858989613193",
+        "created_at": "2026-11-30T13:46:54.000Z",
+        "display_text_range": [
+          30,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T14:46:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127398972772012503"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            },
+            {
+              "end": 29,
+              "id": "2061845670915629060",
+              "start": 17,
+              "username": "HWatson2007"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127398972772012503",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127374177024028914",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange @HWatson2007 呃，问题来了，许多只有5万或者甚至只有5000注册资本的个体工商户都会有这种类似的起诉以及问题，那他们都欠薪了吗？哪个开公司的没有挨几个起诉过，很正常啦"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127407963354943987",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2127343614770700446",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13188,
+          "following_count": 5767,
+          "like_count": 113984,
+          "listed_count": 27,
+          "media_count": 2978,
+          "tweet_count": 24230
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-24T09:29:32.000Z",
+        "description": "09/non-binary(non-binaire) they.them(iel.lo) /资本主义左翼/社会民主主义/语言爱好者（罗曼语族爱好者）/化学，生物及其衍生学科爱好者/永远的杭州/永恒的室宿一/Gemini/Google\n声明不反共，不反资，只反苏俄朝",
+        "id": "1771831647320801280",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127402113986920741",
+        "name": "汐沫or山竹 室宿一",
+        "pinned_tweet_id": "2126804244343013742",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1771831647320801280/1727803710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072261259794268161/G6IO0KTm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 488,
+          "following_count": 1366,
+          "like_count": 234,
+          "listed_count": 1,
+          "media_count": 51,
+          "tweet_count": 1034
+        },
+        "url": "",
+        "username": "xi_mo_jiang",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-02T16:24:55.000Z",
+        "description": "19 years old. Student.\n\nCTA 量化 | Arbitrage\n\nMachine Learning | AI Agent\n\n台湾是一个独立的国家 | 厌恶小粉红和战狼\n\nhttps://t.co/SBIeDTB3S2",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "github.com/HWatson2007",
+                "end": 119,
+                "expanded_url": "https://github.com/HWatson2007",
+                "start": 96,
+                "url": "https://t.co/SBIeDTB3S2"
+              }
+            ]
+          }
+        },
+        "id": "2061845670915629060",
+        "is_identity_verified": false,
+        "location": "hwatson2007@outlook.com",
+        "most_recent_tweet_id": "2127380503758324052",
+        "name": "Helmholtz W.",
+        "pinned_tweet_id": "2071435798751178759",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061845670915629060/1782270358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093512278041825280/lu9wdIqu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 105,
+          "following_count": 178,
+          "like_count": 15706,
+          "listed_count": 0,
+          "media_count": 302,
+          "tweet_count": 2266
+        },
+        "url": "",
+        "username": "HWatson2007",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

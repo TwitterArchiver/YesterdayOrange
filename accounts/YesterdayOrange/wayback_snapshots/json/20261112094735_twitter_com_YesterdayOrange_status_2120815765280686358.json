@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2120815765280686358",
+    "created_at": "2026-11-12T09:47:35.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T10:47:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120815765280686358"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Sunbr1ng3r/sta…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/Sunbr1ng3r/status/2120815152815829048",
+          "start": 7,
+          "url": "https://t.co/v28kos5A43"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120815765280686358",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120815152815829048",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "澳大利亚护工 https://t.co/v28kos5A43"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 202,
+        "media_key": "3_2120815145169616897",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW6mI1IagAERuXv.jpg",
+        "width": 1480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2120815765280686358",
+        "created_at": "2026-11-12T09:47:35.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T10:47:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120815765280686358"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Sunbr1ng3r/sta…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/Sunbr1ng3r/status/2120815152815829048",
+              "start": 7,
+              "url": "https://t.co/v28kos5A43"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120815765280686358",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120815152815829048",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "澳大利亚护工 https://t.co/v28kos5A43"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120815145169616897"
+          ]
+        },
+        "author_id": "1655620903265525760",
+        "conversation_id": "2120743204249305320",
+        "created_at": "2026-11-12T09:45:09.000Z",
+        "display_text_range": [
+          17,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T10:45:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120815152815829048"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WCDsgHy7PA",
+              "end": 65,
+              "expanded_url": "https://x.com/Sunbr1ng3r/status/2120815152815829048/photo/1",
+              "media_key": "3_2120815145169616897",
+              "start": 42,
+              "url": "https://t.co/WCDsgHy7PA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120815152815829048",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120815145169616897"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120743204249305320",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 计算机基础不行但英语比较好的cs学生可以做什么（ https://t.co/WCDsgHy7PA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120815765280686358",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2120780714643984649",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12919,
+          "following_count": 5716,
+          "like_count": 110935,
+          "listed_count": 27,
+          "media_count": 2813,
+          "tweet_count": 23649
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-08T17:09:33.000Z",
+        "description": "Lady sunbringer's humble servant.",
+        "id": "1655620903265525760",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120815152815829048",
+        "name": "Sunbr1ng3r",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1655620903265525760/1793113558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115097504664686593/lfr8Ujk0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 656,
+          "like_count": 2846,
+          "listed_count": 0,
+          "media_count": 178,
+          "tweet_count": 3033
+        },
+        "url": "",
+        "username": "Sunbr1ng3r",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

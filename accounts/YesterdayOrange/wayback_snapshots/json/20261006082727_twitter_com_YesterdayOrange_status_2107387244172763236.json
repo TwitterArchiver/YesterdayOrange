@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2107341300752339281",
+    "created_at": "2026-10-06T08:27:27.000Z",
+    "display_text_range": [
+      12,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T09:27:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107387244172763236"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1990034028322570240",
+          "start": 0,
+          "username": "vintcessun"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107387244172763236",
+    "in_reply_to_user_id": "1990034028322570240",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107348912906670126",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@vintcessun 好问题（（（"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2107341300752339281",
+        "created_at": "2026-10-06T08:27:27.000Z",
+        "display_text_range": [
+          12,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T09:27:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107387244172763236"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1990034028322570240",
+              "start": 0,
+              "username": "vintcessun"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107387244172763236",
+        "in_reply_to_user_id": "1990034028322570240",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107348912906670126",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@vintcessun 好问题（（（"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1990034028322570240",
+        "conversation_id": "2107341300752339281",
+        "created_at": "2026-10-06T05:55:08.000Z",
+        "display_text_range": [
+          17,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T06:55:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107348912906670126"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107348912906670126",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 20,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107341300752339281",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 看到东方厨扩列我来啦，你最喜欢哪首东方曲？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "悼良会之永绝兮，哀一逝而异乡。\n逃生舱 @haishishenlou25\n沙糖桔 @kiraspirit13883",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 36,
+                "start": 20,
+                "username": "haishishenlou25"
+              },
+              {
+                "end": 57,
+                "start": 41,
+                "username": "kiraspirit13883"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107387244172763236",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2107165759608950863",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12748,
+          "following_count": 5621,
+          "like_count": 107518,
+          "listed_count": 24,
+          "media_count": 2730,
+          "tweet_count": 22791
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-16T12:27:53.000Z",
+        "description": "AI｜开源｜Agent｜论文 | github项目 | web3\n全网同名恒星sun\n某9直博",
+        "id": "1990034028322570240",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2107386895160557760",
+        "name": "恒星sun",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1990034028322570240/1780306583",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054828909582225408/r6AimQV5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6634,
+          "following_count": 4265,
+          "like_count": 4703,
+          "listed_count": 14,
+          "media_count": 2660,
+          "tweet_count": 23497
+        },
+        "url": "",
+        "username": "vintcessun",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

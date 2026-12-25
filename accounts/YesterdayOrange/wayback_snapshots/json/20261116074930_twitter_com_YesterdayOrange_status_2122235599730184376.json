@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2122018639968940095",
+    "created_at": "2026-11-16T07:49:30.000Z",
+    "display_text_range": [
+      17,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T08:49:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122235599730184376"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2106732222975995904",
+          "start": 0,
+          "username": "Lingxing_miosei"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122235599730184376",
+    "in_reply_to_user_id": "2106732222975995904",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122235073168888278",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Lingxing_miosei 互关喵"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2122018639968940095",
+        "created_at": "2026-11-16T07:49:30.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T08:49:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122235599730184376"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2106732222975995904",
+              "start": 0,
+              "username": "Lingxing_miosei"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122235599730184376",
+        "in_reply_to_user_id": "2106732222975995904",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122235073168888278",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Lingxing_miosei 互关喵"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2106732222975995904",
+        "conversation_id": "2122018639968940095",
+        "created_at": "2026-11-16T07:47:25.000Z",
+        "display_text_range": [
+          17,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T08:47:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122235073168888278"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122235073168888278",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122018639968940095",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 12345678😋"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122235599730184376",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2121867351302033778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13098,
+          "following_count": 5737,
+          "like_count": 111781,
+          "listed_count": 27,
+          "media_count": 2852,
+          "tweet_count": 23800
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-04T13:04:38.000Z",
+        "description": "中国人🇨🇳/大三学生/准船员/INTP/非二元/友跨🏳️‍⚧️🏳️‍🌈/OC恋\n生产日期：2006.5.6\n喜欢：二游、术力口、长跑、AI画画、旅游\n梦想环游世界\nCN/EN/JP\n友好交流万岁🥰！！（对极端的人除外😡👊）",
+        "id": "2106732222975995904",
+        "is_identity_verified": false,
+        "location": "长江口",
+        "most_recent_tweet_id": "2122235348961067060",
+        "name": "澪星みおせい🇨🇳🌏🛳🌌#破修船的",
+        "pinned_tweet_id": "2120178355685474660",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2106732222975995904/1794241053",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119451882188111872/Ref0za0d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 297,
+          "following_count": 280,
+          "like_count": 2014,
+          "listed_count": 1,
+          "media_count": 196,
+          "tweet_count": 1662
+        },
+        "url": "",
+        "username": "Lingxing_miosei",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

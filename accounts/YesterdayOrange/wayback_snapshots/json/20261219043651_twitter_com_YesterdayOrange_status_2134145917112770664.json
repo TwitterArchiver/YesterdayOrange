@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2134145917112770664",
+    "created_at": "2026-12-19T04:36:51.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-19T05:36:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2134145917112770664"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/aixuxuba/statu…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/aixuxuba/status/2134120410371539237",
+          "start": 8,
+          "url": "https://t.co/JY9Xkp5emp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134145917112770664",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134120410371539237",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "想要抚恤金罢了 https://t.co/JY9Xkp5emp"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 43766,
+        "height": 512,
+        "media_key": "13_2134120395838275584",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2134120395838275584/img/temnY5ZmVuTVUchq.jpg",
+        "public_metrics": {
+          "view_count": 302
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134120395838275584/vid/avc1/414x270/P9t5h_fQdQckSAKX.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134120395838275584/vid/avc1/552x360/CDZ9320VsFV_Cgwz.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134120395838275584/vid/avc1/786x512/0bsi6pPq_G0ZGPVe.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2134120395838275584/pl/nmMPWefsVX4K1P7d.m3u8"
+          }
+        ],
+        "width": 786
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2134145917112770664",
+        "created_at": "2026-12-19T04:36:51.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T05:36:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134145917112770664"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/aixuxuba/statu…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/aixuxuba/status/2134120410371539237",
+              "start": 8,
+              "url": "https://t.co/JY9Xkp5emp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134145917112770664",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134120410371539237",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "想要抚恤金罢了 https://t.co/JY9Xkp5emp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2134120395838275584"
+          ]
+        },
+        "author_id": "393528847",
+        "conversation_id": "2134120410371539237",
+        "created_at": "2026-12-19T02:55:30.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T03:55:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134120410371539237"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/btigW67oKC",
+              "end": 67,
+              "expanded_url": "https://x.com/aixuxuba/status/2134120410371539237/video/1",
+              "media_key": "13_2134120395838275584",
+              "start": 44,
+              "url": "https://t.co/btigW67oKC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134120410371539237",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2134120395838275584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 811,
+          "like_count": 7,
+          "quote_count": 2,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "一个逃脱兵役的俄罗斯小伙，被妈妈训的视频。\n\n可以体现思维认知差距和洗脑式宣传的效果。 https://t.co/btigW67oKC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2134145917112770664",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2133847704514310194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13386,
+          "following_count": 5794,
+          "like_count": 116651,
+          "listed_count": 29,
+          "media_count": 3109,
+          "tweet_count": 24731
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-10-18T17:34:17.000Z",
+        "description": "在中国成长，现居海外，喜爱旅行。\n\n主要记录不同社会里的普通生活、汽车与AI，也谈规则和中年选择。\n\n原尽量分清亲历、事实与个人判断，力求公正、清晰，不为任何阵营站台。",
+        "id": "393528847",
+        "is_identity_verified": false,
+        "location": "Sydney, New South Wales",
+        "most_recent_tweet_id": "2134120410371539237",
+        "name": "巡夜人 David",
+        "pinned_tweet_id": "2134078149256511976",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/393528847/1783852957",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1638231373063544833/yuNmOGyp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11846,
+          "following_count": 10777,
+          "like_count": 149334,
+          "listed_count": 11,
+          "media_count": 1948,
+          "tweet_count": 40775
+        },
+        "url": "",
+        "username": "aixuxuba",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

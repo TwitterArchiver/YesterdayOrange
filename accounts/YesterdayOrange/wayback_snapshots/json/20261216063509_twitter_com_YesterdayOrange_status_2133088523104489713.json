@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2133088523104489713",
+    "created_at": "2026-12-16T06:35:09.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T07:35:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2133088523104489713"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/shuxiasuxia/st…",
+          "end": 97,
+          "expanded_url": "https://twitter.com/shuxiasuxia/status/2132481407179997460",
+          "start": 74,
+          "url": "https://t.co/s4AFQgctRa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133088523104489713",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132481407179997460",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "很多小镇做题家出身的人，把两个地方的糟粕都裹挟到自己身上了，老家的松弛闲散失去了，大城市的文明开放也没学到，最后成为一个又紧绷焦虑又狭隘迁腐的人。 https://t.co/s4AFQgctRa"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2133088523104489713",
+        "created_at": "2026-12-16T06:35:09.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T07:35:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133088523104489713"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/shuxiasuxia/st…",
+              "end": 97,
+              "expanded_url": "https://twitter.com/shuxiasuxia/status/2132481407179997460",
+              "start": 74,
+              "url": "https://t.co/s4AFQgctRa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133088523104489713",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132481407179997460",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "很多小镇做题家出身的人，把两个地方的糟粕都裹挟到自己身上了，老家的松弛闲散失去了，大城市的文明开放也没学到，最后成为一个又紧绷焦虑又狭隘迁腐的人。 https://t.co/s4AFQgctRa"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1819294674794041344",
+        "conversation_id": "2132481407179997460",
+        "created_at": "2026-12-14T14:22:41.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T15:22:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132481407179997460"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2132481407179997460",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 158,
+          "impression_count": 48104,
+          "like_count": 1553,
+          "quote_count": 11,
+          "reply_count": 42,
+          "retweet_count": 77
+        },
+        "reply_settings": "everyone",
+        "text": "很多小镇做题家出身的人，把两个地方的糟粕都裹挟到自己身上了，老家的松弛闲散失去了，大城市的文明开放也没学到，最后成为一个又紧绷焦虑又狭隘迁腐的人。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133088523104489713",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2132914878151270885",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13345,
+          "following_count": 5796,
+          "like_count": 116203,
+          "listed_count": 28,
+          "media_count": 3076,
+          "tweet_count": 24621
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-02T08:50:46.000Z",
+        "description": "抽象\n徒步\n摄影\n旅行",
+        "id": "1819294674794041344",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2133085718574444600",
+        "name": "樹下",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1819294674794041344/1791373162",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1821376900805373952/3R_tSyEp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7686,
+          "following_count": 7075,
+          "like_count": 24757,
+          "listed_count": 2,
+          "media_count": 290,
+          "tweet_count": 27398
+        },
+        "url": "",
+        "username": "shuxiasuxia",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

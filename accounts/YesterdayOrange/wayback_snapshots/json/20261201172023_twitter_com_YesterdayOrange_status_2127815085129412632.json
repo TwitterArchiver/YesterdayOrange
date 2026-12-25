@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2127815085129412632",
+    "created_at": "2026-12-01T17:20:23.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T18:20:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127815085129412632"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/tears_0twt0/st…",
+          "end": 35,
+          "expanded_url": "https://twitter.com/tears_0twt0/status/2127743048050524437",
+          "start": 12,
+          "url": "https://t.co/rofeH8xwG0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127815085129412632",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127743048050524437",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我的互fo谁在线😭😭😭 https://t.co/rofeH8xwG0"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2127815085129412632",
+        "created_at": "2026-12-01T17:20:23.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T18:20:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127815085129412632"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/tears_0twt0/st…",
+              "end": 35,
+              "expanded_url": "https://twitter.com/tears_0twt0/status/2127743048050524437",
+              "start": 12,
+              "url": "https://t.co/rofeH8xwG0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127815085129412632",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127743048050524437",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我的互fo谁在线😭😭😭 https://t.co/rofeH8xwG0"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2082499193818755072",
+        "conversation_id": "2127743048050524437",
+        "created_at": "2026-12-01T12:34:08.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T13:34:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127743048050524437"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127743048050524437",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 102,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我的互fo谁在线😭😭😭"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127815085129412632",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2127745070560628988",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13188,
+          "following_count": 5767,
+          "like_count": 114089,
+          "listed_count": 27,
+          "media_count": 2989,
+          "tweet_count": 24263
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-29T16:12:28.000Z",
+        "description": "悲しくなるならそれでもいいなら",
+        "id": "2082499193818755072",
+        "is_identity_verified": false,
+        "location": "東京",
+        "most_recent_tweet_id": "2127802820669964660",
+        "name": "Azaゲーム実況",
+        "pinned_tweet_id": "2087834156030107999",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2082499193818755072/1787774669",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127430578798759936/F9AzgpuG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30,
+          "following_count": 12,
+          "like_count": 134,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 130
+        },
+        "url": "",
+        "username": "Tears_0TwT0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

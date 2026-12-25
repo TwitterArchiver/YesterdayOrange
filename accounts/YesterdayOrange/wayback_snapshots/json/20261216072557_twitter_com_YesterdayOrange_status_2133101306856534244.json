@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2133101306856534244",
+    "created_at": "2026-12-16T07:25:57.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T08:25:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2133101306856534244"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/reenyr75/statu…",
+          "end": 68,
+          "expanded_url": "https://twitter.com/reenyr75/status/2132783943967740237",
+          "start": 45,
+          "url": "https://t.co/kndrcr09OS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133101306856534244",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132783943967740237",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "世界上最恶心的就是把问题揽在自己身上本意是想给对方一个台阶下，结果对方真的以为是你的问题 https://t.co/kndrcr09OS"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2133101306856534244",
+        "created_at": "2026-12-16T07:25:57.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T08:25:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133101306856534244"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/reenyr75/statu…",
+              "end": 68,
+              "expanded_url": "https://twitter.com/reenyr75/status/2132783943967740237",
+              "start": 45,
+              "url": "https://t.co/kndrcr09OS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133101306856534244",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132783943967740237",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "世界上最恶心的就是把问题揽在自己身上本意是想给对方一个台阶下，结果对方真的以为是你的问题 https://t.co/kndrcr09OS"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2129424469055926272",
+        "conversation_id": "2132783943967740237",
+        "created_at": "2026-12-15T10:24:52.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T11:24:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132783943967740237"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2132783943967740237",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 30,
+          "impression_count": 24340,
+          "like_count": 1186,
+          "quote_count": 30,
+          "reply_count": 36,
+          "retweet_count": 137
+        },
+        "reply_settings": "everyone",
+        "text": "世界上最恶心的就是把问题揽在自己身上本意是想给对方一个台阶下，结果对方真的以为是你的问题"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133101306856534244",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2133098559088336928",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13346,
+          "following_count": 5795,
+          "like_count": 116210,
+          "listed_count": 28,
+          "media_count": 3081,
+          "tweet_count": 24629
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-12-06T03:59:27.000Z",
+        "description": "祝你永远都忘不了我\nngl https://t.co/yuB23aCHwW\n不约炮不聊骚不加v\n一天发一万条不想看的可以屏蔽",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/reeny78425",
+                "end": 37,
+                "expanded_url": "https://ngl.link/reeny78425",
+                "start": 14,
+                "url": "https://t.co/yuB23aCHwW"
+              }
+            ]
+          }
+        },
+        "id": "2129424469055926272",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133101078547943810",
+        "name": "Reeny",
+        "pinned_tweet_id": "2132403039688687744",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2129424469055926272/1796630106",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129425826861170688/40guWSXM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 612,
+          "following_count": 22,
+          "like_count": 118,
+          "listed_count": 1,
+          "media_count": 10,
+          "tweet_count": 284
+        },
+        "url": "",
+        "username": "Reenyr75",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

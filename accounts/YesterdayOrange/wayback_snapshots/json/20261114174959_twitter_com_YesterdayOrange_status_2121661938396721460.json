@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2121661938396721460",
+    "created_at": "2026-11-14T17:49:59.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T18:49:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121661938396721460"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/GDSNB666/statu…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/GDSNB666/status/2121659094574735700",
+          "start": 5,
+          "url": "https://t.co/56KOgokNO9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121661938396721460",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121659094574735700",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "那胖猫呢 https://t.co/56KOgokNO9"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2121661938396721460",
+        "created_at": "2026-11-14T17:49:59.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T18:49:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121661938396721460"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/GDSNB666/statu…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/GDSNB666/status/2121659094574735700",
+              "start": 5,
+              "url": "https://t.co/56KOgokNO9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121661938396721460",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121659094574735700",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "那胖猫呢 https://t.co/56KOgokNO9"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2056063826081247233",
+        "conversation_id": "2121301343201812765",
+        "created_at": "2026-11-14T17:38:41.000Z",
+        "display_text_range": [
+          17,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T18:38:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121659094574735700"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121659094574735700",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121301343201812765",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 后来我发现去爱和被爱其实是同一种力比多，你可以养一只小动物或者是一种虚拟的生物，用你认为最好的方式，最好的东西，毫无保留的一切都给他用你的方式去爱他，用所有的爱你所有的爱去爱他，这样想被爱的欲望就可以得到满足，因为去爱和被爱本就是一"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121661938396721460",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2121286123054051516",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13069,
+          "following_count": 5721,
+          "like_count": 111431,
+          "listed_count": 27,
+          "media_count": 2830,
+          "tweet_count": 23729
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-17T17:27:25.000Z",
+        "description": "正太",
+        "id": "2056063826081247233",
+        "is_identity_verified": false,
+        "location": "法属玻里尼西亚",
+        "most_recent_tweet_id": "2121660207394853293",
+        "name": "缺爱时我我会自己去看本子",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2056063826081247233/1779038977",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2064022252455383040/IrazyhM5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 96,
+          "like_count": 426,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 137
+        },
+        "url": "",
+        "username": "GDSNB666",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

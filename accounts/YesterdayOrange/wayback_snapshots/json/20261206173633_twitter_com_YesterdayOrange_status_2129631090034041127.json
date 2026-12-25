@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2129631090034041127",
+    "created_at": "2026-12-06T17:36:33.000Z",
+    "display_text_range": [
+      0,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T18:36:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129631090034041127"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/bfl7zy2yqh3n3k…",
+          "end": 41,
+          "expanded_url": "https://twitter.com/bfl7zy2yqh3n3kg/status/2129630654824587596",
+          "start": 18,
+          "url": "https://t.co/VLPrruJFZN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129631090034041127",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129630654824587596",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "爱流向不缺爱的人，性流向不缺性的人 https://t.co/VLPrruJFZN"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2129631090034041127",
+        "created_at": "2026-12-06T17:36:33.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T18:36:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129631090034041127"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/bfl7zy2yqh3n3k…",
+              "end": 41,
+              "expanded_url": "https://twitter.com/bfl7zy2yqh3n3kg/status/2129630654824587596",
+              "start": 18,
+              "url": "https://t.co/VLPrruJFZN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129631090034041127",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129630654824587596",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "爱流向不缺爱的人，性流向不缺性的人 https://t.co/VLPrruJFZN"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1509970933842427908",
+        "conversation_id": "2129628431856050194",
+        "created_at": "2026-12-06T17:34:49.000Z",
+        "display_text_range": [
+          17,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T18:34:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129630654824587596"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129630654824587596",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129628431856050194",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 人不应该同时拥有性压抑和爱压抑🥲"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129631090034041127",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2129483789466538252",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13245,
+          "following_count": 5789,
+          "like_count": 114819,
+          "listed_count": 28,
+          "media_count": 3018,
+          "tweet_count": 24379
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-01T19:08:28.000Z",
+        "description": "A playful baka and her keeper ᗜᴗᗜ",
+        "id": "1509970933842427908",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129630892071227430",
+        "name": "Ка52",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1509970933842427908/1780415250",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127803431142494214/q4UNVLGd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 261,
+          "following_count": 427,
+          "like_count": 11175,
+          "listed_count": 3,
+          "media_count": 903,
+          "tweet_count": 5092
+        },
+        "url": "",
+        "username": "bFl7ZY2yqh3n3Kg",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

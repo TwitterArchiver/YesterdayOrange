@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2131804029663727643",
+    "created_at": "2026-12-12T19:00:11.000Z",
+    "display_text_range": [
+      32,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T20:00:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131826465083941247"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1869440990970556416",
+          "start": 0,
+          "username": "SnowfairySerina"
+        },
+        {
+          "end": 31,
+          "id": "1841189852983017477",
+          "start": 17,
+          "username": "AndreesS90671"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131826465083941247",
+    "in_reply_to_user_id": "1869440990970556416",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131823632527835546",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SnowfairySerina @AndreesS90671 好羡慕"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2131804029663727643",
+        "created_at": "2026-12-12T19:00:11.000Z",
+        "display_text_range": [
+          32,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T20:00:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131826465083941247"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1869440990970556416",
+              "start": 0,
+              "username": "SnowfairySerina"
+            },
+            {
+              "end": 31,
+              "id": "1841189852983017477",
+              "start": 17,
+              "username": "AndreesS90671"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131826465083941247",
+        "in_reply_to_user_id": "1869440990970556416",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131823632527835546",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SnowfairySerina @AndreesS90671 好羡慕"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1869440990970556416",
+        "conversation_id": "2131804029663727643",
+        "created_at": "2026-12-12T18:48:56.000Z",
+        "display_text_range": [
+          32,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T19:48:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131823632527835546"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1841189852983017477",
+              "start": 0,
+              "username": "AndreesS90671"
+            },
+            {
+              "end": 31,
+              "id": "1788485889225834496",
+              "start": 15,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131823632527835546",
+        "in_reply_to_user_id": "1841189852983017477",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131821937945174181",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AndreesS90671 @YesterdayOrange 我也是江苏人，大学在台湾，帮我治愈了很多以前有毒的东西呢。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131826465083941247",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2131639364530933902",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13333,
+          "following_count": 5797,
+          "like_count": 115814,
+          "listed_count": 28,
+          "media_count": 3053,
+          "tweet_count": 24536
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-18T17:54:48.000Z",
+        "description": "没什么收入的游民/星空礼品店作者和云屏工坊的守夜人/星空合众国门卫/全远距求职中/明信片及各类风景系商品请看工坊网站",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "wunpeinworks.sell.app",
+                "end": 23,
+                "expanded_url": "http://wunpeinworks.sell.app",
+                "start": 0,
+                "url": "https://t.co/b6tis39sfM"
+              }
+            ]
+          }
+        },
+        "id": "1869440990970556416",
+        "is_identity_verified": false,
+        "location": "珠宝盒星系 千载云屏“不用奔跑也能被爱的世界”",
+        "most_recent_tweet_id": "2131823632527835546",
+        "name": "⛩️🌟摇光星辰 Traveller🏳️‍⚧️✨",
+        "pinned_tweet_id": "2131794802190823708",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1869440990970556416/1796927402",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131092321706160128/11KJTOXJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1435,
+          "following_count": 1432,
+          "like_count": 5833,
+          "listed_count": 6,
+          "media_count": 1058,
+          "tweet_count": 8544
+        },
+        "url": "https://t.co/b6tis39sfM",
+        "username": "SnowfairySerina",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-01T18:54:23.000Z",
+        "description": "我仅受雇于一阵悲风",
+        "id": "1841189852983017477",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131823998380154988",
+        "name": "日暮途远",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1841189852983017477/1727845460",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1866155483381542912/5u43VKi0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28,
+          "following_count": 89,
+          "like_count": 114,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 167
+        },
+        "url": "",
+        "username": "AndreesS90671",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

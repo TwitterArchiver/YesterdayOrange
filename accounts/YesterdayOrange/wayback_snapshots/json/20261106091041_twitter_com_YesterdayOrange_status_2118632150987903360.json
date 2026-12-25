@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2118632150987903360",
+    "created_at": "2026-11-06T09:10:41.000Z",
+    "display_text_range": [
+      0,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T10:10:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118632150987903360"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/rosesgardeners…",
+          "end": 56,
+          "expanded_url": "https://twitter.com/rosesgardeners/status/2118569995470835753",
+          "start": 33,
+          "url": "https://t.co/L45ffnB8FA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118632150987903360",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118569995470835753",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "难道普通中国人对AI又有多大兴趣。。。\n又不是每个人都要写代码的 https://t.co/L45ffnB8FA"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2118632150987903360",
+        "created_at": "2026-11-06T09:10:41.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T10:10:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118632150987903360"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/rosesgardeners…",
+              "end": 56,
+              "expanded_url": "https://twitter.com/rosesgardeners/status/2118569995470835753",
+              "start": 33,
+              "url": "https://t.co/L45ffnB8FA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118632150987903360",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118569995470835753",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "难道普通中国人对AI又有多大兴趣。。。\n又不是每个人都要写代码的 https://t.co/L45ffnB8FA"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1976457485260083200",
+        "conversation_id": "2118560783034663245",
+        "created_at": "2026-11-06T05:03:42.000Z",
+        "display_text_range": [
+          15,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T06:03:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118569995470835753"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1239436070292320257",
+              "start": 0,
+              "username": "0427SMtieshou"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118569995470835753",
+        "in_reply_to_user_id": "1239436070292320257",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4185,
+          "like_count": 18,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118560783034663245",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@0427SMtieshou 中國人可能會很意外，其實大部分美國選民對AI沒什麽興趣😂。\n\n對和中國的AI競賽也沒興趣。我的置頂推文寫了，因爲美國不是一個國家。選民更多關注的是自己所在的州縣市。\n\n更讓人想不通的是大部分美國選民堅決反對在所在城市建數據中心。\n\n給再多錢補償都不願意😂。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118632150987903360",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2117872593776914551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12855,
+          "following_count": 5698,
+          "like_count": 110057,
+          "listed_count": 27,
+          "media_count": 2785,
+          "tweet_count": 23399
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-10T01:19:57.000Z",
+        "description": "追求理性，致力求真，旨在促進多維度、多立場、多變量的深度思考。分享社會觀察、政經評論、海外生活、文體點評。提供冷靜的世界觀、嚴密的思辨邏輯、以及不偏不倚的論據。國際政治學博士、歷史學碩士。頂尖機構經歷，往返北美東亞，深度觀察太平洋兩岸政治經濟社會。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "substack.com/@rosesgardener",
+                "end": 23,
+                "expanded_url": "https://substack.com/@rosesgardener",
+                "start": 0,
+                "url": "https://t.co/G1unCX0w5R"
+              }
+            ]
+          }
+        },
+        "id": "1976457485260083200",
+        "is_identity_verified": false,
+        "location": "美國",
+        "most_recent_tweet_id": "2118629465584783682",
+        "name": "Rose Gardener",
+        "pinned_tweet_id": "2043862756273607073",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976457485260083200/1767502479",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1976458426738778112/dl2_F3fx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1052,
+          "following_count": 953,
+          "like_count": 19214,
+          "listed_count": 5,
+          "media_count": 64,
+          "tweet_count": 6614
+        },
+        "url": "https://t.co/G1unCX0w5R",
+        "username": "rosesgardeners",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-16T06:19:34.000Z",
+        "description": "每日精进，日拱一卒。\n卧槽卧槽卧槽，三卧槽理论创始人。",
+        "id": "1239436070292320257",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118632073196097929",
+        "name": "铁手（3卧槽版）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1239436070292320257/1779750869",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052880484473217024/W7AIOFFt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 91602,
+          "following_count": 3026,
+          "like_count": 37674,
+          "listed_count": 458,
+          "media_count": 2205,
+          "tweet_count": 39712
+        },
+        "url": "",
+        "username": "0427SMtieshou",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

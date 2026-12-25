@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2118822151772090580",
+    "created_at": "2026-11-06T21:45:41.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T22:45:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118822151772090580"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1862119276020461569",
+          "start": 3,
+          "username": "YardRat0117"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118822151772090580",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118789126166364186",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @YardRat0117: 但是“希望你能瘦到160斤”这种话就是很沉重啊……\n\n跟一条狗说这种话不就等于说要让这条狗当男朋友了嘛"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2118822151772090580",
+        "created_at": "2026-11-06T21:45:41.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T22:45:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118822151772090580"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1862119276020461569",
+              "start": 3,
+              "username": "YardRat0117"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118822151772090580",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118789126166364186",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @YardRat0117: 但是“希望你能瘦到160斤”这种话就是很沉重啊……\n\n跟一条狗说这种话不就等于说要让这条狗当男朋友了嘛"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1862119276020461569",
+        "conversation_id": "2118789126166364186",
+        "created_at": "2026-11-06T19:34:27.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T20:34:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118789126166364186"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118789126166364186",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 25,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "但是“希望你能瘦到160斤”这种话就是很沉重啊……\n\n跟一条狗说这种话不就等于说要让这条狗当男朋友了嘛"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118822151772090580",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2117872593776914551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12877,
+          "following_count": 5703,
+          "like_count": 110166,
+          "listed_count": 27,
+          "media_count": 2785,
+          "tweet_count": 23413
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-28T13:00:28.000Z",
+        "description": "是的我是条狗 从任何意义上来说都是 | 请DM我 | https://t.co/R3wqcEugic",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yardrat01171",
+                "end": 50,
+                "expanded_url": "https://ngl.link/yardrat01171",
+                "start": 27,
+                "url": "https://t.co/R3wqcEugic"
+              }
+            ]
+          }
+        },
+        "id": "1862119276020461569",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118796579461357908",
+        "name": "YardRat",
+        "pinned_tweet_id": "2118401506923962565",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1862119276020461569/1792125450",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110293954931679232/EQeGMjvy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25,
+          "following_count": 57,
+          "like_count": 14597,
+          "listed_count": 0,
+          "media_count": 103,
+          "tweet_count": 985
+        },
+        "url": "",
+        "username": "YardRat0117",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

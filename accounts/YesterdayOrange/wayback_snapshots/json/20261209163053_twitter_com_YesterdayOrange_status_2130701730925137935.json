@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2130701730925137935",
+    "created_at": "2026-12-09T16:30:53.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T17:30:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130701730925137935"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/cccaiy2000/sta…",
+          "end": 26,
+          "expanded_url": "https://twitter.com/cccaiy2000/status/2130690301681648012",
+          "start": 3,
+          "url": "https://t.co/4QlADIqqca"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130701730925137935",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130690301681648012",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "是的 https://t.co/4QlADIqqca"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2130701730925137935",
+        "created_at": "2026-12-09T16:30:53.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T17:30:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130701730925137935"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/cccaiy2000/sta…",
+              "end": 26,
+              "expanded_url": "https://twitter.com/cccaiy2000/status/2130690301681648012",
+              "start": 3,
+              "url": "https://t.co/4QlADIqqca"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130701730925137935",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130690301681648012",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "是的 https://t.co/4QlADIqqca"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1689886140826808320",
+        "conversation_id": "2130663615023964662",
+        "created_at": "2026-12-09T15:45:28.000Z",
+        "display_text_range": [
+          17,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T16:45:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130690301681648012"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130690301681648012",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130663615023964662",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 这是贴主自拍照片吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130701730925137935",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2129483789466538252",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13297,
+          "following_count": 5801,
+          "like_count": 115240,
+          "listed_count": 28,
+          "media_count": 3032,
+          "tweet_count": 24449
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-11T06:27:28.000Z",
+        "description": "中国人、CD、随缘发帖😇\n小鸟游六花大好き！❤️\n不键政，不混圈 🙅\n坚持一个中国原则🤝\n\n中国人、CD、気まぐれ投稿😇\n小鳥遊 六花大好き！❤️\n政治議論せず、サークルにも所属せず 🙅\n一つの中国原則を堅持🤝",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "b23.tv/I5r4yus",
+                "end": 23,
+                "expanded_url": "https://b23.tv/I5r4yus",
+                "start": 0,
+                "url": "https://t.co/qVk14X03e7"
+              }
+            ]
+          }
+        },
+        "id": "1689886140826808320",
+        "is_identity_verified": false,
+        "location": "梅州市,広東省,中国本土",
+        "most_recent_tweet_id": "2130690301681648012",
+        "name": "CAIY20",
+        "pinned_tweet_id": "1945177992721805392",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1689886140826808320/1761189931",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1886824559988387840/x35RHofa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27,
+          "following_count": 369,
+          "like_count": 17433,
+          "listed_count": 0,
+          "media_count": 129,
+          "tweet_count": 606
+        },
+        "url": "https://t.co/qVk14X03e7",
+        "username": "CCCAIY2000",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

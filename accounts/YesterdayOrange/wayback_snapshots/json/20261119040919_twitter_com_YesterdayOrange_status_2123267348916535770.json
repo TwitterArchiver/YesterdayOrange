@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2123043876529463305",
+    "created_at": "2026-11-19T04:09:19.000Z",
+    "display_text_range": [
+      12,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T05:09:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123267348916535770"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1551214583397994496",
+          "start": 0,
+          "username": "liguanqi13"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123267348916535770",
+    "in_reply_to_user_id": "1551214583397994496",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123221172825501710",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@liguanqi13 你们时薪多少呢"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2123043876529463305",
+        "created_at": "2026-11-19T04:09:19.000Z",
+        "display_text_range": [
+          12,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T05:09:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123267348916535770"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1551214583397994496",
+              "start": 0,
+              "username": "liguanqi13"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123267348916535770",
+        "in_reply_to_user_id": "1551214583397994496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123221172825501710",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@liguanqi13 你们时薪多少呢"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1551214583397994496",
+        "conversation_id": "2123043876529463305",
+        "created_at": "2026-11-19T01:05:49.000Z",
+        "display_text_range": [
+          17,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T02:05:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123221172825501710"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123221172825501710",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 24,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123043876529463305",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 别闹了，我就是机械211本，好就业不等于就好业，如果你说进厂倒班或者说单休能够忍受厂里的工作环境工作压力那这个专业确实很适合你，机械为什么一直招人就是因为跑得多"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123267348916535770",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2122934312589041923",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13145,
+          "following_count": 5751,
+          "like_count": 112332,
+          "listed_count": 27,
+          "media_count": 2877,
+          "tweet_count": 23909
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-24T14:36:13.000Z",
+        "description": "宅男",
+        "id": "1551214583397994496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123237551674949957",
+        "name": "1",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1551214583397994496/1783746359",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084930560477347840/tDHv9qEk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11,
+          "following_count": 406,
+          "like_count": 928,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 223
+        },
+        "url": "",
+        "username": "liguanqi13",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

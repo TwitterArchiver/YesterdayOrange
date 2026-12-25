@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2135327999738421656",
+    "created_at": "2026-12-22T10:54:02.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-22T11:54:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2135327999738421656"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/zhiyeranxi/sta…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/zhiyeranxi/status/2135327118091554905",
+          "start": 5,
+          "url": "https://t.co/u8rZNaWieM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135327999738421656",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135327118091554905",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我xyn https://t.co/u8rZNaWieM"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2135327999738421656",
+        "created_at": "2026-12-22T10:54:02.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T11:54:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2135327999738421656"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/zhiyeranxi/sta…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/zhiyeranxi/status/2135327118091554905",
+              "start": 5,
+              "url": "https://t.co/u8rZNaWieM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135327999738421656",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135327118091554905",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我xyn https://t.co/u8rZNaWieM"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2072699786336075776",
+        "conversation_id": "2135327118091554905",
+        "created_at": "2026-12-22T10:50:32.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T11:50:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2135327118091554905"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yesterdayorang…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/yesterdayorange/status/2135238518461125119",
+              "start": 7,
+              "url": "https://t.co/UJuv4seqaq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135327118091554905",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135238518461125119",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我xyn ！ https://t.co/UJuv4seqaq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2135327999738421656",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2134853650141089891",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13417,
+          "following_count": 5808,
+          "like_count": 117057,
+          "listed_count": 29,
+          "media_count": 3142,
+          "tweet_count": 24871
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-02T15:14:29.000Z",
+        "description": "这是梦与幻的乐园 记录着虚幻的世界\n性格飘忽不定，坚定的悲剧爱好者\n负能量与正能量的集合体 预感到自己会在某个夏日结束前离开",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zhi%E2%80%86y%…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zhi%E2%80%86y%E2%80%86er%E2%80%86an%E2%80%86xi/pix",
+                "start": 0,
+                "url": "https://t.co/oWZl1KePwp"
+              }
+            ]
+          }
+        },
+        "id": "2072699786336075776",
+        "is_identity_verified": false,
+        "location": "Dream country",
+        "most_recent_tweet_id": "2135327365509283939",
+        "name": "凪夜染汐",
+        "pinned_tweet_id": "2133806227859935713",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2072699786336075776/1783005464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072700977178722304/RalLc1Iw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 737,
+          "following_count": 521,
+          "like_count": 13458,
+          "listed_count": 3,
+          "media_count": 163,
+          "tweet_count": 3978
+        },
+        "url": "https://t.co/oWZl1KePwp",
+        "username": "zhiyeranxi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121547387365916672",
+        "3_2121547387374276608"
+      ]
+    },
+    "author_id": "1788485889225834496",
+    "conversation_id": "2121547401555280155",
+    "created_at": "2026-11-14T10:14:51.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T11:14:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121547401555280155"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/diWloVqJYl",
+          "end": 71,
+          "expanded_url": "https://x.com/YesterdayOrange/status/2121547401555280155/photo/1",
+          "media_key": "3_2121547387365916672",
+          "start": 48,
+          "url": "https://t.co/diWloVqJYl"
+        },
+        {
+          "display_url": "pic.x.com/diWloVqJYl",
+          "end": 71,
+          "expanded_url": "https://x.com/YesterdayOrange/status/2121547401555280155/photo/2",
+          "media_key": "3_2121547387374276608",
+          "start": 48,
+          "url": "https://t.co/diWloVqJYl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121547401555280155",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121547387365916672"
+      },
+      {
+        "media_key": "3_2121547387374276608"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "女子在西西弗书店买了200元的书，想坐咖啡区却被拒，店方称需另行消费才能入座，这一规定合理吗？ https://t.co/diWloVqJYl"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2121547387365916672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXFAG74agAAaxg-.jpg",
+        "width": 946
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121547387374276608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXFAG76aEAAWGfO.jpg",
+        "width": 946
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121547387365916672",
+            "3_2121547387374276608"
+          ]
+        },
+        "author_id": "1788485889225834496",
+        "conversation_id": "2121547401555280155",
+        "created_at": "2026-11-14T10:14:51.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T11:14:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121547401555280155"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/diWloVqJYl",
+              "end": 71,
+              "expanded_url": "https://x.com/YesterdayOrange/status/2121547401555280155/photo/1",
+              "media_key": "3_2121547387365916672",
+              "start": 48,
+              "url": "https://t.co/diWloVqJYl"
+            },
+            {
+              "display_url": "pic.x.com/diWloVqJYl",
+              "end": 71,
+              "expanded_url": "https://x.com/YesterdayOrange/status/2121547401555280155/photo/2",
+              "media_key": "3_2121547387374276608",
+              "start": 48,
+              "url": "https://t.co/diWloVqJYl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121547401555280155",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121547387365916672"
+          },
+          {
+            "media_key": "3_2121547387374276608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "女子在西西弗书店买了200元的书，想坐咖啡区却被拒，店方称需另行消费才能入座，这一规定合理吗？ https://t.co/diWloVqJYl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121547401555280155",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2121286123054051516",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13064,
+          "following_count": 5723,
+          "like_count": 111346,
+          "listed_count": 27,
+          "media_count": 2829,
+          "tweet_count": 23720
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2132238691687133430",
+    "created_at": "2026-12-13T22:18:13.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T23:18:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132238691687133430"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/qv5s7tgiem9474…",
+          "end": 36,
+          "expanded_url": "https://twitter.com/qv5s7tgiem94746/status/2132177651918147619",
+          "start": 13,
+          "url": "https://t.co/tbVTiEm8ny"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132238691687133430",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132177651918147619",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "江苏的孩子其实是何以为家 https://t.co/tbVTiEm8ny"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2132238691687133430",
+        "created_at": "2026-12-13T22:18:13.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T23:18:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132238691687133430"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/qv5s7tgiem9474…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/qv5s7tgiem94746/status/2132177651918147619",
+              "start": 13,
+              "url": "https://t.co/tbVTiEm8ny"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132238691687133430",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132177651918147619",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "江苏的孩子其实是何以为家 https://t.co/tbVTiEm8ny"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992964789300289536",
+        "conversation_id": "2132177651918147619",
+        "created_at": "2026-12-13T18:15:40.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T19:15:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132177651918147619"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/YesterdayOrang…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/YesterdayOrange/status/2132052340257775980",
+              "start": 13,
+              "url": "https://t.co/0SWLMc5PnA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132177651918147619",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 314,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132052340257775980",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "江苏的孩子其实是何以为家 https://t.co/0SWLMc5PnA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132238691687133430",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2131639364530933902",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13338,
+          "following_count": 5798,
+          "like_count": 115979,
+          "listed_count": 28,
+          "media_count": 3064,
+          "tweet_count": 24565
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-24T14:34:54.000Z",
+        "description": "泛性恋男，友跨\n不知道为什么突然就变成社会民主主义了\n虽然我一直追随新自由主义导师\n高效政府，宪政主义，自由意志，程序合法，权力民授。\n\n对所有稳定压倒一切的朋友说一句，you are the price，你来推特你就是不稳定因素了。",
+        "id": "1992964789300289536",
+        "is_identity_verified": false,
+        "location": "没错，巴西人给我发台胞证了",
+        "most_recent_tweet_id": "2132186825779470513",
+        "name": "山田梅花🇺🇦🇧🇷🇪🇺",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992964789300289536/1791301638",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107497936930361344/1xiHwFAq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 381,
+          "following_count": 303,
+          "like_count": 7269,
+          "listed_count": 1,
+          "media_count": 53,
+          "tweet_count": 1776
+        },
+        "url": "",
+        "username": "Qv5s7TGiem94746",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

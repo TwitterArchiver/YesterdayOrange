@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2118219946799104040",
+    "created_at": "2026-11-05T05:52:44.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T06:52:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118219946799104040"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/shizidada/stat…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/shizidada/status/2118195349667877283",
+          "start": 14,
+          "url": "https://t.co/jDvsFX4fak"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118219946799104040",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118195349667877283",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "江苏全境是制造业主导吧（？ https://t.co/jDvsFX4fak"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2118160229015707648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWU3gXvXYAAnGZO.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2118219946799104040",
+        "created_at": "2026-11-05T05:52:44.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T06:52:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118219946799104040"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/shizidada/stat…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/shizidada/status/2118195349667877283",
+              "start": 14,
+              "url": "https://t.co/jDvsFX4fak"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118219946799104040",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118195349667877283",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "江苏全境是制造业主导吧（？ https://t.co/jDvsFX4fak"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118160229015707648"
+          ]
+        },
+        "author_id": "2861767321",
+        "conversation_id": "2118195349667877283",
+        "created_at": "2026-11-05T04:15:00.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T05:15:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118195349667877283"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/125olquczc",
+              "end": 43,
+              "expanded_url": "https://x.com/shizidada/status/2118195349667877283/photo/1",
+              "media_key": "3_2118160229015707648",
+              "start": 20,
+              "url": "https://t.co/125olquczc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118195349667877283",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118160229015707648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 3056,
+          "like_count": 6,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Gpt居然觉得山东会是摇摆州，我没懂！ https://t.co/125olquczc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118219946799104040",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2117872593776914551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12855,
+          "following_count": 5696,
+          "like_count": 109959,
+          "listed_count": 27,
+          "media_count": 2783,
+          "tweet_count": 23370
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-10-18T02:52:43.000Z",
+        "description": "电商公司甩手掌柜\n美股、web3.0、媒体学习中\n让我们一起成长",
+        "id": "2861767321",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118214225747431712",
+        "name": "空调",
+        "pinned_tweet_id": "2115979138389647424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2861767321/1792183076",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111194907582902272/PnUoQnAj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8714,
+          "following_count": 9087,
+          "like_count": 7881,
+          "listed_count": 5,
+          "media_count": 2351,
+          "tweet_count": 14128
+        },
+        "url": "",
+        "username": "shizidada",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

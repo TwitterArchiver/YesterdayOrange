@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2126826047035621726",
+    "created_at": "2026-11-28T23:50:18.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T00:50:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126826047035621726"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/moekafuuchino/…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/moekafuuchino/status/2126583878697800015",
+          "start": 9,
+          "url": "https://t.co/fI6E9Jd6xQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126826047035621726",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126583878697800015",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "接被硅谷富哥包养 https://t.co/fI6E9Jd6xQ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2126826047035621726",
+        "created_at": "2026-11-28T23:50:18.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T00:50:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126826047035621726"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/moekafuuchino/…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/moekafuuchino/status/2126583878697800015",
+              "start": 9,
+              "url": "https://t.co/fI6E9Jd6xQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126826047035621726",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126583878697800015",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "接被硅谷富哥包养 https://t.co/fI6E9Jd6xQ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090993417744719872",
+        "conversation_id": "2126583878697800015",
+        "created_at": "2026-11-28T07:48:01.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T08:48:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126583878697800015"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/moekafuuchino/…",
+              "end": 90,
+              "expanded_url": "https://twitter.com/moekafuuchino/status/2126363004245828084",
+              "start": 67,
+              "url": "https://t.co/AIkHysmtd8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126583878697800015",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 817,
+          "like_count": 26,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126363004245828084",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "又修改了一下，改成了在硅谷干了一段时间靠LLM中转站创业，增加类似智乃cos香子兰跟“我”做爱的情趣片段。通读了一遍感觉好幸福😭😭😭 https://t.co/AIkHysmtd8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126826047035621726",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2126724047719604547",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13180,
+          "following_count": 5760,
+          "like_count": 113774,
+          "listed_count": 27,
+          "media_count": 2970,
+          "tweet_count": 24187
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-22T02:51:15.000Z",
+        "description": "Life swings like a pendulum backward and forward between pain and boredom | He/Him | tg: https://t.co/IuukNVwvJq",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+5z_gCbEFiWxkN…",
+                "end": 112,
+                "expanded_url": "https://t.me/+5z_gCbEFiWxkNjc9",
+                "start": 89,
+                "url": "https://t.co/IuukNVwvJq"
+              }
+            ]
+          }
+        },
+        "id": "2090993417744719872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126718282430579091",
+        "name": "智乃",
+        "pinned_tweet_id": "2100234238310387902",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090993417744719872/1787367216",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090995335971950592/9TidCFGQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 721,
+          "following_count": 385,
+          "like_count": 3125,
+          "listed_count": 1,
+          "media_count": 125,
+          "tweet_count": 830
+        },
+        "url": "",
+        "username": "moeKafuuChino",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

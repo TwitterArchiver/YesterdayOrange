@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2127639723254682080",
+    "created_at": "2026-12-01T05:43:34.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T06:43:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127639723254682080"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/hikarilancn/st…",
+          "end": 67,
+          "expanded_url": "https://twitter.com/hikarilancn/status/2127439056460189999",
+          "start": 44,
+          "url": "https://t.co/J7KGDaQMy4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127639723254682080",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127439056460189999",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我预言一波，其实某人根本没入职 Anthropic，只是在串，我要是猜对了请叫我预言家 https://t.co/J7KGDaQMy4"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2127639723254682080",
+        "created_at": "2026-12-01T05:43:34.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T06:43:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127639723254682080"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/hikarilancn/st…",
+              "end": 67,
+              "expanded_url": "https://twitter.com/hikarilancn/status/2127439056460189999",
+              "start": 44,
+              "url": "https://t.co/J7KGDaQMy4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127639723254682080",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127439056460189999",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我预言一波，其实某人根本没入职 Anthropic，只是在串，我要是猜对了请叫我预言家 https://t.co/J7KGDaQMy4"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026119664670220288",
+        "conversation_id": "2127439056460189999",
+        "created_at": "2026-11-30T16:26:11.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T17:26:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127439056460189999"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127439056460189999",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 27,
+          "impression_count": 65127,
+          "like_count": 612,
+          "quote_count": 6,
+          "reply_count": 49,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "我预言一波，其实某人根本没入职 Anthropic，只是在串，我要是猜对了请叫我预言家"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127639723254682080",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2127343614770700446",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13185,
+          "following_count": 5766,
+          "like_count": 114047,
+          "listed_count": 27,
+          "media_count": 2980,
+          "tweet_count": 24245
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T02:19:18.000Z",
+        "description": "aka 贺兰星辰（可以称呼我贺兰） / 🇨🇳 / 半栈工程师 \n\n本账号所有内容仅为个人观点，不代表任何他人或其他实体的意见\n\nGitHub: https://t.co/gNdYfGCNua\n联系我: i@hikarilan.life",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "github.com/shaokeyibb",
+                "end": 95,
+                "expanded_url": "https://github.com/shaokeyibb",
+                "start": 72,
+                "url": "https://t.co/gNdYfGCNua"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "hikarilan.life",
+                "end": 23,
+                "expanded_url": "https://hikarilan.life",
+                "start": 0,
+                "url": "https://t.co/Ua8iYo9zHY"
+              }
+            ]
+          }
+        },
+        "id": "2026119664670220288",
+        "is_identity_verified": false,
+        "location": "China",
+        "most_recent_tweet_id": "2127621144471855328",
+        "name": "HikariLan",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026119664670220288/1787554811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048786689452281856/C7374kgE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 367,
+          "following_count": 94,
+          "like_count": 3154,
+          "listed_count": 1,
+          "media_count": 79,
+          "tweet_count": 1071
+        },
+        "url": "https://t.co/Ua8iYo9zHY",
+        "username": "HikariLanCN",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

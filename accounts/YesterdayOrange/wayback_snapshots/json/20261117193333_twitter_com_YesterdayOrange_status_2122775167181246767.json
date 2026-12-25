@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2122671338578215244",
+    "created_at": "2026-11-17T19:33:33.000Z",
+    "display_text_range": [
+      8,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T20:33:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122775167181246767"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1592463137449529345",
+          "start": 0,
+          "username": "DWD342"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122775167181246767",
+    "in_reply_to_user_id": "1592463137449529345",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122773836110405796",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@DWD342 互关喵w"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2122671338578215244",
+        "created_at": "2026-11-17T19:33:33.000Z",
+        "display_text_range": [
+          8,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T20:33:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122775167181246767"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1592463137449529345",
+              "start": 0,
+              "username": "DWD342"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122775167181246767",
+        "in_reply_to_user_id": "1592463137449529345",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122773836110405796",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DWD342 互关喵w"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592463137449529345",
+        "conversation_id": "2122671338578215244",
+        "created_at": "2026-11-17T19:28:16.000Z",
+        "display_text_range": [
+          17,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T20:28:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122773836110405796"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122773836110405796",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122671338578215244",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 刚睡醒😿"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122775167181246767",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2122245347233964079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13114,
+          "following_count": 5743,
+          "like_count": 112043,
+          "listed_count": 27,
+          "media_count": 2870,
+          "tweet_count": 23860
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-15T10:23:03.000Z",
+        "description": "君を憎い限りだ",
+        "id": "1592463137449529345",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122774911152509361",
+        "name": "九师傅",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592463137449529345/1790994528",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106209816943464448/hVRzXJ_b_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12,
+          "following_count": 34,
+          "like_count": 233,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 184
+        },
+        "url": "",
+        "username": "DWD342",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

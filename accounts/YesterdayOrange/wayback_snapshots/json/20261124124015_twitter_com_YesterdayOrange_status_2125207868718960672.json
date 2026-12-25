@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2125199051725602918",
+    "created_at": "2026-11-24T12:40:15.000Z",
+    "display_text_range": [
+      13,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T13:40:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125207868718960672"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2026119664670220288",
+          "start": 0,
+          "username": "HikariLanCN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125207868718960672",
+    "in_reply_to_user_id": "2026119664670220288",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125207087819178180",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HikariLanCN 哇你好厉害，好羡慕"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2125199051725602918",
+        "created_at": "2026-11-24T12:40:15.000Z",
+        "display_text_range": [
+          13,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T13:40:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125207868718960672"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2026119664670220288",
+              "start": 0,
+              "username": "HikariLanCN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125207868718960672",
+        "in_reply_to_user_id": "2026119664670220288",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125207087819178180",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HikariLanCN 哇你好厉害，好羡慕"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026119664670220288",
+        "conversation_id": "2125199051725602918",
+        "created_at": "2026-11-24T12:37:08.000Z",
+        "display_text_range": [
+          17,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T13:37:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125207087819178180"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1788485889225834496",
+              "start": 0,
+              "username": "YesterdayOrange"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125207087819178180",
+        "in_reply_to_user_id": "1788485889225834496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125199051725602918",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YesterdayOrange 其实最难记的是后面的分区函数（，有一次面米哈游考了我道差点没给我气背过去（后来绕了一个别的方法搞出来了）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125207868718960672",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2124883638009593992",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13165,
+          "following_count": 5764,
+          "like_count": 113393,
+          "listed_count": 27,
+          "media_count": 2938,
+          "tweet_count": 24091
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T02:19:18.000Z",
+        "description": "aka 贺兰星辰 / 🇨🇳 / 半栈工程师 / 个人观点，仅供参考\n\nGitHub: https://t.co/gNdYfGDljI\n联系我: i@hikarilan.life",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "github.com/shaokeyibb",
+                "end": 66,
+                "expanded_url": "https://github.com/shaokeyibb",
+                "start": 43,
+                "url": "https://t.co/gNdYfGDljI"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "hikarilan.life",
+                "end": 23,
+                "expanded_url": "https://hikarilan.life",
+                "start": 0,
+                "url": "https://t.co/Ua8iYoa7xw"
+              }
+            ]
+          }
+        },
+        "id": "2026119664670220288",
+        "is_identity_verified": false,
+        "location": "China",
+        "most_recent_tweet_id": "2125207087819178180",
+        "name": "HikariLan",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026119664670220288/1787554811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048786689452281856/C7374kgE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 303,
+          "following_count": 89,
+          "like_count": 2710,
+          "listed_count": 1,
+          "media_count": 76,
+          "tweet_count": 878
+        },
+        "url": "https://t.co/Ua8iYoa7xw",
+        "username": "HikariLanCN",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

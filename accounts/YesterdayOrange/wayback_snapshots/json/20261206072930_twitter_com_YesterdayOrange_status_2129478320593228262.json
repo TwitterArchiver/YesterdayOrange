@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2129478320593228262",
+    "created_at": "2026-12-06T07:29:30.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T08:29:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129478320593228262"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/axeria8964/sta…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/axeria8964/status/2128699643978780816",
+          "start": 14,
+          "url": "https://t.co/ScTUzcVedZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129478320593228262",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128699643978780816",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "为什么我私信普遍都不理我。 https://t.co/ScTUzcVedZ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2129478320593228262",
+        "created_at": "2026-12-06T07:29:30.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T08:29:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129478320593228262"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/axeria8964/sta…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/axeria8964/status/2128699643978780816",
+              "start": 14,
+              "url": "https://t.co/ScTUzcVedZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129478320593228262",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128699643978780816",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "为什么我私信普遍都不理我。 https://t.co/ScTUzcVedZ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2044319134326964224",
+        "conversation_id": "2128699643978780816",
+        "created_at": "2026-12-04T03:55:19.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T04:55:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128699643978780816"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128699643978780816",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 430,
+          "like_count": 21,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "为什么我私信普遍都不理我。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129478320593228262",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2128488581631246696",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13237,
+          "following_count": 5785,
+          "like_count": 114738,
+          "listed_count": 28,
+          "media_count": 3017,
+          "tweet_count": 24365
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-15T07:37:25.000Z",
+        "description": "MtX💛🤍💜🖤 08 #kovaak #apex\nhrt2024.4.20  \n我7k粉账号怎么被封了@xldmtx\n儿子们@tw1lighting @derek_dr12 @foxnack114514 @laybaka1",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 18,
+                "start": 11,
+                "tag": "kovaak"
+              },
+              {
+                "end": 24,
+                "start": 19,
+                "tag": "apex"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 58,
+                "start": 51,
+                "username": "xldmtx"
+              },
+              {
+                "end": 74,
+                "start": 62,
+                "username": "tw1lighting"
+              },
+              {
+                "end": 86,
+                "start": 75,
+                "username": "derek_dr12"
+              },
+              {
+                "end": 101,
+                "start": 87,
+                "username": "foxnack114514"
+              },
+              {
+                "end": 111,
+                "start": 102,
+                "username": "laybaka1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/pYdrb2uDT",
+                "end": 23,
+                "expanded_url": "https://discord.gg/pYdrb2uDT",
+                "start": 0,
+                "url": "https://t.co/cRxTMrVAns"
+              }
+            ]
+          }
+        },
+        "id": "2044319134326964224",
+        "is_identity_verified": false,
+        "location": "@iHateTheWorld",
+        "most_recent_tweet_id": "2129474315506885017",
+        "name": "翎",
+        "pinned_tweet_id": "2116148266970788181",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2044319134326964224/1796455528",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124178583509954560/isqilCIB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 711,
+          "following_count": 637,
+          "like_count": 48427,
+          "listed_count": 5,
+          "media_count": 870,
+          "tweet_count": 6594
+        },
+        "url": "https://t.co/cRxTMrVAns",
+        "username": "Axeria8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

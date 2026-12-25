@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2127099365093499063",
+    "created_at": "2026-11-29T17:56:22.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T18:56:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127099365093499063"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/longyue0001/st…",
+          "end": 36,
+          "expanded_url": "https://twitter.com/longyue0001/status/2127014999998812293",
+          "start": 13,
+          "url": "https://t.co/fCov2DzDOv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127099365093499063",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127014999998812293",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "给了我\n冯诺伊曼\n没绷住 https://t.co/fCov2DzDOv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 598,
+        "media_key": "3_2127014991299792896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSs3Xxa0AAFbzT.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2127099365093499063",
+        "created_at": "2026-11-29T17:56:22.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T18:56:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127099365093499063"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/longyue0001/st…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/longyue0001/status/2127014999998812293",
+              "start": 13,
+              "url": "https://t.co/fCov2DzDOv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127099365093499063",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127014999998812293",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "给了我\n冯诺伊曼\n没绷住 https://t.co/fCov2DzDOv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127014991299792896"
+          ]
+        },
+        "author_id": "1724058913027371008",
+        "conversation_id": "2127014999998812293",
+        "created_at": "2026-11-29T12:21:08.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T13:21:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127014999998812293"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wKVGeusL71",
+              "end": 27,
+              "expanded_url": "https://x.com/longyue0001/status/2127014999998812293/photo/1",
+              "media_key": "3_2127014991299792896",
+              "start": 4,
+              "url": "https://t.co/wKVGeusL71"
+            },
+            {
+              "display_url": "x.com/brosianes/stat…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/brosianes/status/2127013914122788913",
+              "start": 28,
+              "url": "https://t.co/Z2rLZZH1kH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127014999998812293",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127014991299792896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 43,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127013914122788913",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "气笑了 https://t.co/wKVGeusL71 https://t.co/Z2rLZZH1kH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127099365093499063",
+        "name": "昨天有欧润吉吗🍊",
+        "pinned_tweet_id": "2126724047719604547",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13185,
+          "following_count": 5763,
+          "like_count": 113899,
+          "listed_count": 27,
+          "media_count": 2976,
+          "tweet_count": 24212
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-13T13:37:38.000Z",
+        "description": "愿您今天过得幸福，愿您有选择自己生活的自由。\n社会学专业，大三，生理女心理女，大概算是一名现代社会学的研究员...？也许其实是一名文人。\n改革只有进行时，没有完成时，长江黄河不会倒流。",
+        "id": "1724058913027371008",
+        "is_identity_verified": false,
+        "location": "广厦倾覆之前的盛世长安",
+        "most_recent_tweet_id": "2127097863708807642",
+        "name": "Fantasy.",
+        "pinned_tweet_id": "2116274956917207079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1724058913027371008/1795369190",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125468277388496896/DAzbHRhF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29,
+          "following_count": 52,
+          "like_count": 184,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 149
+        },
+        "url": "",
+        "username": "longyue0001",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

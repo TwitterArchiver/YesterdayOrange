@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1788485889225834496",
+    "conversation_id": "2127970327103947157",
+    "created_at": "2026-12-02T03:37:16.000Z",
+    "display_text_range": [
+      0,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T04:37:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127970327103947157"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/qiumodesu/stat…",
+          "end": 95,
+          "expanded_url": "https://twitter.com/qiumodesu/status/2127901778628968455",
+          "start": 72,
+          "url": "https://t.co/INQ4zjgkjF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127970327103947157",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127901778628968455",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我真的很好奇那些ATM奴到底是什么心态，为什么莫名其妙给别人送钱会感觉爽啊？我亏十块钱我都得难受半天，你们能不能莫名其妙给我送点我真的要穷疯了 https://t.co/INQ4zjgkjF"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788485889225834496",
+        "conversation_id": "2127970327103947157",
+        "created_at": "2026-12-02T03:37:16.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T04:37:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127970327103947157"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/qiumodesu/stat…",
+              "end": 95,
+              "expanded_url": "https://twitter.com/qiumodesu/status/2127901778628968455",
+              "start": 72,
+              "url": "https://t.co/INQ4zjgkjF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127970327103947157",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127901778628968455",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我真的很好奇那些ATM奴到底是什么心态，为什么莫名其妙给别人送钱会感觉爽啊？我亏十块钱我都得难受半天，你们能不能莫名其妙给我送点我真的要穷疯了 https://t.co/INQ4zjgkjF"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1613468646323675138",
+        "conversation_id": "2127901778628968455",
+        "created_at": "2026-12-01T23:04:53.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T00:04:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127901778628968455"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127901778628968455",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 8573,
+          "like_count": 114,
+          "quote_count": 7,
+          "reply_count": 25,
+          "retweet_count": 11
+        },
+        "reply_settings": "everyone",
+        "text": "我真的很好奇那些ATM奴到底是什么心态，为什么莫名其妙给别人送钱会感觉爽啊？我亏十块钱我都得难受半天，你们能不能莫名其妙给我送点我真的要穷疯了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-09T08:27:31.000Z",
+        "description": "立志成为文学类博主！虽然大部分帖子是分享生活。\n逃生舱 @haishishenlou25\n过去都是假的，回忆没有归路，春天总是一去不返，最疯狂执着的爱情也终究是过眼云烟。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "haishishenlou25"
+              }
+            ]
+          }
+        },
+        "id": "1788485889225834496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127970327103947157",
+        "name": "昨天有欧润吉吗🍊",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788485889225834496/1774201954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092821492614696960/hiS44LKE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13194,
+          "following_count": 5770,
+          "like_count": 114123,
+          "listed_count": 27,
+          "media_count": 2988,
+          "tweet_count": 24277
+        },
+        "url": "",
+        "username": "YesterdayOrange",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-12T09:31:24.000Z",
+        "description": "｜此处高亮性别男且不是同性恋｜\n全自动碎碎念bot，详情介绍请看主页置顶，礼貌的私信基本都会回，找我算卦和找我打游戏的优先，男娘敢私信冲我发情你就死定了。\n另一个我@QiuZhiMoZhi\n匿名信箱：https://t.co/iiFFHaCAnG",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 94,
+                "start": 82,
+                "username": "QiuZhiMoZhi"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/qiumodesu",
+                "end": 123,
+                "expanded_url": "https://ngl.link/qiumodesu",
+                "start": 100,
+                "url": "https://t.co/iiFFHaCAnG"
+              }
+            ]
+          }
+        },
+        "id": "1613468646323675138",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127969637409415576",
+        "name": "秋墨",
+        "pinned_tweet_id": "2118944200477790359",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1613468646323675138/1752300685",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124635453936799744/kFaNc17X_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 247,
+          "following_count": 41,
+          "like_count": 9971,
+          "listed_count": 0,
+          "media_count": 68,
+          "tweet_count": 823
+        },
+        "url": "",
+        "username": "QiuMoDesu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
